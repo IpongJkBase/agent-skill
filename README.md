@@ -1,7 +1,5 @@
 # agent-skill — Koleksi Skill ipongjkbase
 
-Life isn't teach me a lesson or testing my patience. But life testing how long it take for me to blow my brain out.
-
 Koleksi **3.543 skill** siap instal untuk agent (Muse dan agent lain yang membaca format SKILL.md). Gratis, tanpa ribet, satu perintah langsung terpasang semua.
 
 ## Cara instal semua
