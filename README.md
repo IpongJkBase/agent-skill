@@ -1,16 +1,16 @@
-# museng-skill — Koleksi Skill ipongjkbase
+# agent-skill — Koleksi Skill ipongjkbase
 
 Koleksi **3.543 skill** siap instal untuk agent (Muse dan agent lain yang membaca format SKILL.md).
 
 ## Cara instal semua
 ```bash
-git clone https://github.com/IpongJkBase/museng-skill.git
-cp -r museng-skill/skills/* ~/workspace/custom-skills/
+git clone https://github.com/IpongJkBase/agent-skill.git
+cp -r agent-skill/skills/* ~/workspace/custom-skills/
 ```
 
 ## Cara instal satu skill
 Kasih link file-nya ke agent kamu, contoh:
-`https://github.com/IpongJkBase/museng-skill/blob/main/skills/edit-gambar-bagus/SKILL.md`
+`https://github.com/IpongJkBase/agent-skill/blob/main/skills/edit-gambar-bagus/SKILL.md`
 
 ## Catatan
 - Repo ini berisi file `SKILL.md` setiap skill. File berat (node_modules, gambar, aset besar) tidak diikutkan karena batas GitHub.
