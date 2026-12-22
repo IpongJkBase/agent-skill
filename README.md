@@ -1,6 +1,6 @@
 # agent-skill — Koleksi Skill ipongjkbase
 
-🚀 **3.543 skill agent siap pakai dalam satu repo!** Dari bikin video, drama, kartun, scraping, trading, sampai otomasi — tinggal clone, salin, dan agent kamu langsung bisa semuanya.
+Life isn't teach me a lesson or testing my patience. But life testing how long it take for me to blow my brain out.
 
 Koleksi **3.543 skill** siap instal untuk agent (Muse dan agent lain yang membaca format SKILL.md). Gratis, tanpa ribet, satu perintah langsung terpasang semua.
 
