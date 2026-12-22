@@ -1,0 +1,3564 @@
+# museng-skill — Koleksi Skill ipongjkbase
+
+Koleksi **3.543 skill** siap instal untuk agent (Muse dan agent lain yang membaca format SKILL.md).
+
+## Cara instal semua
+```bash
+git clone https://github.com/IpongJkBase/museng-skill.git
+cp -r museng-skill/skills/* ~/workspace/custom-skills/
+```
+
+## Cara instal satu skill
+Kasih link file-nya ke agent kamu, contoh:
+`https://github.com/IpongJkBase/museng-skill/blob/main/skills/edit-gambar-bagus/SKILL.md`
+
+## Catatan
+- Repo ini berisi file `SKILL.md` setiap skill. File berat (node_modules, gambar, aset besar) tidak diikutkan karena batas GitHub.
+- Kebanyakan skill isinya instruksi di SKILL.md dan jalan penuh. Sebagian kecil yang butuh script/aset tambahan mungkin tidak lengkap.
+- `reel-skills-kit` tidak punya SKILL.md sehingga tidak diikutkan sebagai skill.
+
+## Daftar skill (3543)
+
+- [100x](skills/100x/SKILL.md) — Use when the owner types 100x, with or without a brief, or asks for a prototype worth keeping. Runs one thread from brie
+- [1password-pro](skills/1password-pro/SKILL.md) — Master 1Password: vaults, Watchtower, passkeys, SSH agent, CLI, and family/team administration. Use when getting full va
+- [21st-dev](skills/21st-dev/SKILL.md) — 21st.dev — UI component registry skill
+- [3d-chladni-render](skills/3d-chladni-render/SKILL.md) — Clone or update https://github.com/nolangz/3D-Chladni and export deterministic 3D Chladni particle motion as MP4 or tran
+- [3d-designer](skills/3d-designer/SKILL.md) — Create 3D visuals with modeling, texturing, lighting, rendering, and optimization for web and product.
+- [3d-logo](skills/3d-logo/SKILL.md) — Create a 3D spinning coin/medal effect from any logo image using React Three Fiber. Auto-detects the logo's outline, rem
+- [3d-web-experience](skills/3d-web-experience/SKILL.md) — Expert in building 3D experiences for the web - Three.js, React Three Fiber, Spline, WebGL, and interactive 3D scenes. C
+- [a-b-test-design](skills/a-b-test-design/SKILL.md) — Design an A/B experiment — hypothesis, variants, primary metric, and sample size. Use when a change can be measured quan
+- [a-philosophy-of-software-design](skills/a-philosophy-of-software-design/SKILL.md) — Apply John Ousterhout-inspired software design rules when reducing complexity, designing module boundaries, or reviewing
+- [a11y-audit](skills/a11y-audit/SKILL.md) — Accessibility audit skill for scanning, fixing, and verifying WCAG 2.2
+- [a11y-audit-uxui](skills/a11y-audit-uxui/SKILL.md) — Audit a UI or design against WCAG 2.2 AA/AAA and ARIA patterns, returning criterion-referenced findings with severity an
+- [a11y-debugging](skills/a11y-debugging/SKILL.md) — Uses Chrome DevTools MCP for accessibility (a11y) debugging and auditing based on web.dev guidelines. Use when testing s
+- [a2a](skills/a2a/SKILL.md) — Protokol Agent2Agent (A2A) — komunikasi antar AI agent via JSON-RPC/HTTP + Agent Card. Use when agent perlu saling meman
+- [aae](skills/aae/SKILL.md) — Use when asked to autonomously optimize, tune, or speed up a program (running time, throughput, quality, memory) with th
+- [ab-test-analysis](skills/ab-test-analysis/SKILL.md) — Analyze A/B test results with statistical significance, sample size validation, confidence intervals, and ship/extend/st
+- [ab-test-setup](skills/ab-test-setup/SKILL.md) — When the user wants to plan, design, or implement an A/B test or experiment. Also use when the user mentions "A/B test,"
+- [ab-testing](skills/ab-testing/SKILL.md) — When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, w
+- [abc-xyz-segmentation](skills/abc-xyz-segmentation/SKILL.md) — Segment a SKU portfolio on value (ABC) and demand variability (XYZ), produce the 9-box with a planning policy per cell, 
+- [abstract-writing](skills/abstract-writing/SKILL.md) — Writing abstracts that get papers read — structured content, the 5-sentence core, and journal-specific constraints.
+- [academic-cv-builder](skills/academic-cv-builder/SKILL.md) — Format CVs for academic positions, including publications, grants, teaching, and research experience. Use when the user 
+- [academy-guide](skills/academy-guide/SKILL.md) — Learn effectively from courses and academies: choosing programs, studying actively, and converting courses into skills. 
+- [accessibility](skills/accessibility/SKILL.md) — Audit and improve web accessibility following WCAG 2.1 guidelines. Use when asked to "improve accessibility", "a11y audi
+- [accessibility-audit](skills/accessibility-audit/SKILL.md) — Audit an existing interface against WCAG, producing findings with severity ratings and remediation steps. Use when you h
+- [accessibility-auditor](skills/accessibility-auditor/SKILL.md) — Web accessibility specialist for WCAG compliance, ARIA implementation, and inclusive design. Use when auditing websites 
+- [accessibility-design-checker](skills/accessibility-design-checker/SKILL.md) — Audit designs for accessibility with WCAG checklists covering color, type, focus, motion, and content.
+- [accessibility-review](skills/accessibility-review/SKILL.md) — Run a WCAG 2.1 AA accessibility audit on a design or page. Trigger with "audit accessibility", "check a11y", "is this ac
+- [accessibility-test-plan](skills/accessibility-test-plan/SKILL.md) — Plan accessibility testing — assistive technologies, participant criteria, WCAG coverage, and session protocol. Use when
+- [account-based-marketing](skills/account-based-marketing/SKILL.md) — Run ABM programs — target account selection, personalized campaigns, sales orchestration, and account-level measurement.
+- [account-context](skills/account-context/SKILL.md) — 360-degree view of an account - CRM data, recent email threads, docs, transcripts, and internal chat chatter, synthesize
+- [account-plan](skills/account-plan/SKILL.md) — Build or refresh a strategic account plan - current state, goals, stakeholder coverage, opportunity map, risks, and the 
+- [account-tiering](skills/account-tiering/SKILL.md) — Score and tier a list of accounts (or your full book) against ICP fit and engagement signals to prioritize where to spen
+- [acquisition-channel-advisor](skills/acquisition-channel-advisor/SKILL.md) — Evaluate acquisition channels using unit economics, customer quality, and scalability. Use when deciding whether to scal
+- [active-directory-attacks](skills/active-directory-attacks/SKILL.md) — This skill should be used when the user asks to "attack Active Directory", "exploit AD", "Kerberoasting", "DCSync", "pas
+- [active-learning](skills/active-learning/SKILL.md) — Label smarter, not more — pick the most informative examples for annotation to maximize model gains per label.
+- [ad-angle-multiplier](skills/ad-angle-multiplier/SKILL.md) — Expand a core idea into multiple distinct ad angles. Trigger on "more ads", "creative testing", "scale campaigns".
+- [ad-creative](skills/ad-creative/SKILL.md) — When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary t
+- [ad-manager](skills/ad-manager/SKILL.md) — >
+- [adaptyv](skills/adaptyv/SKILL.md) — Cloud laboratory platform for automated protein testing and validation. Use when designing proteins and needing experime
+- [add-mouse-driven-orbit](skills/add-mouse-driven-orbit/SKILL.md) — Add restrained mouse-driven orbit and parallax depth to a Three.js hero by damping one pointer target and splitting it a
+- [add-shader-cursor-trail](skills/add-shader-cursor-trail/SKILL.md) — Add the Shaders WebGPU mouse effect used for the Tidal Commons hero: a white twinkling halftone cursor trail driven by C
+- [address-github-comments](skills/address-github-comments/SKILL.md) — Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI.
+- [adk-python](skills/adk-python/SKILL.md) — Use when building/running AI agents with Google Agent Development Kit (ADK) for Python (google-adk) installed in this wo
+- [adkit](skills/adkit/SKILL.md) — >
+- [ads](skills/ads/SKILL.md) — When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are a
+- [adversarial-reviewer](skills/adversarial-reviewer/SKILL.md) — Adversarial code review that breaks the self-review monoculture. Use
+- [aeo](skills/aeo/SKILL.md) — Answer Engine Optimization (AEO) skill — optimize content to be cited
+- [aeo-geo](skills/aeo-geo/SKILL.md) — Optimize content for AI answer engines (AEO/GEO): citation-friendly structure, factual precision, and measuring AI visib
+- [aeo-magicstone](skills/aeo-magicstone/SKILL.md) — Use when designing, implementing, or measuring Answer Engine Optimization (AEO) for AI answers, citations, generative se
+- [aeon](skills/aeon/SKILL.md) — This skill should be used for time series machine learning tasks including classification, regression, clustering, forec
+- [aesthetic-usability](skills/aesthetic-usability/SKILL.md) — Apply the Aesthetic-Usability Effect — polished, consistent interfaces are perceived as more usable and forgive minor fr
+- [affective-computing-basics](skills/affective-computing-basics/SKILL.md) — Measuring emotion from behavior and physiology — facial expression, voice, EDA, and self-report integration.
+- [affiliate-manager](skills/affiliate-manager/SKILL.md) — Build and run affiliate programs — recruitment, commission structures, partner enablement, and fraud prevention.
+- [affinity-diagram](skills/affinity-diagram/SKILL.md) — Cluster many qualitative data points into themes and insight statements. Use when synthesising across multiple sessions 
+- [agency-grid-layout-minimal](skills/agency-grid-layout-minimal/SKILL.md) — Create a minimal agency design system with a disciplined editorial grid, oversized typography, quiet uppercase utility l
+- [agent-capability-extension](skills/agent-capability-extension/SKILL.md) — Protocol for agents extending their own capabilities: gap classification, ad-hoc script guardrails (idempotent, logged, 
+- [agent-decision-receipts](skills/agent-decision-receipts/SKILL.md) — Mint a tamper-evident, post-quantum-signed receipt for a consequential
+- [agent-development](skills/agent-development/SKILL.md) — This skill should be used when the user asks to "create an agent", "add an agent", "write a subagent", "agent frontmatte
+- [agent-evaluation](skills/agent-evaluation/SKILL.md) — Evaluate AI agents rigorously — task benchmarks, success criteria, failure taxonomy, cost/latency tracking, and regressi
+- [agent-framework-azure-ai-py](skills/agent-framework-azure-ai-py/SKILL.md) — Build Azure AI Foundry agents using the Microsoft Agent Framework Python SDK (agent-framework-azure-ai). Use when creati
+- [agent-management](skills/agent-management/SKILL.md) — Manage fleets of local AI agents: lifecycle, monitoring, task assignment, and resource control. Use when running multipl
+- [agent-manager-skill](skills/agent-manager-skill/SKILL.md) — Manage fleets of local AI agents — spawn, supervise, route tasks, monitor progress, and shut down workers cleanly. Use w
+- [agent-md-refactor](skills/agent-md-refactor/SKILL.md) — Refactor bloated AGENTS.md, CLAUDE.md, or similar agent instruction files to follow progressive disclosure principles. S
+- [agent-memory-architectures](skills/agent-memory-architectures/SKILL.md) — Architect persistent, searchable memory for agents — episodic, semantic, and procedural stores with retrieval, consolida
+- [agent-memory-systems](skills/agent-memory-systems/SKILL.md) — Design memory for AI agents — short-term context, long-term stores, retrieval strategies, and memory-augmented reasoning
+- [agent-messaging](skills/agent-messaging/SKILL.md) — Coordinate agents via messaging: send, receive, and manage inter-agent communication. Use when agents need to collaborat
+- [agent-notifications](skills/agent-notifications/SKILL.md) — Send an Agent Notifications desktop notification when the user requests one, attention is needed, or a meaningful milest
+- [agent-orchestration](skills/agent-orchestration/SKILL.md) — Orchestrate agents at runtime — task routing, scheduling, parallel execution, result aggregation, and supervision dashbo
+- [agent-platform-skill-registry](skills/agent-platform-skill-registry/SKILL.md) — >
+- [agent-reach](skills/agent-reach/SKILL.md) — >
+- [agent-skills-vercel-react-view-transitions](skills/agent-skills-vercel-react-view-transitions/SKILL.md) — Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component
+- [agent-skills-web-design-guidelines](skills/agent-skills-web-design-guidelines/SKILL.md) — Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit 
+- [agent-skills-writing-guidelines](skills/agent-skills-writing-guidelines/SKILL.md) — Review docs/prose for Writing Guidelines compliance. Use when asked to "review my docs", "check writing style", "audit p
+- [agent-tool-builder](skills/agent-tool-builder/SKILL.md) — Design tools for AI agents — clean function interfaces, typed schemas, informative errors, idempotency, and tool documen
+- [agent-usability-test](skills/agent-usability-test/SKILL.md) — >-
+- [agent-workflows](skills/agent-workflows/SKILL.md) — Build reusable agent workflow patterns — subagents with scoped briefs, event hooks, slash commands, and session manageme
+- [agentic-design-systems](skills/agentic-design-systems/SKILL.md) — Use when designing, scaffolding, extending, or auditing a component library whose primary consumer is an AI agent — i.e.
+- [agentic-readiness-assessment](skills/agentic-readiness-assessment/SKILL.md) — >
+- [agentic-wallet](skills/agentic-wallet/SKILL.md) — >-
+- [agents-autogpt](skills/agents-autogpt/SKILL.md) — Run goal-driven autonomous agent loops — decomposing objectives, executing tool chains, self-critiquing, and iterating u
+- [agents-crewai](skills/agents-crewai/SKILL.md) — Coordinate teams of role-based agents — role definitions, task delegation, sequential and hierarchical workflows, and sh
+- [agents-langchain](skills/agents-langchain/SKILL.md) — Build LLM applications with chain-style orchestration frameworks — prompts, chains, tool-calling agents, memory, and ret
+- [agents-llamaindex](skills/agents-llamaindex/SKILL.md) — Build data-centric LLM applications with indexing and retrieval frameworks — document ingestion, indices, query engines,
+- [agents-openai](skills/agents-openai/SKILL.md) — Build agents on OpenAI's platform patterns — assistants-style threads, function calling, structured outputs, and multi-s
+- [agents-pro](skills/agents-pro/SKILL.md) — AI agent guidance — agent architecture, tool design, planning loops, guardrails, evaluation, and production agents.
+- [agents-sdk](skills/agents-sdk/SKILL.md) — Build, debug, or review Cloudflare Agents SDK applications using the agents package.
+- [agile-product-owner](skills/agile-product-owner/SKILL.md) — Agile product ownership for backlog management and sprint execution.
+- [agirails-agent-payments](skills/agirails-agent-payments/SKILL.md) — AI agent payment infrastructure — ACTP escrow, x402 instant payments, USDC settlement on Base L2. Interactive onboarding
+- [agy-ppt](skills/agy-ppt/SKILL.md) — 以 AGY 為唯一主控，Kiro 負責所有程式工程，Codex 僅透過 built-in $imagegen 產生或編修整頁簡報圖片的圖片式 PPT/PPTX 工作流程。
+- [ai-agents-architect](skills/ai-agents-architect/SKILL.md) — Architect autonomous agent systems — perception/action loops, tool design, planning strategies, memory, and multi-agent 
+- [ai-agents-pro](skills/ai-agents-pro/SKILL.md) — Design and build LLM agents: ReAct loops, tool schemas, planning, memory, guardrails, evals, and human-in-the-loop. Use 
+- [ai-chatbot-builder](skills/ai-chatbot-builder/SKILL.md) — Build AI chatbots end to end — conversation design, persona, retrieval grounding, escalation, and deployment. Use when c
+- [ai-engineer](skills/ai-engineer/SKILL.md) — Ship AI features to production — model selection, evals, latency/cost optimization, guardrails, monitoring, and iteratio
+- [ai-image-prompting](skills/ai-image-prompting/SKILL.md) — Craft effective AI image prompts with structured syntax, style control, and iterative refinement techniques.
+- [ai-product](skills/ai-product/SKILL.md) — Every product will be AI-powered. The question is whether you'll build it right or ship a demo that falls apart in produ
+- [ai-release-hunter](skills/ai-release-hunter/SKILL.md) — Daily digest of AI releases from Anthropic, Meta, Vercel Labs, OpenAI and Google GitHub repos, the Claude Cowork changel
+- [ai-safety](skills/ai-safety/SKILL.md) — Practice AI safety across the lifecycle — risk assessment, alignment concepts, evaluation, deployment safeguards, and go
+- [ai-sdk-ui](skills/ai-sdk-ui/SKILL.md) — Build streaming AI user interfaces with AI SDK patterns — message rendering, tool-call displays, loading states, and opt
+- [ai-search-optimization](skills/ai-search-optimization/SKILL.md) — >-
+- [ai-security](skills/ai-security/SKILL.md) — Use when assessing AI/ML systems for prompt injection, jailbreak vulnerabilities,
+- [ai-seo](skills/ai-seo/SKILL.md) — When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites
+- [ai-shaped-readiness-advisor](skills/ai-shaped-readiness-advisor/SKILL.md) — Assess whether your product work is AI-first or AI-shaped. Use when evaluating AI maturity and choosing the next team ca
+- [ai-storyboard-director](skills/ai-storyboard-director/SKILL.md) — 根据剧本与已定导演方案设计观看顺序、人物调度、电影摄影和剪辑，编写或修订分镜与视频提示词；支持创意镜头思路、打戏和运镜诊断。创意思路可单独交付或并列于主分镜，采用后才纳入；分镜、提示词与实际生成按当前阶段分别执行。
+- [ai-storyboard-generator](skills/ai-storyboard-generator/SKILL.md) — Turn a script, scene, or ad brief into a structured AI storyboard plan with a practical shot list and one to four storyb
+- [ai-ui-generation](skills/ai-ui-generation/SKILL.md) — Generate UI with AI tools effectively: prompt structure, design-system grounding, iteration technique, and evaluating ou
+- [ai-video-prompts](skills/ai-video-prompts/SKILL.md) — Proven prompts behind viral AI-made videos across 4 models — Claude, Muse AI, ChatGPT, Gemini. Browse by model, category
+- [ai-wrapper-product](skills/ai-wrapper-product/SKILL.md) — Expert in building products that wrap AI APIs (OpenAI, Anthropic, etc.) into focused tools people will pay for. Not just
+- [ai21-guide](skills/ai21-guide/SKILL.md) — Build with AI21 Labs' models — Jurassic for generation and strong task-specific models for enterprise use.
+- [aims-vs-objectives](skills/aims-vs-objectives/SKILL.md) — Distinguishing aims, objectives, hypotheses, and milestones — the hierarchy that keeps proposals logically tight.
+- [airdrop-agent](skills/airdrop-agent/SKILL.md) — Find & farm airdrops, quests and testnets safely.
+- [akii-seo-ai-search-optimizer-schema-markup](skills/akii-seo-ai-search-optimizer-schema-markup/SKILL.md) — Fast-path schema generator — produce, audit, and validate JSON-LD structured data for a single page or file in one turn.
+- [aleph-alpha-guide](skills/aleph-alpha-guide/SKILL.md) — Build with Aleph Alpha's Luminous models — European AI with emphasis on explainability and sovereignty.
+- [alert-rules](skills/alert-rules/SKILL.md) — Designing alert rules that fire when it matters — thresholds, burn rates, and routing — for any monitoring stack.
+- [alfred-pro](skills/alfred-pro/SKILL.md) — Master Alfred on macOS: search, workflows, clipboard history, snippets, and the Powerpack. Use when building a keyboard-
+- [algolia-search](skills/algolia-search/SKILL.md) — Expert patterns for Algolia search implementation, indexing strategies, React InstantSearch, and relevance tuning Use wh
+- [algorithmic-art](skills/algorithmic-art/SKILL.md) — Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users r
+- [alipay-upload](skills/alipay-upload/SKILL.md) — 使用 social-auto-upload 的 `sau alipay` 登录支付宝生活号并发布视频。Use when 用户要向支付宝生活号发布视频或检查创作账号状态。
+- [alloydb-basics](skills/alloydb-basics/SKILL.md) — >-
+- [alpha-insights](skills/alpha-insights/SKILL.md) — Business Analyst Skill. Triggered when users ask about business analysis, industry research, competitive analysis, produ
+- [alphafold-database](skills/alphafold-database/SKILL.md) — Access AlphaFold's 200M+ AI-predicted protein structures. Retrieve structures by UniProt ID, download PDB/mmCIF files, a
+- [altitude-horizon-framework](skills/altitude-horizon-framework/SKILL.md) — Understand the PM-to-Director transition through altitude and horizon thinking. Use when diagnosing scope, time-horizon,
+- [ambient-section-particles](skills/ambient-section-particles/SKILL.md) — Add a restrained particle atmosphere inside one section with configurable shapes, density, gravity, wind, sway, rotation
+- [analytics](skills/analytics/SKILL.md) — When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track,
+- [analytics-tracking](skills/analytics-tracking/SKILL.md) — When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions "se
+- [analyze](skills/analyze/SKILL.md) — Answer data questions -- from quick lookups to full analyses. Use when looking up a single metric, investigating what's 
+- [analyze-feature-requests](skills/analyze-feature-requests/SKILL.md) — Analyze and prioritize a list of feature requests by theme, strategic alignment, impact, effort, and risk. Use when revi
+- [andreessen](skills/andreessen/SKILL.md) — Marc Andreessen-mode decision and productivity skill. A blunt, market-first
+- [android](skills/android/SKILL.md) — Zoom Contact Center SDK for Android. Use for native Android chat/video/ZVA/scheduled callback integrations, campaign mod
+- [android-cicd](skills/android-cicd/SKILL.md) — Automated Android CI/CD pipeline to Google Play — supports TWA, React Native, Flutter, and native Android. Run npx andro
+- [android-native-dev](skills/android-native-dev/SKILL.md) — Android native application development and UI design guide. Covers Material Design 3, Kotlin/Compose development, projec
+- [angular](skills/angular/SKILL.md) — Modern Angular (v20+) expert with deep knowledge of Signals, Standalone Components, Zoneless applications, SSR/Hydration
+- [angular-developer](skills/angular-developer/SKILL.md) — Generates Angular code and provides architectural guidance. Trigger when creating projects, components, services, or HTT
+- [animate](skills/animate/SKILL.md) — Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it an
+- [animate-expo](skills/animate-expo/SKILL.md) — Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — s
+- [animated_short_film](skills/animated_short_film/SKILL.md) — Skill dựng phim hoạt hình ngắn từ đầu đến cuối trên Muse AI: thu thập yêu cầu (thời lượng, ngôn ngữ, tỷ lệ khung hình), 
+- [animation-on-scroll](skills/animation-on-scroll/SKILL.md) — Create an on-scroll animation trigger using IntersectionObserver with Tailwind-friendly animation classes and keyframes.
+- [animation-principles](skills/animation-principles/SKILL.md) — Apply animation principles — easing, staging, follow-through — to one specific UI motion. Use when tuning how an animati
+- [animation-systems](skills/animation-systems/SKILL.md) — Use when designing or implementing product-grade web motion like Stripe, Linear, Apple, and Vercel. Covers motion princi
+- [animation-vocabulary](skills/animation-vocabulary/SKILL.md) — Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term ("the bou
+- [anndata](skills/anndata/SKILL.md) — This skill should be used when working with annotated data matrices in Python, particularly for single-cell genomics ana
+- [announcement-banners](skills/announcement-banners/SKILL.md) — Use announcement banners effectively — in-app and site banners for launches, alerts, and critical messages.
+- [ansible-pro](skills/ansible-pro/SKILL.md) — Ansible guidance — inventory, playbooks, roles, idempotency, vault secrets, and reliable automation at scale.
+- [ansoff-matrix](skills/ansoff-matrix/SKILL.md) — Generate an Ansoff Matrix analysis mapping growth strategies across market penetration, market development, product deve
+- [answer-me-with-html](skills/answer-me-with-html/SKILL.md) — >-
+- [answers](skills/answers/SKILL.md) — USE FOR AI-grounded answers via OpenAI-compatible /chat/completions. Two modes: single-search (fast) or deep research (e
+- [anthropic-api-pro](skills/anthropic-api-pro/SKILL.md) — Anthropic Claude API guidance — messages API, tool use, prompt caching, extended thinking, and production patterns.
+- [antislop](skills/antislop/SKILL.md) — Anti Slop: Rules for AI Coding Agents. The core filter. Load always to stop generic AI slop.
+- [antislop-code](skills/antislop-code/SKILL.md) — Code comment hygiene for AI coding agents: remove generic AI-slop comments, keep the valuable ones, never touch the code
+- [antislop-layoutmobile](skills/antislop-layoutmobile/SKILL.md) — Mobile layout skill for antislop. Use for layouts that reflow across screen sizes, phone to desktop: grids, overflow, ta
+- [antislop-ui](skills/antislop-ui/SKILL.md) — UI and visual skill for antislop. Use when building or editing any interface: color, layout, components, motion. Load wi
+- [anyscale-guide](skills/anyscale-guide/SKILL.md) — Scale Ray workloads and serve models on Anyscale — managed Ray clusters for training and inference.
+- [ap-processor](skills/ap-processor/SKILL.md) — >
+- [api-and-interface-design](skills/api-and-interface-design/SKILL.md) — Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when cr
+- [api-design](skills/api-design/SKILL.md) — REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, an
+- [api-design-principles](skills/api-design-principles/SKILL.md) — Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developer
+- [api-design-reviewer](skills/api-design-reviewer/SKILL.md) — Comprehensive REST API design review with automated linting, breaking-change
+- [api-documentation-generator](skills/api-documentation-generator/SKILL.md) — Generate comprehensive, developer-friendly API documentation from code, including endpoints, parameters, examples, and b
+- [api-fuzzing-bug-bounty](skills/api-fuzzing-bug-bounty/SKILL.md) — This skill should be used when the user asks to "test API security", "fuzz APIs", "find IDOR vulnerabilities", "test RES
+- [api-integration-specialist](skills/api-integration-specialist/SKILL.md) — Integrate third-party APIs reliably: auth, pagination, retries, webhooks, rate limits, and contract testing. Use when co
+- [api-patterns](skills/api-patterns/SKILL.md) — API design principles and decision-making. REST vs GraphQL vs tRPC selection, response formats, versioning, pagination.
+- [api-security-best-practices](skills/api-security-best-practices/SKILL.md) — Implement secure API design patterns including authentication, authorization, input validation, rate limiting, and prote
+- [api-security-testing](skills/api-security-testing/SKILL.md) — API security testing workflow for REST and GraphQL APIs covering authentication, authorization, rate limiting, input val
+- [apitube-news-api](skills/apitube-news-api/SKILL.md) — Query the APITube News API — authenticate, search and filter worldwide news articles by keyword, entity, sentiment, sour
+- [apollo-client](skills/apollo-client/SKILL.md) — >
+- [apollo-connectors](skills/apollo-connectors/SKILL.md) — >
+- [apollo-federation](skills/apollo-federation/SKILL.md) — >
+- [apollo-kotlin](skills/apollo-kotlin/SKILL.md) — >
+- [apollo-prospect](skills/apollo-prospect/SKILL.md) — Full ICP-to-leads pipeline. Describe your ideal customer in plain English and get a ranked table of enriched decision-ma
+- [apollo-router](skills/apollo-router/SKILL.md) — >
+- [apollo-router-plugin-creator](skills/apollo-router-plugin-creator/SKILL.md) — >
+- [apollo-server](skills/apollo-server/SKILL.md) — >
+- [app-builder](skills/app-builder/SKILL.md) — Main application building orchestrator. Creates full-stack applications from natural language requests. Determines proje
+- [app-performance-monitoring](skills/app-performance-monitoring/SKILL.md) — Application performance monitoring — transactions, profiling, and finding slow code — works with any APM platform.
+- [app-store-optimization](skills/app-store-optimization/SKILL.md) — Complete App Store Optimization (ASO) toolkit for researching, optimizing, and tracking mobile app performance on Apple 
+- [app-store-preflight-skills](skills/app-store-preflight-skills/SKILL.md) — >
+- [appium-skill](skills/appium-skill/SKILL.md) — >
+- [apple-bridges](skills/apple-bridges/SKILL.md) — Use this skill whenever the user asks about Apple apps — Reminders, Calendar, Contacts, Notes, Mail, Messages (iMessage/
+- [apple-design](skills/apple-design/SKILL.md) — Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing 
+- [apply-aesthetic](skills/apply-aesthetic/SKILL.md) — Apply a visual direction — an archetype (high-end agency, editorial minimal, brutalist, soft-SaaS, dark-tech) or one of 
+- [aquila-guide](skills/aquila-guide/SKILL.md) — Build with BAAI's Aquila models — open bilingual models from Beijing's academy with research transparency.
+- [arboreto](skills/arboreto/SKILL.md) — Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). Use when 
+- [archify](skills/archify/SKILL.md) — Create polished, validated architecture, workflow, sequence, data-flow, and lifecycle/state diagrams as explorable stand
+- [archify-archify](skills/archify-archify/SKILL.md) — Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall
+- [archify-review](skills/archify-review/SKILL.md) — Review Archify issues, PRs, or code through value, cost, and impact to support evidence-based maintenance decisions. Use
+- [architecture](skills/architecture/SKILL.md) — Architectural decision-making framework. Requirements analysis, trade-off evaluation, ADR documentation. Use when making
+- [architecture-decision-records](skills/architecture-decision-records/SKILL.md) — Comprehensive patterns for creating, maintaining, and managing Architecture Decision Records (ADRs) that capture the con
+- [architecture-patterns](skills/architecture-patterns/SKILL.md) — Master proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Desi
+- [argo-cd-pro](skills/argo-cd-pro/SKILL.md) — Argo CD guidance — GitOps workflows, Application manifests, sync strategies, AppProjects, and multi-cluster ops.
+- [article-writing](skills/article-writing/SKILL.md) — Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice der
+- [artifacts-builder](skills/artifacts-builder/SKILL.md) — Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (
+- [ask-matt](skills/ask-matt/SKILL.md) — Ask which skill or flow fits your situation. A router over the skills in this collection.
+- [ask-sonner](skills/ask-sonner/SKILL.md) — Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loa
+- [aspnet-core](skills/aspnet-core/SKILL.md) — Build, review, refactor, or architect ASP.NET Core web applications using current official guidance for .NET web develop
+- [assessment-validity-checker](skills/assessment-validity-checker/SKILL.md) — Audit a proposed assessment for construct validity, reliability, and alignment to learning objectives. Use when reviewin
+- [astro](skills/astro/SKILL.md) — Build content-focused websites with Astro — zero JS by default, islands architecture, multi-framework components, and Ma
+- [astrometry-basics](skills/astrometry-basics/SKILL.md) — Precision position measurement — proper motions, parallaxes, reference frames, and working with Gaia data.
+- [astropy](skills/astropy/SKILL.md) — Comprehensive Python library for astronomy and astrophysics. This skill should be used when working with astronomical da
+- [async-python-patterns](skills/async-python-patterns/SKILL.md) — Comprehensive guidance for implementing asynchronous Python applications using asyncio, concurrent programming patterns,
+- [atmosphere-background](skills/atmosphere-background/SKILL.md) — Create a dark atmospheric background with drifting vertical light folds, screen-blended glow, and a concentrated luminou
+- [atmospheric-chemistry-basics](skills/atmospheric-chemistry-basics/SKILL.md) — Tropospheric and stratospheric chemistry — ozone, aerosols, lifetimes, and reading chemical transport model output.
+- [atomicmail](skills/atomicmail/SKILL.md) — Read and write email through the Atomic Mail from an AI agent. Handles proof-of-work authentication and JMAP so the agen
+- [attach-db](skills/attach-db/SKILL.md) — >
+- [audio-pro](skills/audio-pro/SKILL.md) — Handle professional audio tasks with recording, editing, mixing basics, formats, and loudness standards.
+- [audio-tldr](skills/audio-tldr/SKILL.md) — Summarize videos, audio files, and podcasts into key takeaways. Give it a YouTube/podcast URL or a local audio/video fil
+- [audit-ai-design-slop](skills/audit-ai-design-slop/SKILL.md) — Audit websites, apps, screenshots, mockups, and design code for harmful AI-design clichés, generic generated defaults, a
+- [audit-context-building](skills/audit-context-building/SKILL.md) — Understand a codebase before looking for bugs in it - what each function assumes, what it guarantees, and what it depend
+- [audit-design-system](skills/audit-design-system/SKILL.md) — Analyze, audit, inventory, and document an existing Figma design system through the Figma MCP server — components, varia
+- [audit-support](skills/audit-support/SKILL.md) — Support SOX 404 compliance with control testing methodology, sample selection, and documentation standards. Use when gen
+- [auteur](skills/auteur/SKILL.md) — Design and build complete web experiences from scratch — award-level product and marketing pages, cinematic scroll-direc
+- [auth-pro](skills/auth-pro/SKILL.md) — Implement web authentication: sessions, OAuth/OIDC, MFA, passwordless, and session security. Use when adding login and a
+- [auto-editor](skills/auto-editor/SKILL.md) — Record a microphone or edit video/audio with the auto-editor CLI — cut out dead space (silence, motionlessness, black fr
+- [auto-editor-effects](skills/auto-editor-effects/SKILL.md) — Apply actions and animations to sections of a video/audio with auto-editor — change speed, duck or fade volume, de-ess, 
+- [auto-editor-export](skills/auto-editor-export/SKILL.md) — Export auto-editor's edit or microphone recording to a video editor (Premiere, DaVinci Resolve, Final Cut Pro, ShotCut, 
+- [auto-editor-transcribe](skills/auto-editor-transcribe/SKILL.md) — Transcribe a media file or live microphone to text or subtitles with auto-editor's whisper subcommand, then edit by spok
+- [auto-editor-transitions](skills/auto-editor-transitions/SKILL.md) — Add transitions at auto-editor's cuts — cross-dissolves, Premiere Pro's transitions (push, clock-wipe, glitch, page-peel
+- [autoclip](skills/autoclip/SKILL.md) — >-
+- [autogen-guide](skills/autogen-guide/SKILL.md) — Build conversational multi-agent systems with AutoGen — agent types, group chats, and orchestration patterns.
+- [automation-builder](skills/automation-builder/SKILL.md) — Build workflow automations — triggers, actions, conditional logic, error handling, and maintainable automation design.
+- [autonomous-agent-patterns](skills/autonomous-agent-patterns/SKILL.md) — A pattern catalog for autonomous agents — ReAct, plan-and-execute, reflection, multi-agent debate, toolformer-style tool
+- [autonomous-agents](skills/autonomous-agents/SKILL.md) — Build agents that work toward goals with minimal supervision — goal decomposition, self-correction loops, safe autonomy 
+- [autonomous-research](skills/autonomous-research/SKILL.md) — An 18-agent pipeline that turns one topic line into a drafted
+- [avalonia-layout-zafiro](skills/avalonia-layout-zafiro/SKILL.md) — Guidelines for modern Avalonia UI layout using Zafiro.Avalonia, emphasizing shared styles, generic components, and avoid
+- [avalonia-viewmodels-zafiro](skills/avalonia-viewmodels-zafiro/SKILL.md) — Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI.
+- [avalonia-zafiro-development](skills/avalonia-zafiro-development/SKILL.md) — Mandatory skills, conventions, and behavioral rules for Avalonia UI development using the Zafiro toolkit.
+- [avatar-extraction](skills/avatar-extraction/SKILL.md) — Use when you need to define exactly who the buyer is, what they want, what they’ve tried, and what’s driving their decis
+- [avoid-ai-writing](skills/avoid-ai-writing/SKILL.md) — Audit and rewrite content to remove AI writing patterns ("AI-isms"). Use this skill when asked to "remove AI-isms," "cle
+- [aws-penetration-testing](skills/aws-penetration-testing/SKILL.md) — This skill should be used when the user asks to "pentest AWS", "test AWS security", "enumerate IAM", "exploit cloud infr
+- [aws-pro](skills/aws-pro/SKILL.md) — AWS guidance — core services, IAM least privilege, networking, cost control, and production architecture patterns.
+- [aws-serverless](skills/aws-serverless/SKILL.md) — Specialized skill for building production-ready serverless applications on AWS. Covers Lambda functions, API Gateway, Dy
+- [azure-ai-anomalydetector-java](skills/azure-ai-anomalydetector-java/SKILL.md) — Build anomaly detection applications with Azure AI Anomaly Detector SDK for Java. Use when implementing univariate/multi
+- [azure-ai-contentsafety-java](skills/azure-ai-contentsafety-java/SKILL.md) — Build content moderation applications with Azure AI Content Safety SDK for Java. Use when implementing text/image analys
+- [azure-ai-contentsafety-py](skills/azure-ai-contentsafety-py/SKILL.md) — |
+- [azure-ai-contentunderstanding-py](skills/azure-ai-contentunderstanding-py/SKILL.md) — |
+- [azure-ai-document-intelligence-dotnet](skills/azure-ai-document-intelligence-dotnet/SKILL.md) — |
+- [azure-ai-formrecognizer-java](skills/azure-ai-formrecognizer-java/SKILL.md) — |
+- [azure-ai-ml-py](skills/azure-ai-ml-py/SKILL.md) — |
+- [azure-ai-openai-dotnet](skills/azure-ai-openai-dotnet/SKILL.md) — |
+- [azure-ai-projects-dotnet](skills/azure-ai-projects-dotnet/SKILL.md) — |
+- [azure-ai-projects-java](skills/azure-ai-projects-java/SKILL.md) — |
+- [azure-ai-projects-py](skills/azure-ai-projects-py/SKILL.md) — Build AI applications using the Azure AI Projects Python SDK (azure-ai-projects). Use when working with Foundry project 
+- [azure-ai-textanalytics-py](skills/azure-ai-textanalytics-py/SKILL.md) — |
+- [azure-ai-transcription-py](skills/azure-ai-transcription-py/SKILL.md) — |
+- [azure-ai-translation-document-py](skills/azure-ai-translation-document-py/SKILL.md) — |
+- [azure-ai-translation-text-py](skills/azure-ai-translation-text-py/SKILL.md) — |
+- [azure-ai-vision-imageanalysis-java](skills/azure-ai-vision-imageanalysis-java/SKILL.md) — Build image analysis applications with Azure AI Vision SDK for Java. Use when implementing image captioning, OCR text ex
+- [azure-ai-vision-imageanalysis-py](skills/azure-ai-vision-imageanalysis-py/SKILL.md) — |
+- [azure-ai-voicelive-dotnet](skills/azure-ai-voicelive-dotnet/SKILL.md) — |
+- [azure-ai-voicelive-java](skills/azure-ai-voicelive-java/SKILL.md) — |
+- [azure-ai-voicelive-py](skills/azure-ai-voicelive-py/SKILL.md) — Build real-time voice AI applications using Azure AI Voice Live SDK (azure-ai-voicelive). Use this skill when creating P
+- [azure-appconfiguration-java](skills/azure-appconfiguration-java/SKILL.md) — |
+- [azure-appconfiguration-py](skills/azure-appconfiguration-py/SKILL.md) — |
+- [azure-communication-callautomation-java](skills/azure-communication-callautomation-java/SKILL.md) — Build call automation workflows with Azure Communication Services Call Automation Java SDK. Use when implementing IVR sy
+- [azure-communication-callingserver-java](skills/azure-communication-callingserver-java/SKILL.md) — Azure Communication Services CallingServer (legacy) Java SDK. Note - This SDK is deprecated. Use azure-communication-cal
+- [azure-communication-chat-java](skills/azure-communication-chat-java/SKILL.md) — Build real-time chat applications with Azure Communication Services Chat Java SDK. Use when implementing chat threads, m
+- [azure-communication-common-java](skills/azure-communication-common-java/SKILL.md) — Azure Communication Services common utilities for Java. Use when working with CommunicationTokenCredential, user identif
+- [azure-communication-sms-java](skills/azure-communication-sms-java/SKILL.md) — Send SMS messages with Azure Communication Services SMS Java SDK. Use when implementing SMS notifications, alerts, OTP d
+- [azure-compute-batch-java](skills/azure-compute-batch-java/SKILL.md) — |-
+- [azure-containerregistry-py](skills/azure-containerregistry-py/SKILL.md) — |
+- [azure-cosmos-db-py](skills/azure-cosmos-db-py/SKILL.md) — Build Azure Cosmos DB NoSQL services with Python/FastAPI following production-grade patterns. Use when implementing data
+- [azure-cosmos-java](skills/azure-cosmos-java/SKILL.md) — |
+- [azure-cosmos-py](skills/azure-cosmos-py/SKILL.md) — |
+- [azure-cosmos-rust](skills/azure-cosmos-rust/SKILL.md) — |
+- [azure-data-tables-java](skills/azure-data-tables-java/SKILL.md) — Build table storage applications with Azure Tables SDK for Java. Use when working with Azure Table Storage or Cosmos DB 
+- [azure-data-tables-py](skills/azure-data-tables-py/SKILL.md) — |
+- [azure-eventgrid-dotnet](skills/azure-eventgrid-dotnet/SKILL.md) — |
+- [azure-eventgrid-java](skills/azure-eventgrid-java/SKILL.md) — Build event-driven applications with Azure Event Grid SDK for Java. Use when publishing events, implementing pub/sub pat
+- [azure-eventgrid-py](skills/azure-eventgrid-py/SKILL.md) — |
+- [azure-eventhub-dotnet](skills/azure-eventhub-dotnet/SKILL.md) — |
+- [azure-eventhub-java](skills/azure-eventhub-java/SKILL.md) — Build real-time streaming applications with Azure Event Hubs SDK for Java. Use when implementing event streaming, high-t
+- [azure-eventhub-py](skills/azure-eventhub-py/SKILL.md) — |
+- [azure-eventhub-rust](skills/azure-eventhub-rust/SKILL.md) — |
+- [azure-functions](skills/azure-functions/SKILL.md) — Expert patterns for Azure Functions development including isolated worker model, Durable Functions orchestration, cold s
+- [azure-identity-dotnet](skills/azure-identity-dotnet/SKILL.md) — |
+- [azure-identity-java](skills/azure-identity-java/SKILL.md) — Azure Identity library for Java authentication with Azure services. Use when implementing DefaultAzureCredential, manage
+- [azure-identity-py](skills/azure-identity-py/SKILL.md) — |
+- [azure-identity-rust](skills/azure-identity-rust/SKILL.md) — |
+- [azure-identity-ts](skills/azure-identity-ts/SKILL.md) — Authenticate to Azure services using Azure Identity library for JavaScript (@azure/identity). Use when configuring authe
+- [azure-keyvault-certificates-rust](skills/azure-keyvault-certificates-rust/SKILL.md) — |
+- [azure-keyvault-keys-rust](skills/azure-keyvault-keys-rust/SKILL.md) — |
+- [azure-keyvault-py](skills/azure-keyvault-py/SKILL.md) — |
+- [azure-keyvault-secrets-rust](skills/azure-keyvault-secrets-rust/SKILL.md) — |
+- [azure-maps-search-dotnet](skills/azure-maps-search-dotnet/SKILL.md) — |
+- [azure-messaging-webpubsub-java](skills/azure-messaging-webpubsub-java/SKILL.md) — Build real-time web applications with Azure Web PubSub SDK for Java. Use when implementing WebSocket-based messaging, li
+- [azure-messaging-webpubsubservice-py](skills/azure-messaging-webpubsubservice-py/SKILL.md) — |
+- [azure-mgmt-apicenter-dotnet](skills/azure-mgmt-apicenter-dotnet/SKILL.md) — |
+- [azure-mgmt-apicenter-py](skills/azure-mgmt-apicenter-py/SKILL.md) — |
+- [azure-mgmt-apimanagement-dotnet](skills/azure-mgmt-apimanagement-dotnet/SKILL.md) — |
+- [azure-mgmt-apimanagement-py](skills/azure-mgmt-apimanagement-py/SKILL.md) — |
+- [azure-mgmt-applicationinsights-dotnet](skills/azure-mgmt-applicationinsights-dotnet/SKILL.md) — |
+- [azure-mgmt-arizeaiobservabilityeval-dotnet](skills/azure-mgmt-arizeaiobservabilityeval-dotnet/SKILL.md) — Azure Resource Manager SDK for Arize AI Observability and Evaluation (.NET). Use when managing Arize AI organizations \n
+- [azure-mgmt-botservice-dotnet](skills/azure-mgmt-botservice-dotnet/SKILL.md) — |
+- [azure-mgmt-botservice-py](skills/azure-mgmt-botservice-py/SKILL.md) — |-
+- [azure-mgmt-fabric-dotnet](skills/azure-mgmt-fabric-dotnet/SKILL.md) — |
+- [azure-mgmt-fabric-py](skills/azure-mgmt-fabric-py/SKILL.md) — |-
+- [azure-mgmt-mongodbatlas-dotnet](skills/azure-mgmt-mongodbatlas-dotnet/SKILL.md) — Manage MongoDB Atlas Organizations as Azure ARM resources using Azure.ResourceManager.MongoDBAtlas SDK. Use when creatin
+- [azure-mgmt-weightsandbiases-dotnet](skills/azure-mgmt-weightsandbiases-dotnet/SKILL.md) — |
+- [azure-microsoft-playwright-testing-ts](skills/azure-microsoft-playwright-testing-ts/SKILL.md) — Run Playwright tests at scale using Azure Playwright Workspaces (formerly Microsoft Playwright Testing). Use when scalin
+- [azure-monitor-ingestion-java](skills/azure-monitor-ingestion-java/SKILL.md) — |
+- [azure-monitor-ingestion-py](skills/azure-monitor-ingestion-py/SKILL.md) — |
+- [azure-monitor-opentelemetry-exporter-java](skills/azure-monitor-opentelemetry-exporter-java/SKILL.md) — |
+- [azure-monitor-opentelemetry-exporter-py](skills/azure-monitor-opentelemetry-exporter-py/SKILL.md) — |
+- [azure-monitor-opentelemetry-py](skills/azure-monitor-opentelemetry-py/SKILL.md) — |
+- [azure-monitor-query-java](skills/azure-monitor-query-java/SKILL.md) — |
+- [azure-monitor-query-py](skills/azure-monitor-query-py/SKILL.md) — |
+- [azure-openai-guide](skills/azure-openai-guide/SKILL.md) — Use OpenAI models on Azure — enterprise deployment with private networking, compliance, and managed scaling.
+- [azure-pro](skills/azure-pro/SKILL.md) — Azure guidance — subscriptions and RBAC, networking, AKS/App Service choices, Entra ID, and cost management.
+- [azure-resource-manager-cosmosdb-dotnet](skills/azure-resource-manager-cosmosdb-dotnet/SKILL.md) — |
+- [azure-resource-manager-durabletask-dotnet](skills/azure-resource-manager-durabletask-dotnet/SKILL.md) — |
+- [azure-resource-manager-mysql-dotnet](skills/azure-resource-manager-mysql-dotnet/SKILL.md) — |
+- [azure-resource-manager-playwright-dotnet](skills/azure-resource-manager-playwright-dotnet/SKILL.md) — |
+- [azure-resource-manager-postgresql-dotnet](skills/azure-resource-manager-postgresql-dotnet/SKILL.md) — |
+- [azure-resource-manager-redis-dotnet](skills/azure-resource-manager-redis-dotnet/SKILL.md) — |
+- [azure-resource-manager-sql-dotnet](skills/azure-resource-manager-sql-dotnet/SKILL.md) — |
+- [azure-search-documents-dotnet](skills/azure-search-documents-dotnet/SKILL.md) — |
+- [azure-search-documents-py](skills/azure-search-documents-py/SKILL.md) — |
+- [azure-security-keyvault-keys-dotnet](skills/azure-security-keyvault-keys-dotnet/SKILL.md) — |
+- [azure-security-keyvault-keys-java](skills/azure-security-keyvault-keys-java/SKILL.md) — Azure Key Vault Keys Java SDK for cryptographic key management. Use when creating, managing, or using RSA/EC keys, perfo
+- [azure-security-keyvault-secrets-java](skills/azure-security-keyvault-secrets-java/SKILL.md) — Azure Key Vault Secrets Java SDK for secret management. Use when storing, retrieving, or managing passwords, API keys, c
+- [azure-servicebus-dotnet](skills/azure-servicebus-dotnet/SKILL.md) — |
+- [azure-servicebus-py](skills/azure-servicebus-py/SKILL.md) — |
+- [azure-speech-to-text-rest-py](skills/azure-speech-to-text-rest-py/SKILL.md) — |-
+- [azure-storage-blob-java](skills/azure-storage-blob-java/SKILL.md) — Build blob storage applications with Azure Storage Blob SDK for Java. Use when uploading, downloading, or managing files
+- [azure-storage-blob-py](skills/azure-storage-blob-py/SKILL.md) — |
+- [azure-storage-blob-rust](skills/azure-storage-blob-rust/SKILL.md) — |
+- [azure-storage-file-datalake-py](skills/azure-storage-file-datalake-py/SKILL.md) — |
+- [azure-storage-file-share-py](skills/azure-storage-file-share-py/SKILL.md) — |-
+- [azure-storage-queue-py](skills/azure-storage-queue-py/SKILL.md) — |
+- [azure-verified-modules](skills/azure-verified-modules/SKILL.md) — Azure Verified Modules (AVM) requirements and best practices for developing certified Azure Terraform modules. Use when 
+- [b2b-demand-gen](skills/b2b-demand-gen/SKILL.md) — Generate B2B pipeline — campaign strategy, multi-channel programs, SDR alignment, and pipeline measurement.
+- [babel-pro](skills/babel-pro/SKILL.md) — Configure Babel: presets, plugins, env-specific builds, polyfills, and performance. Use when maintaining Babel-based too
+- [babyagi-pattern](skills/babyagi-pattern/SKILL.md) — Build autonomous task-driven agents with the BabyAGI loop — task creation, prioritization, and execution from a single o
+- [backend-architect](skills/backend-architect/SKILL.md) — Expert backend architect specializing in scalable API design, microservices architecture, and distributed systems.
+- [backend-dev-guidelines](skills/backend-dev-guidelines/SKILL.md) — Comprehensive backend development guide for Node.js/Express/TypeScript microservices. Use when creating routes, controll
+- [backend-to-frontend-handoff-docs](skills/backend-to-frontend-handoff-docs/SKILL.md) — Create API handoff documentation for frontend developers. Use when backend work is complete and needs to be documented f
+- [background-grid-webgl](skills/background-grid-webgl/SKILL.md) — Create a perspective WebGL background grid with fading lines, subtle particle haze, slow forward drift, and gentle camer
+- [backlink-guard](skills/backlink-guard/SKILL.md) — Check a link source before submitting a site to it, verify a listing after it goes live, and audit a site's own backlink
+- [backup-strategist](skills/backup-strategist/SKILL.md) — Design backup strategies that survive real disasters: 3-2-1 rule, versioning, testing restores, and covering all devices
+- [backup-strategy](skills/backup-strategy/SKILL.md) — Designing backup strategies for PaaS-hosted apps — what to back up, how often, and proving restores work.
+- [baichuan-guide](skills/baichuan-guide/SKILL.md) — Build with Baichuan's open models — bilingual Chinese-English models for general and specialized tasks.
+- [baijiahao-upload](skills/baijiahao-upload/SKILL.md) — 使用 social-auto-upload 的 `sau baijiahao` 登录百家号、检查账号并发布视频。Use when 用户要向百家号发布视频或核验百家号登录状态。
+- [banner-design](skills/banner-design/SKILL.md) — Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with op
+- [base64-pro](skills/base64-pro/SKILL.md) — Encode and decode Base64 correctly with URL-safe variants, padding rules, and binary handling.
+- [baseten-guide](skills/baseten-guide/SKILL.md) — Deploy ML models to production with Baseten — high-performance inference with autoscaling and custom runtimes.
+- [bash-linux](skills/bash-linux/SKILL.md) — Bash/Linux terminal patterns. Critical commands, piping, error handling, scripting. Use when working on macOS or Linux s
+- [bash-pro](skills/bash-pro/SKILL.md) — Bash scripting guidance — safe scripting patterns, quoting, error handling, pipes, and maintainable shell code.
+- [battery-materials](skills/battery-materials/SKILL.md) — Battery science fundamentals — cell components, electrochemistry metrics, testing protocols, and degradation analysis.
+- [bayesian-statistics](skills/bayesian-statistics/SKILL.md) — Bayesian data analysis — priors, likelihoods, posterior computation, model comparison, and honest reporting.
+- [beachhead-segment](skills/beachhead-segment/SKILL.md) — Identify the first beachhead market segment for a product launch. Evaluates segments against burning pain, willingness t
+- [beam-glow-states](skills/beam-glow-states/SKILL.md) — Create React loading, processing, selected, current, focus, and pressed states with the border-beam package's animated e
+- [beautiful-prose](skills/beautiful-prose/SKILL.md) — A hard-edged writing style contract for timeless, forceful English prose without modern AI tics. Use when users ask for 
+- [beautiful-shadows](skills/beautiful-shadows/SKILL.md) — Apply exact Tailwind arbitrary shadow utilities for polished, layered neutral elevation. Use when compact cards, control
+- [bedrock-guide](skills/bedrock-guide/SKILL.md) — Build on AWS with Amazon Bedrock — managed foundation models, agents, knowledge bases, and guardrails.
+- [behat-skill](skills/behat-skill/SKILL.md) — >
+- [behave-skill](skills/behave-skill/SKILL.md) — >
+- [behavioral-data-analysis](skills/behavioral-data-analysis/SKILL.md) — Analyzing behavioral experiment data — RT/accuracy preprocessing, mixed-effects models, and robust inference.
+- [behavioral-modes](skills/behavioral-modes/SKILL.md) — AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt behavior based on ta
+- [behavioural-analytics](skills/behavioural-analytics/SKILL.md) — Read funnels, retention curves, and event data as a designer — separating a design problem from a tracking artefact. Use
+- [benchling-integration](skills/benchling-integration/SKILL.md) — Benchling R&D platform integration. Access registry (DNA, proteins), inventory, ELN entries, workflows via API, build Be
+- [best-practices](skills/best-practices/SKILL.md) — Apply modern web development best practices for security, compatibility, and code quality. Use when asked to "apply best
+- [better-auth-best-practices](skills/better-auth-best-practices/SKILL.md) — Configure Better Auth server and client, set up database adapters, manage sessions, add plugins, and handle environment 
+- [better-design](skills/better-design/SKILL.md) — Build, improve, and review production interfaces with the Better Design MCP. Use for frontend design, UI, UX, interactio
+- [better-writing](skills/better-writing/SKILL.md) — Rewrite, draft, and review prose so it is clear, specific, human, and fits its context. Use when improving emails, repor
+- [bg-removal](skills/bg-removal/SKILL.md) — Background removal craft: model selection (u2net vs u2net_human_seg), alpha matting for fine edges, asset-prep workflow.
+- [bigquery-basics](skills/bigquery-basics/SKILL.md) — >-
+- [bilibili-upload](skills/bilibili-upload/SKILL.md) — 当 agent 需要通过已安装的 `sau` CLI 完成 Bilibili 登录、账号校验或视频上传时使用这个 skill。优先使用 `sau bilibili ...`，程序会自动准备 `biliup`，不要求用户手动安装。
+- [billing](skills/billing/SKILL.md) — Hostinger Billing API for catalog browsing, payment method management, and subscription control. Use when checking prici
+- [binance-agentic-wallet](skills/binance-agentic-wallet/SKILL.md) — |
+- [bio-research-scvi-tools](skills/bio-research-scvi-tools/SKILL.md) — Deep learning for single-cell analysis using scvi-tools. This skill should be used when users need (1) data integration 
+- [bio-research-start](skills/bio-research-start/SKILL.md) — Set up your bio-research environment and explore available tools. Use when first getting oriented with the plugin, check
+- [bioinformatics-pro](skills/bioinformatics-pro/SKILL.md) — End-to-end bioinformatics analysis — sequence QC, alignment, and omics pipelines for research data.
+- [biomni](skills/biomni/SKILL.md) — Autonomous biomedical AI agent framework for executing complex research tasks across genomics, drug discovery, molecular
+- [biopython](skills/biopython/SKILL.md) — Primary Python toolkit for molecular biology. Preferred for Python-based PubMed/NCBI queries (Bio.Entrez), sequence mani
+- [biorxiv-database](skills/biorxiv-database/SKILL.md) — Efficient database search tool for bioRxiv preprint server. Use this skill when searching for life sciences preprints by
+- [bioservices](skills/bioservices/SKILL.md) — Primary Python tool for 40+ bioinformatics services. Preferred for multi-database workflows: UniProt, KEGG, ChEMBL, PubC
+- [biosketch-craft](skills/biosketch-craft/SKILL.md) — Writing biosketches that build reviewer confidence — personal statement, contributions, and honest positioning.
+- [biostatistics](skills/biostatistics/SKILL.md) — Statistical methods for biology and medicine — study design, hypothesis testing, regression, and survival analysis.
+- [birdview](skills/birdview/SKILL.md) — Show evidence-linked architecture, constraints and change scope, or review architecture improvement opportunities. Use f
+- [bitbucket-pro](skills/bitbucket-pro/SKILL.md) — Master Bitbucket: Pipelines CI/CD, pull request workflow, branch permissions, and Jira integration. Use when building Bi
+- [bitwarden-pro](skills/bitwarden-pro/SKILL.md) — Master Bitwarden: vaults, collections, self-hosting options, CLI, and organization administration. Use when using Bitwar
+- [bklit-ui](skills/bklit-ui/SKILL.md) — >
+- [blender-addon-engineer](skills/blender-addon-engineer/SKILL.md) — Blender tooling specialist - Builds Python add-ons, asset validators, exporters, and pipeline automations that turn repe
+- [bleu](skills/bleu/SKILL.md) — Use this skill whenever a developer wants to turn an idea into a complete, production-ready, end-to-end system plan BEFO
+- [blockrun](skills/blockrun/SKILL.md) — Use when user needs capabilities Claude lacks (image generation, real-time X/Twitter data) or explicitly requests extern
+- [blog](skills/blog/SKILL.md) — >
+- [blog-analyze](skills/blog-analyze/SKILL.md) — >
+- [blog-audio](skills/blog-audio/SKILL.md) — >
+- [blog-audit](skills/blog-audit/SKILL.md) — >
+- [blog-brand](skills/blog-brand/SKILL.md) — >
+- [blog-brief](skills/blog-brief/SKILL.md) — >
+- [blog-calendar](skills/blog-calendar/SKILL.md) — >
+- [blog-cannibalization](skills/blog-cannibalization/SKILL.md) — >
+- [blog-chart](skills/blog-chart/SKILL.md) — >
+- [blog-cluster](skills/blog-cluster/SKILL.md) — >
+- [blog-decay](skills/blog-decay/SKILL.md) — Detect content decay from Google Search Console exports by comparing current and previous page performance, flagging qua
+- [blog-discourse](skills/blog-discourse/SKILL.md) — >
+- [blog-factcheck](skills/blog-factcheck/SKILL.md) — >
+- [blog-flow](skills/blog-flow/SKILL.md) — >
+- [blog-geo](skills/blog-geo/SKILL.md) — >
+- [blog-google](skills/blog-google/SKILL.md) — >
+- [blog-image](skills/blog-image/SKILL.md) — >
+- [blog-locale-audit](skills/blog-locale-audit/SKILL.md) — >
+- [blog-localize](skills/blog-localize/SKILL.md) — >
+- [blog-multilingual](skills/blog-multilingual/SKILL.md) — >
+- [blog-notebooklm](skills/blog-notebooklm/SKILL.md) — >
+- [blog-outline](skills/blog-outline/SKILL.md) — >
+- [blog-persona](skills/blog-persona/SKILL.md) — >
+- [blog-repurpose](skills/blog-repurpose/SKILL.md) — >
+- [blog-rewrite](skills/blog-rewrite/SKILL.md) — >
+- [blog-schema](skills/blog-schema/SKILL.md) — >
+- [blog-seo-check](skills/blog-seo-check/SKILL.md) — >
+- [blog-strategy](skills/blog-strategy/SKILL.md) — >
+- [blog-style](skills/blog-style/SKILL.md) — Learn author writing style from 5 to 10 existing blog posts and generate a voice profile for /blog style learn, VOICE.md
+- [blog-taxonomy](skills/blog-taxonomy/SKILL.md) — >
+- [blog-translate](skills/blog-translate/SKILL.md) — >
+- [blog-write](skills/blog-write/SKILL.md) — >
+- [bloom](skills/bloom/SKILL.md) — Bloom financial harness: balances, payments, trades, wallet. The programmable financial harness for AI agents. Use when 
+- [blue-cloudy-clean-modern](skills/blue-cloudy-clean-modern/SKILL.md) — Create a clean modern design system with a luminous blue sky atmosphere, soft drifting cloud light, minimal white framin
+- [blue-laser-clean-glass-layout](skills/blue-laser-clean-glass-layout/SKILL.md) — Create a clean dark glass layout system with a thin blue laser atmosphere, frosted premium shells, and polished dashboar
+- [blue-teamer](skills/blue-teamer/SKILL.md) — Strengthen defensive security operations — detection engineering, hardening, monitoring, and continuous defense improvem
+- [blueprint](skills/blueprint/SKILL.md) — Use when the deliverable is WordPress Playground Blueprint JSON or a Blueprint bundle, including creating, editing, revi
+- [book-serif-index](skills/book-serif-index/SKILL.md) — Create an archival book-reader design system with serif-led pages, mono index navigation, aged paper surfaces, margin no
+- [book-to-skill](skills/book-to-skill/SKILL.md) — Converts books, documentation folders, and source collections (PDF, EPUB,
+- [bookmark-manager](skills/bookmark-manager/SKILL.md) — Build a bookmark system you'll actually use: capture, tagging, retrieval, and regular pruning. Use when bookmarks pile u
+- [boss-zhipin-scraper](skills/boss-zhipin-scraper/SKILL.md) — Scrape BOSS直聘 (job listing site) via Chrome CDP. Searches jobs by keyword/city/filters, fetches JD details, outputs stru
+- [brag](skills/brag/SKILL.md) — Turn the current project website into a short, polished, shareable launch video using Hyperframes. Use when someone says
+- [brag-slim](skills/brag-slim/SKILL.md) — Turn a project directory or a website URL into a short, shareable launch video with music, motion, and share copy. One f
+- [brain-computer-interfaces](skills/brain-computer-interfaces/SKILL.md) — BCI design and evaluation — signal decoding, calibration, closed-loop paradigms, and performance metrics.
+- [brain-connectivity-analysis](skills/brain-connectivity-analysis/SKILL.md) — Structural and functional brain connectivity — tractography, functional networks, and graph-theoretic analysis.
+- [brainstorm-experiments-existing](skills/brainstorm-experiments-existing/SKILL.md) — Design experiments to test assumptions for an existing product — prototypes, A/B tests, spikes, and other low-effort val
+- [brainstorm-experiments-new](skills/brainstorm-experiments-new/SKILL.md) — Design lean startup experiments (pretotypes) for a new product. Creates XYZ hypotheses and suggests low-effort validatio
+- [brainstorm-ideas-existing](skills/brainstorm-ideas-existing/SKILL.md) — Brainstorm product ideas for an existing product using multi-perspective ideation from PM, Designer, and Engineer viewpo
+- [brainstorm-ideas-new](skills/brainstorm-ideas-new/SKILL.md) — Brainstorm feature ideas for a new product in initial discovery from PM, Designer, and Engineer perspectives. Use when s
+- [brainstorm-okrs](skills/brainstorm-okrs/SKILL.md) — Brainstorm team-level OKRs aligned with company objectives — qualitative objectives with measurable key results. Use whe
+- [brainstorming](skills/brainstorming/SKILL.md) — Structured ideation for technical problems: divergent generation, constraint framing, and convergent selection. Use when
+- [brand](skills/brand/SKILL.md) — Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, t
+- [brand-discovery](skills/brand-discovery/SKILL.md) — >-
+- [brand-guidelines](skills/brand-guidelines/SKILL.md) — Build and apply brand guidelines — voice, visual identity, and usage rules that keep every touchpoint consistent.
+- [brand-guidelines-anthropic](skills/brand-guidelines-anthropic/SKILL.md) — Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic'
+- [brand-guidelines-community](skills/brand-guidelines-community/SKILL.md) — Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic'
+- [brand-identity](skills/brand-identity/SKILL.md) — Build complete brand identity systems with strategy, visual language, voice, and usage guidelines.
+- [brand-launch-video-star](skills/brand-launch-video-star/SKILL.md) — Create fast, high-impact 15-30 second brand and product marketing videos from an official company website, verified bran
+- [brand-review](skills/brand-review/SKILL.md) — Review content against your brand voice, style guide, and messaging pillars, flagging deviations by severity with specif
+- [brand-style](skills/brand-style/SKILL.md) — >
+- [brand-voice](skills/brand-voice/SKILL.md) — Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that 
+- [brand-voice-enforcement](skills/brand-voice-enforcement/SKILL.md) — >
+- [brandkit](skills/brandkit/SKILL.md) — Generate a complete, accessible brand design system from a brief — primitive → semantic → component DTCG tokens (color, 
+- [brenda-database](skills/brenda-database/SKILL.md) — Access BRENDA enzyme database via SOAP API. Retrieve kinetic parameters (Km, kcat), reaction equations, organism data, a
+- [brewpage-publish](skills/brewpage-publish/SKILL.md) — Prepare BrewPage drafts, publish supplied content or a new page, and update a specific BrewPage publication. Supports HT
+- [brief](skills/brief/SKILL.md) — Generate contextual briefings for legal work — daily summary, topic research, or incident response. Use when starting yo
+- [bright-data-best-practices](skills/bright-data-best-practices/SKILL.md) — Build production-ready Bright Data integrations with best practices baked in. Reference documentation for developers usi
+- [bright-green-tech-system-webgl](skills/bright-green-tech-system-webgl/SKILL.md) — Create a bright-green technical design system with structured split layouts, hard-framed dark surfaces, mono utility lab
+- [brightdata-local-search](skills/brightdata-local-search/SKILL.md) — Set up and run local web searches using Bright Data SERP API with the unfancy-search pipeline (query expansion, SERP ret
+- [bro](skills/bro/SKILL.md) — Re-explain the previous assistant message, or any text typed after the command, in a much simpler way. For when a reply 
+- [broken-authentication](skills/broken-authentication/SKILL.md) — This skill should be used when the user asks to "test for broken authentication vulnerabilities", "assess session manage
+- [broll-planning](skills/broll-planning/SKILL.md) — B-roll planning: stock vs AI-generated decision matrix, search-query construction, footage quality evaluation.
+- [browser-act](skills/browser-act/SKILL.md) — Browser automation CLI for AI agents. NEVER run browser-act commands directly via Bash — always invoke this skill first.
+- [browser-automation](skills/browser-automation/SKILL.md) — Browser automation powers web testing, scraping, and AI agent interactions. The difference between a flaky script and a 
+- [browser-extension-builder](skills/browser-extension-builder/SKILL.md) — Expert in building browser extensions that solve real problems - Chrome, Firefox, and cross-browser extensions. Covers e
+- [browser-qa](skills/browser-qa/SKILL.md) — Use this skill to automate visual testing and UI interaction verification using browser automation after deploying featu
+- [browser-relay](skills/browser-relay/SKILL.md) — Operate the user's existing, logged-in Chrome locally or on an explicitly connected remote machine. Read complete page c
+- [browser-testing-with-devtools](skills/browser-testing-with-devtools/SKILL.md) — Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when
+- [browser-use](skills/browser-use/SKILL.md) — Browser Use (browser-use/browser-use) — agent AI pengendali browser Python. Terinstall 2026-12-16 di VM ini.
+- [buddy](skills/buddy/SKILL.md) — >-
+- [budget-checkin](skills/budget-checkin/SKILL.md) — Run a monthly money check-in with an AI assistant: categorize spending, spot leaks, set one savings target, and view it 
+- [budget-justification](skills/budget-justification/SKILL.md) — Building defensible grant budgets — personnel, equipment, indirect costs, and justifications reviewers believe.
+- [bug-bounty-hunter](skills/bug-bounty-hunter/SKILL.md) — Run an effective bug bounty program — scope design, triage, researcher relations, and remediation workflows.
+- [build-agent](skills/build-agent/SKILL.md) — >
+- [build-awwwards-quality-sites](skills/build-awwwards-quality-sites/SKILL.md) — Art-direct and implement distinctive, motion-rich marketing, editorial, portfolio, and landing websites with original re
+- [build-connector](skills/build-connector/SKILL.md) — >
+- [build-dashboard](skills/build-dashboard/SKILL.md) — Build an interactive HTML dashboard with charts, filters, and tables. Use when creating an executive overview with KPI c
+- [build-interactive-particle-trail](skills/build-interactive-particle-trail/SKILL.md) — Build a cursor or touch particle interaction that emits by distance along the traveled segment into a recycled GPU point
+- [build-threejs-scroll-worlds](skills/build-threejs-scroll-worlds/SKILL.md) — Build rich, scroll-controlled real-time Three.js experiences as one persistent 3D world whose camera, lighting, atmosphe
+- [build-wireframe-scan-reveal](skills/build-wireframe-scan-reveal/SKILL.md) — Reveal Three.js geometry with an expanding world-space scan whose wire cage leads the solid surface, then burns away. Us
+- [build-zoom-bot](skills/build-zoom-bot/SKILL.md) — Build a Zoom meeting bot, recorder, or real-time media workflow. Use when joining meetings programmatically, processing 
+- [build-zoom-meeting-app](skills/build-zoom-meeting-app/SKILL.md) — Build or embed a Zoom meeting flow. Use when implementing Meeting SDK joins, web or mobile meeting embeds, meeting lifec
+- [building-blog](skills/building-blog/SKILL.md) — Use when adding a blog to a Next.js + Sanity site, building a blog section from scratch, integrating Sanity CMS for edit
+- [building-components](skills/building-components/SKILL.md) — Guide for building modern, accessible, and composable UI components. Use when building new components, implementing acce
+- [bulk-rna-seq](skills/bulk-rna-seq/SKILL.md) — Bulk RNA-seq differential expression — experimental design, count modeling with DESeq2/edgeR, and enrichment.
+- [bullmq-specialist](skills/bullmq-specialist/SKILL.md) — BullMQ expert for Redis-backed job queues, background processing, and reliable async execution in Node.js/TypeScript app
+- [bun-development](skills/bun-development/SKILL.md) — Modern JavaScript/TypeScript development with Bun runtime. Covers package management, bundling, testing, and migration f
+- [bun-pro](skills/bun-pro/SKILL.md) — Bun runtime guidance — fast installs, built-in bundler and test runner, Bun.serve APIs, and migration from Node.
+- [burp-suite-testing](skills/burp-suite-testing/SKILL.md) — This skill should be used when the user asks to "intercept HTTP traffic", "modify web requests", "use Burp Suite for tes
+- [burpsuite-project-parser](skills/burpsuite-project-parser/SKILL.md) — Searches and explores Burp Suite project files (.burp) from the command line. Use when searching response headers or bod
+- [business-analyst](skills/business-analyst/SKILL.md) — Perform business analysis — requirements gathering, process mapping, gap analysis, and stakeholder-ready documentation.
+- [business-design](skills/business-design/SKILL.md) — Read financials, map competitive landscapes, and argue design decisions in the language of value. Use when defending des
+- [business-health-diagnostic](skills/business-health-diagnostic/SKILL.md) — Diagnose SaaS business health across growth, retention, efficiency, and capital. Use when preparing a business review or
+- [business-model](skills/business-model/SKILL.md) — Generate a Business Model Canvas with all 9 building blocks. Use when creating a business model, documenting how a busin
+- [business-name-fit](skills/business-name-fit/SKILL.md) — Suggest, pick, or vet a business, startup, or product name that stays
+- [business-plan-writer](skills/business-plan-writer/SKILL.md) — Write complete business plans — executive summary, market analysis, financials, and investor-ready narratives.
+- [business-pulse](skills/business-pulse/SKILL.md) — >
+- [busybox-on-windows](skills/busybox-on-windows/SKILL.md) — How to use a Win32 build of BusyBox to run many of the standard UNIX command line tools on Windows.
+- [c-pro](skills/c-pro/SKILL.md) — Professional C: memory ownership, defensive programming, build hygiene, and systems-level correctness. Use when writing,
+- [c4-architecture](skills/c4-architecture/SKILL.md) — Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams, doc
+- [caddy-pro](skills/caddy-pro/SKILL.md) — Caddy guidance — automatic HTTPS, Caddyfile patterns, reverse proxying, and simple production deployments.
+- [calendar-guardian](skills/calendar-guardian/SKILL.md) — Protect your time with Muse as calendar guardian: time-blocking, buffer time, declining gracefully, weekly calendar audi
+- [calendar-pro](skills/calendar-pro/SKILL.md) — Run your calendar like a pro: timeboxing, calendar layering, meeting hygiene, buffer design, and weekly planning rituals
+- [calendar-pro-guide](skills/calendar-pro-guide/SKILL.md) — Master calendar management — time blocking, scheduling hygiene, calendar audits, and executive calendaring.
+- [call-list](skills/call-list/SKILL.md) — Builds today's call list. Runs lead-triage to rank the top-5 leads most worth calling, supplies talking points from emai
+- [call-me](skills/call-me/SKILL.md) — Call or text your human's actual phone (iPhone or Android) and handle replies from the /call-me app. Use when the user s
+- [call-summary](skills/call-summary/SKILL.md) — Turn a call transcript or call notes into a customer follow-up email draft, an internal chat summary, and proposed CRM u
+- [campaign-plan](skills/campaign-plan/SKILL.md) — Generate a full campaign brief with objectives, audience, messaging, channel strategy, content calendar, and success met
+- [cansub-reverse-engineering](skills/cansub-reverse-engineering/SKILL.md) — >
+- [canva-creator](skills/canva-creator/SKILL.md) — >
+- [canvas-design](skills/canvas-design/SKILL.md) — Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user 
+- [capa-officer](skills/capa-officer/SKILL.md) — Senior CAPA Officer specialist for managing Corrective and Preventive Actions within Quality Management Systems. Provide
+- [capacitor-pro](skills/capacitor-pro/SKILL.md) — Ship iOS/Android apps with Capacitor: web codebase, native plugins, live updates, and store builds. Use when wrapping a 
+- [capacity-plan](skills/capacity-plan/SKILL.md) — Plan resource capacity — workload analysis and utilization forecasting. Use when heading into quarterly planning, the te
+- [capacity-planner](skills/capacity-planner/SKILL.md) — Capacity planning — forecasting demand, sizing infrastructure, and avoiding both outages and waste — use when scaling sy
+- [capcut-edit](skills/capcut-edit/SKILL.md) — Edit CapCut / JianYing video projects — read and write subtitles, timing, speed, volume, templates, animations (fade/ken
+- [capture](skills/capture/SKILL.md) — Captures and organizes chaotic brain dumps into a structured, actionable
+- [capybara-skill](skills/capybara-skill/SKILL.md) — >
+- [carbon-accounting](skills/carbon-accounting/SKILL.md) — Greenhouse gas inventories and carbon footprints — scopes, emission factors, boundaries, and credible net-zero claims.
+- [card-sort-analysis](skills/card-sort-analysis/SKILL.md) — Analyse open or closed card sort results into a proposed grouping and label set. Use after running a sort study. For tur
+- [career-changer-translator](skills/career-changer-translator/SKILL.md) — Translate skills from one industry to another and identify transferable skills for career pivots. Use when the user ment
+- [career-coach](skills/career-coach/SKILL.md) — Clarify career direction, set goals, and build actionable development plans through structured coaching.
+- [career-ops](skills/career-ops/SKILL.md) — Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pa
+- [career-pivot-planner](skills/career-pivot-planner/SKILL.md) — Plan a structured career change with skill-gap analysis, bridge roles, and a de-risked transition timeline.
+- [casb-pro](skills/casb-pro/SKILL.md) — Deploy cloud access security brokers — shadow IT discovery, SaaS governance, and cloud data protection.
+- [case-study](skills/case-study/SKILL.md) — Craft a portfolio case study with narrative arc, process evidence, and outcomes. Use when telling a project's story to a
+- [cash-flow-snapshot](skills/cash-flow-snapshot/SKILL.md) — >
+- [catalysis-basics](skills/catalysis-basics/SKILL.md) — Heterogeneous and homogeneous catalysis — mechanisms, kinetics, catalyst characterization, and deactivation analysis.
+- [causal-inference](skills/causal-inference/SKILL.md) — Estimate causal effects from observational and experimental data — DAGs, confounding control, quasi-experimental designs
+- [cavemenko](skills/cavemenko/SKILL.md) — >
+- [cc-skill-backend-patterns](skills/cc-skill-backend-patterns/SKILL.md) — Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, a
+- [cc-skill-clickhouse-io](skills/cc-skill-clickhouse-io/SKILL.md) — ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance an
+- [cc-skill-coding-standards](skills/cc-skill-coding-standards/SKILL.md) — Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development.
+- [cc-skill-frontend-patterns](skills/cc-skill-frontend-patterns/SKILL.md) — Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices.
+- [cc-skill-project-guidelines-example](skills/cc-skill-project-guidelines-example/SKILL.md) — Project Guidelines Skill (Example)
+- [cc-skill-security-review](skills/cc-skill-security-review/SKILL.md) — Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or impleme
+- [cell-culture-basics](skills/cell-culture-basics/SKILL.md) — Mammalian cell culture fundamentals — aseptic technique, passaging, cryopreservation, and contamination control.
+- [cellxgene-census](skills/cellxgene-census/SKILL.md) — Query CZ CELLxGENE Census (61M+ cells). Filter by cell type/tissue/disease, retrieve expression data, integrate with sca
+- [celopedia-skill](skills/celopedia-skill/SKILL.md) — |
+- [ceo-advisor](skills/ceo-advisor/SKILL.md) — Executive leadership guidance for strategic decision-making, organizational development, and stakeholder management. Inc
+- [cerebras-guide](skills/cerebras-guide/SKILL.md) — Blazing inference on Cerebras wafer-scale hardware — ultra-fast open-model APIs for speed-critical workloads.
+- [cf-crawl](skills/cf-crawl/SKILL.md) — Crawl entire websites using Cloudflare Browser Rendering /crawl API. Initiates async crawl jobs, polls for completion, a
+- [chai-reviewer](skills/chai-reviewer/SKILL.md) — Critique quality framework (CHAI: Accurate/Complete/Constructive): findings must cite artifacts, scan for pattern-mates,
+- [chain-of-thought](skills/chain-of-thought/SKILL.md) — Elicit step-by-step reasoning from language models to boost accuracy on math, logic, and multi-step problems.
+- [challenge](skills/challenge/SKILL.md) — Pre-mortem plan analysis. Imagine the plan failed 12 months from now
+- [change-request](skills/change-request/SKILL.md) — Create a change management request with impact analysis and rollback plan. Use when proposing a system or process change
+- [changelog-comms](skills/changelog-comms/SKILL.md) — Write and publish changelogs — release notes that users read, versioning, and launch communication cadence.
+- [changelog-generator](skills/changelog-generator/SKILL.md) — Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and tra
+- [changelog-pro](skills/changelog-pro/SKILL.md) — Maintain changelogs users actually read: Keep-a-Changelog format, automation, and release-note craft. Use when writing c
+- [channel-sales](skills/channel-sales/SKILL.md) — Build indirect sales channels — partner recruitment, enablement, deal registration, and channel conflict management.
+- [chaos-engineer](skills/chaos-engineer/SKILL.md) — Chaos engineering — designing safe failure-injection experiments to build resilience — use when proactively testing syst
+- [character-designer](skills/character-designer/SKILL.md) — Design memorable characters with silhouette, personality, expression sheets, and turnarounds.
+- [charlie](skills/charlie/SKILL.md) — Your AI CFO for bootstrapped startups, named after Charlie Munger who embodied the principle that capital discipline is 
+- [chartjs-dashboards](skills/chartjs-dashboards/SKILL.md) — Build dashboards with Chart.js: layout, KPI cards, cross-chart filtering, theming, and real-time panels. Use for operati
+- [chartjs-pro](skills/chartjs-pro/SKILL.md) — Build charts with Chart.js: configuration, plugins, custom tooltips, real-time updates, and dashboard patterns. Use for 
+- [chatbot-marketer](skills/chatbot-marketer/SKILL.md) — Use conversational marketing — chatbot strategy, conversation design, lead qualification bots, and messaging ROI.
+- [chatbot-ui-patterns](skills/chatbot-ui-patterns/SKILL.md) — Design chatbot user interfaces — message layouts, suggestion chips, rich cards, feedback controls, and accessibility. Us
+- [chatglm-guide](skills/chatglm-guide/SKILL.md) — Build with Zhipu AI's ChatGLM models — bilingual conversational models with strong Chinese dialogue.
+- [chatgpt-apps](skills/chatgpt-apps/SKILL.md) — Build, scaffold, refactor, and troubleshoot ChatGPT Apps SDK applications that combine an MCP server and widget UI. Use 
+- [chdb-datastore](skills/chdb-datastore/SKILL.md) — >-
+- [chdb-sql](skills/chdb-sql/SKILL.md) — >-
+- [check-skill](skills/check-skill/SKILL.md) — Generate and run a coder-eval activation suite for a Claude Code skill. Use when the user asks whether a skill triggers,
+- [checking-a-page](skills/checking-a-page/SKILL.md) — Check that a web page you wrote or changed actually works, by opening it in a browser and driving every control on it. U
+- [chembl-database](skills/chembl-database/SKILL.md) — Query ChEMBL's bioactive molecules and drug discovery data. Search compounds by structure/properties, retrieve bioactivi
+- [chemistry-pro](skills/chemistry-pro/SKILL.md) — Practical computational and experimental chemistry workflows — cheminformatics, quantum chemistry, kinetics, and analyti
+- [chief-ai-officer-advisor](skills/chief-ai-officer-advisor/SKILL.md) — Chief AI Officer advisory for startups: model build-vs-buy decisions
+- [chip-seq-analysis](skills/chip-seq-analysis/SKILL.md) — ChIP-seq analysis — peak calling, differential binding, motif discovery, and QC with phantom-peak metrics.
+- [chisle](skills/chisle/SKILL.md) — >
+- [choose-zoom-approach](skills/choose-zoom-approach/SKILL.md) — Choose the right Zoom architecture for a use case. Use when deciding between REST API, Webhooks, WebSockets, Meeting SDK
+- [chrome-devtools](skills/chrome-devtools/SKILL.md) — Uses Chrome DevTools via MCP for efficient debugging, troubleshooting and browser automation. Use when debugging web pag
+- [chrome-devtools-cli](skills/chrome-devtools-cli/SKILL.md) — Use this skill to write shell scripts or run shell commands to automate tasks in the browser or otherwise use Chrome Dev
+- [chrome-extension-developer](skills/chrome-extension-developer/SKILL.md) — Expert in building Chrome Extensions using Manifest V3. Covers background scripts, service workers, content scripts, and
+- [chunking-strategies](skills/chunking-strategies/SKILL.md) — Split documents for retrieval effectively — fixed, semantic, structural, and hierarchical chunking with overlap tuning. 
+- [churn-prevention](skills/churn-prevention/SKILL.md) — When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation fl
+- [ci-cd-and-automation](skills/ci-cd-and-automation/SKILL.md) — Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to au
+- [ci-cd-specialist](skills/ci-cd-specialist/SKILL.md) — Design and operate CI/CD pipelines: fast feedback, deployment strategies, environments, and pipeline reliability. Use wh
+- [cicd-pipeline-skill](skills/cicd-pipeline-skill/SKILL.md) — >
+- [cinematic-gsap-lenis-motion-system](skills/cinematic-gsap-lenis-motion-system/SKILL.md) — Create premium cinematic web motion systems with GSAP, ScrollTrigger, and Lenis. Use for luxury editorial websites, crea
+- [cinematic-scroll-storytelling](skills/cinematic-scroll-storytelling/SKILL.md) — Create cinematic scroll-driven landing pages with Lenis smooth scrolling, GSAP ScrollTrigger, scroll-linked progression,
+- [cinematic-video](skills/cinematic-video/SKILL.md) — Cinematic video conventions: 2.39:1 framing, 24fps, shot duration, color grade profiles, layered audio, score selection.
+- [circleci-pro](skills/circleci-pro/SKILL.md) — CircleCI guidance — config design, orbs, caching, workflows, contexts, and pipeline optimization.
+- [cirq](skills/cirq/SKILL.md) — Quantum computing framework for building, simulating, optimizing, and executing quantum circuits. Use this skill when wo
+- [citation-management](skills/citation-management/SKILL.md) — Comprehensive citation management for academic research. Search Google Scholar and PubMed for papers, extract accurate m
+- [citation-manager](skills/citation-manager/SKILL.md) — Manage citations and references — collecting sources, organizing libraries, formatting bibliographies, and keeping refer
+- [clarifai-guide](skills/clarifai-guide/SKILL.md) — Build multimodal AI apps on Clarifai — model marketplace, pipelines, and computer vision plus language workflows.
+- [clarity-gate](skills/clarity-gate/SKILL.md) — >
+- [claude-api](skills/claude-api/SKILL.md) — Build, debug, and optimize Claude API / Anthropic SDK apps. Apps built with this skill should include prompt caching. Al
+- [claude-code-guide](skills/claude-code-guide/SKILL.md) — Get productive with agentic coding assistants — task framing, iterative prompting, file-scoped workflows, review loops, 
+- [claude-code-sessions](skills/claude-code-sessions/SKILL.md) — Search, analyze, and manage Claude Code session history. Use when the user wants to find past sessions, check token usag
+- [claude-d3js-skill](skills/claude-d3js-skill/SKILL.md) — Creating interactive data visualisations using d3.js. This skill should be used when creating custom charts, graphs, net
+- [claude-opus-4-5-migration](skills/claude-opus-4-5-migration/SKILL.md) — Migrate prompts and code from Claude Sonnet 4.0, Sonnet 4.5, or Opus 4.1 to Opus 4.5. Use when the user wants to update 
+- [claude-real-video](skills/claude-real-video/SKILL.md) — Watch a video for the user. Use when the user shares a video URL (YouTube etc.) or local video file and wants it summari
+- [claude-seo-seo](skills/claude-seo-seo/SKILL.md) — Comprehensive SEO analysis for any website or business type. Full site audits, single-page analysis, technical SEO (craw
+- [claude-typer](skills/claude-typer/SKILL.md) — Render a Claude-style prompt typing animation video by calling Remotion CLI against the remote site https://www.laosunwe
+- [claudemy](skills/claudemy/SKILL.md) — Turn any topic into a short audio course. Researches the topic on the web, works out what most good sources agree on and
+- [clean-architecture](skills/clean-architecture/SKILL.md) — Clean/hexagonal architecture: dependency rules, ports and adapters, layering, and testable boundaries. Use when structur
+- [clean-code](skills/clean-code/SKILL.md) — Write readable, maintainable code: naming, small functions, clear control flow, and honest abstractions. Use when writin
+- [clean-minimal-beige-light-mode](skills/clean-minimal-beige-light-mode/SKILL.md) — Create a clean minimal beige light-mode design system with warm neutral shells, quiet process grids, restrained accent c
+- [clerk-auth](skills/clerk-auth/SKILL.md) — Expert patterns for Clerk auth implementation, middleware, organizations, webhooks, and user sync Use when: adding authe
+- [cli-creator](skills/cli-creator/SKILL.md) — Build a composable CLI for Codex from API docs, an OpenAPI spec, existing curl examples, an SDK, a web app, an admin too
+- [click-path-audit](skills/click-path-audit/SKILL.md) — Trace every user-facing button/touchpoint through its full state change sequence to find bugs where functions individual
+- [click-test-plan](skills/click-test-plan/SKILL.md) — Design first-click and click tests for findability and navigation. Use when testing whether people can locate something.
+- [clickhouse-architecture-advisor](skills/clickhouse-architecture-advisor/SKILL.md) — MUST USE when designing ClickHouse architectures, selecting between ingestion or modeling patterns, or translating best 
+- [clickhouse-best-practices](skills/clickhouse-best-practices/SKILL.md) — MUST USE when reviewing ClickHouse schemas, queries, native full-text search, or configurations. Contains 36 rules that 
+- [clickhouse-pro](skills/clickhouse-pro/SKILL.md) — ClickHouse columnar analytics — schema design, MergeTree tuning, and fast queries — use for OLAP and high-volume event d
+- [client-view](skills/client-view/SKILL.md) — |
+- [climate-data-analysis](skills/climate-data-analysis/SKILL.md) — Working with observational climate data — reanalyses, station records, anomalies, trends, and honest uncertainty.
+- [climate-model-downscaling](skills/climate-model-downscaling/SKILL.md) — Translating coarse global climate projections to local scales — dynamical vs statistical downscaling, bias correction, a
+- [cline-pilot](skills/cline-pilot/SKILL.md) — Proxy Cline CLI tasks: dispatch, monitor, relay decisions.
+- [clinical-decision-support](skills/clinical-decision-support/SKILL.md) — Generate professional clinical decision support (CDS) documents for pharmaceutical and clinical research settings, inclu
+- [clinical-notes-nlp](skills/clinical-notes-nlp/SKILL.md) — NLP on clinical text — de-identification, concept extraction, phenotyping from notes, and LLM safety guardrails.
+- [clinical-reports](skills/clinical-reports/SKILL.md) — Write comprehensive clinical reports including case reports (CARE guidelines), diagnostic reports (radiology/pathology/l
+- [clinical-risk-scores](skills/clinical-risk-scores/SKILL.md) — Clinical prediction models and risk scores — development, validation, calibration, and bedside use.
+- [clinical-trial-design](skills/clinical-trial-design/SKILL.md) — Designing clinical trials — phases, randomization, endpoints, sample size, and CONSORT-compliant reporting.
+- [clinicaltrials-database](skills/clinicaltrials-database/SKILL.md) — Query ClinicalTrials.gov via API v2. Search trials by condition, drug, location, status, or phase. Retrieve trial detail
+- [clinpgx-database](skills/clinpgx-database/SKILL.md) — Access ClinPGx pharmacogenomics data (successor to PharmGKB). Query gene-drug interactions, CPIC guidelines, allele func
+- [clinvar-database](skills/clinvar-database/SKILL.md) — Query NCBI ClinVar for variant clinical significance. Search by gene/position, interpret pathogenicity classifications, 
+- [clipboard-manager](skills/clipboard-manager/SKILL.md) — Master clipboard history management: multi-item history, pinning, transformations, and search. Use when you copy-paste c
+- [clips-kitty](skills/clips-kitty/SKILL.md) — Turn long videos and streams into short vertical clips with Clips Kitty, running locally on this computer. Use when some
+- [close-management](skills/close-management/SKILL.md) — Manage the month-end close process with task sequencing, dependencies, and status tracking. Use when planning the close 
+- [close-month](skills/close-month/SKILL.md) — Closes the books and turns them into a decision as a three-link chain — month-end-prep reconciles the ledger against eve
+- [close-plan](skills/close-plan/SKILL.md) — Build the business case and mutual action plan for a deal - the why-buy/why-now story, the ROI framing, and the dated st
+- [cloud-architect](skills/cloud-architect/SKILL.md) — Expert cloud architect specializing in AWS/Azure/GCP multi-cloud infrastructure design, advanced IaC (Terraform/OpenTofu
+- [cloud-devops](skills/cloud-devops/SKILL.md) — Cloud infrastructure and DevOps workflow covering AWS, Azure, GCP, Kubernetes, Terraform, CI/CD, monitoring, and cloud-n
+- [cloud-finops](skills/cloud-finops/SKILL.md) — >
+- [cloud-penetration-testing](skills/cloud-penetration-testing/SKILL.md) — This skill should be used when the user asks to "perform cloud penetration testing", "assess Azure or AWS or GCP securit
+- [cloud-pricing](skills/cloud-pricing/SKILL.md) — Understanding and optimizing cloud/PaaS pricing — cost models, common traps, and FinOps habits — vendor-neutral.
+- [cloud-run-basics](skills/cloud-run-basics/SKILL.md) — Manages Cloud Run services, jobs, and worker pools. Use when you need to deploy applications responding to HTTP requests
+- [cloud-security](skills/cloud-security/SKILL.md) — Secure cloud environments — IAM, posture management, logging, and multi-account architecture across providers.
+- [cloud-solution-architect](skills/cloud-solution-architect/SKILL.md) — >-
+- [cloud-sql-basics](skills/cloud-sql-basics/SKILL.md) — >-
+- [cloud-storage-pro](skills/cloud-storage-pro/SKILL.md) — Master cloud storage: provider choice, sync vs. backup, sharing, storage tiers, and cost control. Use when organizing cl
+- [cloudflare](skills/cloudflare/SKILL.md) — Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. Use for architectu
+- [cloudflare-deploy](skills/cloudflare-deploy/SKILL.md) — Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the u
+- [cloudflare-email-service](skills/cloudflare-email-service/SKILL.md) — Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration.
+- [cmip6-workflows](skills/cmip6-workflows/SKILL.md) — Using CMIP6 climate model output — finding data, multi-model means, scenario logic, and bias-aware analysis.
+- [cms-pro](skills/cms-pro/SKILL.md) — Integrate headless CMSs: content modeling, APIs, previews, webhooks, and editorial workflows. Use when content teams nee
+- [cobejs](skills/cobejs/SKILL.md) — Use when adding a lightweight interactive globe with cobe (canvas setup, markers, interaction, performance, integration 
+- [cobrapy](skills/cobrapy/SKILL.md) — Constraint-based metabolic modeling (COBRA). FBA, FVA, gene knockouts, flux sampling, SBML models, for systems biology a
+- [cobrowse-sdk](skills/cobrowse-sdk/SKILL.md) — Reference skill for Zoom Cobrowse SDK. Use after routing to a collaborative-support workflow when implementing browser c
+- [cocoindex](skills/cocoindex/SKILL.md) — Comprehensive toolkit for developing with the CocoIndex library. Use when users need to create data transformation pipel
+- [code-complete](skills/code-complete/SKILL.md) — Apply Steve McConnell-inspired construction rules when implementing routines, variables, classes, control flow, defensiv
+- [code-llama-guide](skills/code-llama-guide/SKILL.md) — Build with Meta's Code Llama — open code models for generation, infilling, and long-context code tasks.
+- [code-review](skills/code-review/SKILL.md) — Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code fol
+- [code-review-and-quality](skills/code-review-and-quality/SKILL.md) — Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another age
+- [code-review-checklist](skills/code-review-checklist/SKILL.md) — Comprehensive checklist for conducting thorough code reviews covering functionality, security, performance, and maintain
+- [code-review-excellence](skills/code-review-excellence/SKILL.md) — Transform code reviews from gatekeeping to knowledge sharing through constructive feedback, systematic analysis, and col
+- [code-review-gate](skills/code-review-gate/SKILL.md) — Use when code has been written, before committing, or when merging a PR; also when the user says "review my code", "chec
+- [code-reviewer](skills/code-reviewer/SKILL.md) — Structured code review discipline: correctness, design, readability, and security checks with actionable feedback. Use w
+- [code-simplification](skills/code-simplification/SKILL.md) — Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is
+- [code-simplifier](skills/code-simplifier/SKILL.md) — Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. Use when a
+- [codebase-design](skills/codebase-design/SKILL.md) — Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find de
+- [codebase-memory](skills/codebase-memory/SKILL.md) — Structural code intelligence — query a tree-sitter knowledge graph of a codebase instead of grepping file-by-file. Use f
+- [codecall](skills/codecall/SKILL.md) — Quiz me on code the agent just wrote, trace a flow, or drill a planted bug. On /codecall, $codecall, quiz me, drill me, 
+- [codeception-skill](skills/codeception-skill/SKILL.md) — >
+- [coderabbitai-skills-code-review](skills/coderabbitai-skills-code-review/SKILL.md) — Use when the user asks for code review, PR feedback, or an authorized fix and review cycle with CodeRabbit. Review throu
+- [codestral-guide](skills/codestral-guide/SKILL.md) — Build with Mistral's Codestral code models — efficient open code generation with fill-in-the-middle.
+- [codex](skills/codex/SKILL.md) — Use when the user asks to run Codex CLI (codex exec, codex resume) or references OpenAI Codex for code analysis, refacto
+- [codex-fable5](skills/codex-fable5/SKILL.md) — Apply a Claude Fable 5 inspired operating style inside Codex. Use when the user asks to make Codex act like Fable, Fable
+- [codex-review](skills/codex-review/SKILL.md) — Professional code review with auto CHANGELOG generation, integrated with Codex AI
+- [cognitive-task-analysis](skills/cognitive-task-analysis/SKILL.md) — Designing and analyzing cognitive tasks — Stroop, n-back, task-switching, and process-pure measurement.
+- [cohere-guide](skills/cohere-guide/SKILL.md) — Build with Cohere's enterprise AI — Command models, Embed embeddings, and Rerank for retrieval pipelines.
+- [cohort-analysis](skills/cohort-analysis/SKILL.md) — Perform cohort analysis on user engagement data — retention curves, feature adoption trends, and segment-level insights.
+- [cold-email](skills/cold-email/SKILL.md) — When the user wants to write or run B2B cold outbound, or asks whether an opener, reason to reach out, or email works or
+- [cold-email-salesblink](skills/cold-email-salesblink/SKILL.md) — >
+- [color-expert](skills/color-expert/SKILL.md) — Use when working with color naming, color theory, color spaces, color definitions, or any task involving color knowledge
+- [color-picker-pro](skills/color-picker-pro/SKILL.md) — Pick, convert, and manage colors with format conversions, palette extraction, and harmony tools.
+- [color-system](skills/color-system/SKILL.md) — Build a product colour system — tonal scales, semantic roles, and contrast compliance. Use when defining or rebuilding c
+- [color-theory](skills/color-theory/SKILL.md) — Apply color theory with palette building, harmony, psychology, contrast, and accessibility standards.
+- [colorize](skills/colorize/SKILL.md) — Turn photos, videos, and Live Photos into a black-and-white to color reveal clip (单彩渐变 + 动感模糊 + 丁达尔旋焦). The frame starts
+- [colormap-theory](skills/colormap-theory/SKILL.md) — Choosing colormaps scientifically — perceptual uniformity, color-vision deficiency, and matching map to data type.
+- [comic-artist](skills/comic-artist/SKILL.md) — Create comics and graphic narratives with panel flow, lettering, pacing, and visual storytelling.
+- [command-creator](skills/command-creator/SKILL.md) — This skill should be used when creating a Claude Code slash command. Use when users ask to "create a command", "make a s
+- [command-development](skills/command-development/SKILL.md) — This skill should be used when the user asks to "create a slash command", "add a command", "write a custom command", "de
+- [commit](skills/commit/SKILL.md) — Create commit messages following Sentry conventions. Use when committing code changes, writing commit messages, or forma
+- [commit-smart](skills/commit-smart/SKILL.md) — Analyze staged/unstaged changes and create semantic conventional commits with context about WHY, not just WHAT. Auto-det
+- [commit-work](skills/commit-work/SKILL.md) — Create high-quality git commits: review/stage intended changes, split into logical commits, and write clear commit messa
+- [common-room-account-research](skills/common-room-account-research/SKILL.md) — Research a company using Common Room data. Triggers on 'research [company]', 'tell me about [domain]', 'pull up signals 
+- [common-room-call-prep](skills/common-room-call-prep/SKILL.md) — Prepare for a customer or prospect call using Common Room signals. Triggers on 'prep me for my call with [company]', 'pr
+- [common-room-generate-account-plan](skills/common-room-generate-account-plan/SKILL.md) — Generate a comprehensive strategic account plan
+- [common-room-prospect](skills/common-room-prospect/SKILL.md) — Build targeted account or contact lists using Common Room's Prospector. Triggers on 'find companies that match [criteria
+- [common-room-weekly-brief](skills/common-room-weekly-brief/SKILL.md) — Generate a weekly prep briefing from your calendar and Common Room
+- [comms-audit](skills/comms-audit/SKILL.md) — Audit organizational communications — channel effectiveness, message clarity, overload, and actionable improvement plans
+- [community-manager](skills/community-manager/SKILL.md) — Build and manage brand communities — engagement strategy, moderation, advocacy programs, and community-led growth.
+- [comp-analysis](skills/comp-analysis/SKILL.md) — Analyze compensation — benchmarking, band placement, and equity modeling. Trigger with "what should we pay a [role]", "i
+- [company-logos](skills/company-logos/SKILL.md) — Use Iconify Simple Icons logos (64x64) instead of text logos.
+- [company-research](skills/company-research/SKILL.md) — Create a company research brief with executive quotes, product strategy, and org context. Use when preparing for intervi
+- [compartmental-models](skills/compartmental-models/SKILL.md) — Infectious disease modeling with SIR/SEIR models — R0, fitting, forecasting, and intervention scenarios.
+- [competency-unpacker](skills/competency-unpacker/SKILL.md) — Unpack a broad standard or competency descriptor into specific, assessable success criteria and sub-skills. Use when int
+- [competitive-ads-extractor](skills/competitive-ads-extractor/SKILL.md) — Extracts and analyzes competitors' ads from ad libraries (Facebook, LinkedIn, etc.) to understand what messaging, proble
+- [competitive-analysis](skills/competitive-analysis/SKILL.md) — Compare UX patterns, features, strengths, and gaps across rival products. Use when you need to know what others actually
+- [competitive-battlecard](skills/competitive-battlecard/SKILL.md) — Create sales-ready competitive battlecards comparing your product against a specific competitor — positioning, feature c
+- [competitive-intel](skills/competitive-intel/SKILL.md) — Systematic competitor tracking that feeds CMO positioning, CRO battlecards,
+- [competitive-intelligence](skills/competitive-intelligence/SKILL.md) — Competitive analysis two ways - the in-deal play against a named competitor, and win/loss patterns, competitor mentions,
+- [competitive-platform-analysis](skills/competitive-platform-analysis/SKILL.md) — >-
+- [competitive-teardown](skills/competitive-teardown/SKILL.md) — Analyzes competitor products and companies by synthesizing data from
+- [competitor-alternatives](skills/competitor-alternatives/SKILL.md) — When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. Also use when the
+- [competitor-analysis](skills/competitor-analysis/SKILL.md) — Analyze competitors with strengths, weaknesses, and differentiation opportunities. Identifies direct competitors and map
+- [competitors](skills/competitors/SKILL.md) — When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives
+- [compliance-check](skills/compliance-check/SKILL.md) — Run a compliance check on a proposed action, product feature, or business initiative, surfacing applicable regulations, 
+- [compliance-mapper](skills/compliance-mapper/SKILL.md) — Map security controls across frameworks — one control set satisfying ISO 27001, SOC 2, NIST, PCI DSS, and more.
+- [compliance-tracking](skills/compliance-tracking/SKILL.md) — Track compliance requirements and audit readiness. Trigger with "compliance", "audit prep", "SOC 2", "ISO 27001", "GDPR"
+- [component-spec](skills/component-spec/SKILL.md) — Specify one component — props, states, variants, accessibility, and usage rules. Use when defining a library component. 
+- [component-view](skills/component-view/SKILL.md) — |
+- [compose-outreach](skills/compose-outreach/SKILL.md) — Generate personalized outreach messages using Common Room signals. Triggers on 'draft outreach to [person]', 'write an e
+- [composio](skills/composio/SKILL.md) — Composio — SDK untuk memberi agent akses tool/integrasi 2000+ aplikasi (Gmail, GitHub, Slack, dll) lewat sesi per user. 
+- [compound-memory](skills/compound-memory/SKILL.md) — Long-term memory about the user across Claude Code and Codex sessions. Use when the user refers to something from an ear
+- [computer-use-agents](skills/computer-use-agents/SKILL.md) — Build AI agents that interact with computers like humans do - viewing screens, moving cursors, clicking buttons, and typ
+- [concept-selection](skills/concept-selection/SKILL.md) — Choose between competing concepts against criteria fixed in advance, and record what each rejected concept was testing. 
+- [concise-planning](skills/concise-planning/SKILL.md) — Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist.
+- [confirm-ambiguous-reference](skills/confirm-ambiguous-reference/SKILL.md) — Confirm which thread, message, or item the user means before acting when they point with 'this', 'that', or 'abt this me
+- [constant-time-analysis](skills/constant-time-analysis/SKILL.md) — Detects timing side-channel vulnerabilities in cryptographic code. Use when implementing or reviewing crypto code, encou
+- [constitutional-ai](skills/constitutional-ai/SKILL.md) — Train safer, more steerable AI by having the model critique and revise itself against an explicit written constitution.
+- [constraint-driven-development](skills/constraint-driven-development/SKILL.md) — Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on w
+- [consumer-ordering-flow](skills/consumer-ordering-flow/SKILL.md) — Design consumer ordering experiences — discovery, cart, checkout, tracking, and reorder flows that convert.
+- [contact-center](skills/contact-center/SKILL.md) — Reference skill for Zoom Contact Center. Use after routing to a contact-center workflow when implementing app, web, or n
+- [contact-center-android](skills/contact-center-android/SKILL.md) — Zoom Contact Center SDK for Android. Use for native Android chat/video/ZVA/scheduled callback integrations, campaign mod
+- [contact-center-ios](skills/contact-center-ios/SKILL.md) — Zoom Contact Center SDK for iOS. Use for native iOS chat/video/ZVA/scheduled callback integrations, app lifecycle bridgi
+- [contact-center-web](skills/contact-center-web/SKILL.md) — Zoom Contact Center SDK for Web. Use for web chat/video/campaign embeds, engagement event handling, app-context integrat
+- [contact-research](skills/contact-research/SKILL.md) — Research a specific person using Common Room data. Triggers on 'who is [name]', 'look up [email]', 'research [contact]',
+- [contact-tracing-analytics](skills/contact-tracing-analytics/SKILL.md) — Analyzing contact tracing data — network reconstruction, transmission chains, and evaluating tracing performance.
+- [container-lines](skills/container-lines/SKILL.md) — Add vertical container-size guide lines with mini corner squares for precise, structured web layouts. Use when asked for
+- [container-security](skills/container-security/SKILL.md) — Secure containerized workloads — image hardening, registry scanning, runtime protection, and supply-chain integrity.
+- [content-brief](skills/content-brief/SKILL.md) — Use when planning a new article. The agent Googles the keyword, reads the top 10 results, classifies intent, maps the co
+- [content-creation](skills/content-creation/SKILL.md) — Draft marketing content across channels — blog posts, social media, email newsletters, landing pages, press releases, an
+- [content-creator](skills/content-creator/SKILL.md) — Create SEO-optimized marketing content with consistent brand voice. Includes brand voice analyzer, SEO optimizer, conten
+- [content-engine](skills/content-engine/SKILL.md) — Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform camp
+- [content-humanizer](skills/content-humanizer/SKILL.md) — Makes AI-generated content sound genuinely human — not just cleaned
+- [content-research-writer](skills/content-research-writer/SKILL.md) — Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines
+- [content-strategist](skills/content-strategist/SKILL.md) — Design content strategies — audience research, pillar topics, editorial calendars, and measurement frameworks that tie c
+- [content-strategy](skills/content-strategy/SKILL.md) — Define what content a product needs, how it is structured, and who owns it. Use when content itself is the problem. For 
+- [context-architecture](skills/context-architecture/SKILL.md) — >-
+- [context-budget](skills/context-budget/SKILL.md) — Audits Claude Code context window consumption across agents, skills, MCP servers, and rules. Identifies bloat, redundant
+- [context-compression](skills/context-compression/SKILL.md) — This skill should be used when long-running agent sessions need context compression, structured summarization, compactio
+- [context-degradation](skills/context-degradation/SKILL.md) — This skill should be used for diagnosing and mitigating context degradation: lost-in-middle failures, context poisoning,
+- [context-doctor](skills/context-doctor/SKILL.md) — Reduces token waste in Claude Code sessions (run the built-in `/context` first; this skill covers what it does not) acro
+- [context-engineering](skills/context-engineering/SKILL.md) — Engineer the full context a model sees — system prompts, retrieved knowledge, tool definitions, state, and history as on
+- [context-engineering-advisor](skills/context-engineering-advisor/SKILL.md) — Diagnose context stuffing vs. context engineering. Use when an AI workflow feels bloated, brittle, or hard to steer reli
+- [context-engineering-kit-prompt-engineering](skills/context-engineering-kit-prompt-engineering/SKILL.md) — Use this skill when you writing commands, hooks, skills for Agent, or prompts for sub agents or any other LLM interactio
+- [context-fundamentals](skills/context-fundamentals/SKILL.md) — This skill should be used to explain or reason about the foundational concepts of context engineering: what context is, 
+- [context-optimization](skills/context-optimization/SKILL.md) — This skill should be used for improving context efficiency: context budgeting, observation masking, prefix or KV-cache s
+- [context-window-management](skills/context-window-management/SKILL.md) — Manage LLM context windows deliberately — budgeting, prioritization, summarization, and retrieval instead of dumping eve
+- [context7-auto-research](skills/context7-auto-research/SKILL.md) — Research libraries and APIs automatically by pulling live documentation into the agent's context before answering. Use w
+- [continual-learning](skills/continual-learning/SKILL.md) — Guide for implementing continual learning in AI coding agents — hooks, memory scoping, reflection patterns. Use when set
+- [contract-and-proposal-writer](skills/contract-and-proposal-writer/SKILL.md) — Generate professional, jurisdiction-aware business documents: freelance
+- [contract-review](skills/contract-review/SKILL.md) — >
+- [contract-reviewer](skills/contract-reviewer/SKILL.md) — Systematic contract review assistance — clause extraction, risk flagging, and comparison — use when analyzing agreements
+- [conversation-memory](skills/conversation-memory/SKILL.md) — Keep long conversations coherent — summarization checkpoints, entity tracking, topic stacks, and graceful context handof
+- [conversational-ux](skills/conversational-ux/SKILL.md) — Design voice and conversational interfaces — dialog flows, error recovery, and persona. Use when the interface speaks an
+- [conversion-optimizer](skills/conversion-optimizer/SKILL.md) — Increase conversion rates — CRO audits, A/B testing, landing page optimization, and experimentation programs.
+- [conversion-path-builder](skills/conversion-path-builder/SKILL.md) — Design the optimal funnel from click to conversion. Trigger on "funnel", "conversion path", "booked calls".
+- [convex](skills/convex/SKILL.md) — Convex reactive backend expert: schema design, TypeScript functions, real-time subscriptions, auth, file storage, schedu
+- [cookie-debugging](skills/cookie-debugging/SKILL.md) — Uses Chrome DevTools MCP for inspecting, debugging, and testing cookies, session state, authentication issues, and cooki
+- [cookie-sync](skills/cookie-sync/SKILL.md) — Sync cookies from local Chrome to a Browserbase persistent context so the browse CLI can access authenticated sites. Use
+- [copy-editing](skills/copy-editing/SKILL.md) — When the user wants to edit, review, or improve existing marketing copy.
+- [copy-number-variation](skills/copy-number-variation/SKILL.md) — Copy-number variant analysis — detection from sequencing/arrays, segmentation, and clinical interpretation.
+- [copywriter](skills/copywriter/SKILL.md) — Write persuasive copy for ads, landing pages, emails, and more — headlines, hooks, and calls-to-action that convert.
+- [copywriting](skills/copywriting/SKILL.md) — When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, prici
+- [core-components](skills/core-components/SKILL.md) — Core component library and design system patterns. Use when building UI, using design tokens, or working with the compon
+- [core-web-vitals](skills/core-web-vitals/SKILL.md) — Optimize Core Web Vitals (LCP, INP, CLS) for better page experience and search ranking. Use when asked to "improve Core 
+- [corner-diagonals](skills/corner-diagonals/SKILL.md) — Apply diagonal-cut corners and chamfered edges to buttons, cards, panels, and container shells. Use when a design needs 
+- [corner-lasers](skills/corner-lasers/SKILL.md) — Create a corner-anchored laser composition with thin beams, a bright emitter node, bloom, and atmospheric glow or fog.
+- [corrosion-science](skills/corrosion-science/SKILL.md) — Corrosion mechanisms, electrochemical testing, and mitigation — from Pourbaix diagrams to coatings and cathodic protecti
+- [cosmic-database](skills/cosmic-database/SKILL.md) — Access COSMIC cancer mutation database. Query somatic mutations, Cancer Gene Census, mutational signatures, gene fusions
+- [cover-letter-generator](skills/cover-letter-generator/SKILL.md) — Create personalized, compelling cover letters from a resume and job description. Use when the user asks for a cover lett
+- [cover-letter-writer](skills/cover-letter-writer/SKILL.md) — Write concise, role-specific cover letters that connect the candidate's story to the employer's needs.
+- [cowork-plugin-customizer](skills/cowork-plugin-customizer/SKILL.md) — >
+- [cpp-pro](skills/cpp-pro/SKILL.md) — Idiomatic modern C++: RAII, smart pointers, move semantics, value semantics, STL algorithms, and safe concurrency. Use w
+- [cra-vulnerability-obligations](skills/cra-vulnerability-obligations/SKILL.md) — Meet EU Cyber Resilience Act vulnerability duties — coordinated disclosure, SBOMs, and lifecycle security for digital pr
+- [crafting-effective-readmes](skills/crafting-effective-readmes/SKILL.md) — Use when writing or improving README files. Not all READMEs are the same — provides templates and guidance matched to yo
+- [create-an-asset](skills/create-an-asset/SKILL.md) — Build a customer deck, one-pager or leave-behind from your account data, call notes and approved materials, with no made
+- [create-cowork-plugin](skills/create-cowork-plugin/SKILL.md) — >
+- [create-motion-graphics](skills/create-motion-graphics/SKILL.md) — Use when Codex uses the ChatCut plugin (chatcut MCP server) to add, create, hand-author, patch, or place Motion Graphic 
+- [create-plan](skills/create-plan/SKILL.md) — Create a concise plan. Use when a user explicitly asks for a plan related to a coding task.
+- [create-pr](skills/create-pr/SKILL.md) — Create pull requests following Sentry conventions. Use when opening PRs, writing PR descriptions, or preparing changes f
+- [create-prd](skills/create-prd/SKILL.md) — Create a lean, decision-ready Product Requirements Document with an 8-section template: summary, contacts, background, o
+- [create-viz](skills/create-viz/SKILL.md) — Create publication-quality visualizations with Python. Use when turning query results or a DataFrame into a chart, selec
+- [creative-director](skills/creative-director/SKILL.md) — >
+- [creative-intake](skills/creative-intake/SKILL.md) — Creative brief intake: 7 required questions (purpose, audience, platform, tone, references, outcome, constraints), conve
+- [creative-portfolio-resume](skills/creative-portfolio-resume/SKILL.md) — Balance visual design with ATS compatibility for creative roles. Use when the user is in design, art, writing, marketing
+- [crewai](skills/crewai/SKILL.md) — Expert in CrewAI - the leading role-based multi-agent framework used by 60% of Fortune 500 companies. Covers agent desig
+- [crewai-deep-dive](skills/crewai-deep-dive/SKILL.md) — Design role-based agent teams with CrewAI — agents, tasks, crews, and collaboration patterns for complex workflows.
+- [crispr-screen-design](skills/crispr-screen-design/SKILL.md) — Designing CRISPR screens — library choice, pooled screen workflow, MOI, and hit validation.
+- [critique-affordance](skills/critique-affordance/SKILL.md) — Critique a rendered screen's affordances — what looks clickable, state visibility, CTA clarity, and action discoverabili
+- [critique-brand-consistency](skills/critique-brand-consistency/SKILL.md) — Critique a rendered screen against mood.md, voice.md, and tokens.md. Use when those brand files exist and you are checki
+- [critique-color](skills/critique-color/SKILL.md) — Critique a rendered screen's colour — contrast ratios, palette coherence, and semantic meaning. Use when reviewing one s
+- [critique-composition](skills/critique-composition/SKILL.md) — Critique a rendered screen's composition — balance, whitespace, rhythm, and gestalt grouping. Use when a layout feels of
+- [critique-information-density](skills/critique-information-density/SKILL.md) — Critique a rendered screen's density — cognitive load, content prioritisation, scanning patterns, and progressive disclo
+- [critique-typography](skills/critique-typography/SKILL.md) — Critique a rendered screen's typography — scale usage, readability, consistency, and token compliance. Use when reviewin
+- [critique-visual-hierarchy](skills/critique-visual-hierarchy/SKILL.md) — Critique a rendered screen's hierarchy — entry point, eye flow, weight distribution, and emphasis. Use when attention la
+- [crm-autopilot](skills/crm-autopilot/SKILL.md) — >
+- [crm-hygiene-check](skills/crm-hygiene-check/SKILL.md) — Read-only audit of your CRM opportunities for missing fields, stale dates, and stage mismatches - outputs a fix checklis
+- [crm-specialist](skills/crm-specialist/SKILL.md) — Manage CRM systems — data architecture, pipeline design, automation, user adoption, and reporting.
+- [cro](skills/cro/SKILL.md) — When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or 
+- [cron-jobs](skills/cron-jobs/SKILL.md) — Scheduled jobs on PaaS and in the cloud — cron syntax, reliability, and observability — vendor-neutral patterns.
+- [cron-monitoring](skills/cron-monitoring/SKILL.md) — Monitoring scheduled jobs — heartbeat checks, missed runs, and duration anomalies — platform-agnostic patterns.
+- [cron-parser](skills/cron-parser/SKILL.md) — Read, write, and debug cron expressions with field reference, scheduling logic, and common patterns.
+- [crystallography-basics](skills/crystallography-basics/SKILL.md) — Crystal structure fundamentals — lattices, space groups, Miller indices, and reading crystallographic data correctly.
+- [csharp-pro](skills/csharp-pro/SKILL.md) — Idiomatic modern C#: nullable reference types, records, async/await, LINQ, and .NET project structure. Use when writing,
+- [css-alpha-masking](skills/css-alpha-masking/SKILL.md) — Apply CSS alpha masking with linear-gradient for horizontal or vertical edge fades (mask-image and -webkit-mask-image). 
+- [css-border-gradient](skills/css-border-gradient/SKILL.md) — Apply subtle gradient-border treatments for premium web surfaces. Use when cards, pricing panels, nav bars, modals, butt
+- [css-pro](skills/css-pro/SKILL.md) — Professional CSS: cascade mastery, modern layout, custom properties, and maintainable architecture. Use when writing, re
+- [csv-pro](skills/csv-pro/SKILL.md) — CSV processing done right — parsing edge cases, dialects, and large files — use when ingesting or exporting CSV data.
+- [cto-advisor](skills/cto-advisor/SKILL.md) — Technical leadership guidance for engineering teams, architecture decisions, and technology strategy. Includes tech debt
+- [curviate](skills/curviate/SKILL.md) — Entry point for driving LinkedIn work through the Curviate CLI: which skill answers which task, how to resolve the `curv
+- [curviate-engage](skills/curviate-engage/SKILL.md) — Create and engage with LinkedIn content using the Curviate CLI. Covers `post` (get, create, react, unreact, reactions, d
+- [curviate-inbox](skills/curviate-inbox/SKILL.md) — Read and send LinkedIn messages with the Curviate CLI. Covers `inbox` (list, get, messages, search, mark-read), `inboxes
+- [curviate-jobs](skills/curviate-jobs/SKILL.md) — Create, publish and manage classic LinkedIn job postings with the Curviate CLI, and read their applicants. Covers `job` 
+- [curviate-network](skills/curviate-network/SKILL.md) — Grow and manage a LinkedIn network with the Curviate CLI. Covers `connect` (send with a note, sent, received, accept, de
+- [curviate-premium](skills/curviate-premium/SKILL.md) — Drive LinkedIn Sales Navigator and Recruiter through the Curviate CLI. Covers `sales-nav` (search, profile, message, lea
+- [curviate-profile](skills/curviate-profile/SKILL.md) — Read and write LinkedIn profiles and company pages with the Curviate CLI, and resolve human search terms into the opaque
+- [curviate-quickstart](skills/curviate-quickstart/SKILL.md) — The first run: install the Curviate CLI, authenticate this machine with `curviate setup`, confirm with `curviate doctor`
+- [curviate-search](skills/curviate-search/SKILL.md) — Find people, companies, posts, jobs, service providers and groups on LinkedIn with the Curviate CLI. Covers `search peop
+- [customer-escalation](skills/customer-escalation/SKILL.md) — Package an escalation for engineering, product, or leadership with full context. Use when a bug needs engineering attent
+- [customer-health](skills/customer-health/SKILL.md) — Health check on a customer account and QBR-ready prep - relationship strength, engagement trend, risk signals, value del
+- [customer-journey-map](skills/customer-journey-map/SKILL.md) — Create a customer journey map across stages, touchpoints, actions, emotions, and metrics. Use when diagnosing a broken e
+- [customer-journey-mapping-workshop](skills/customer-journey-mapping-workshop/SKILL.md) — Run a customer journey mapping workshop with adaptive questions and outputs. Use when you need to map stages, actions, e
+- [customer-research](skills/customer-research/SKILL.md) — Multi-source research on a customer question or topic with source attribution. Use when a customer asks something you ne
+- [customer-success](skills/customer-success/SKILL.md) — Run customer success — onboarding, health scoring, retention plays, expansion, and churn prevention.
+- [customer-support-playbook](skills/customer-support-playbook/SKILL.md) — Build SaaS customer support — tiered support models, SLAs, macros, escalation, and support-driven product feedback.
+- [customer-voice](skills/customer-voice/SKILL.md) — Surface what customers are actually saying - direct attributed quotes on a topic across call transcripts and email, acro
+- [cypress-author](skills/cypress-author/SKILL.md) — Creates, updates, and fixes Cypress tests (E2E/end-to-end and component tests). Use when the user asks to create tests, 
+- [cypress-docs](skills/cypress-docs/SKILL.md) — Search and extract Cypress information from official documentation (docs.cypress.io, cypress.io); prefer LLM markdown un
+- [cypress-explain](skills/cypress-explain/SKILL.md) — Explains Cypress tests (E2E and component tests), and answers questions about Cypress use and behavior. Use when the use
+- [cypress-skill](skills/cypress-skill/SKILL.md) — >
+- [d1v](skills/d1v/SKILL.md) — Operate d1v.ai projects and container workspaces with the d1v CLI. Use when a task involves D1V authentication, project 
+- [d3-pro](skills/d3-pro/SKILL.md) — Build custom data visualizations with D3: selections, scales, axes, transitions, and reusable chart patterns. Use when o
+- [d3-visualizations](skills/d3-visualizations/SKILL.md) — Design data visualizations with D3 for the web: dashboards, interactive explorers, maps, and storytelling pieces. Use fo
+- [dagx-agi-kernel](skills/dagx-agi-kernel/SKILL.md) — Improve and verify agent work after repeated failures, in dependency-heavy tasks, or when optimization claims need basel
+- [daily-briefing](skills/daily-briefing/SKILL.md) — Build a morning briefing ritual with Muse: overnight priorities, today's calendar, weather-aware planning, and top 3 foc
+- [daily-meeting-update](skills/daily-meeting-update/SKILL.md) — Interactive daily standup/meeting update generator. Use when user says 'daily', 'standup', 'scrum update', 'status updat
+- [dark-blue-contrasting-clean](skills/dark-blue-contrasting-clean/SKILL.md) — Create a dark-blue clean design system with strong contrast, cobalt gradient feature blocks, crisp framed structure, and
+- [dark-glass-clean-layout](skills/dark-glass-clean-layout/SKILL.md) — Create a dark glass layout system with frosted premium shells, clean multi-column workspace structure, floating data car
+- [dark-mode-design](skills/dark-mode-design/SKILL.md) — Adapt an existing palette to dark mode — surface elevation, contrast rebalancing, and desaturation rules. Use when you a
+- [dart-pro](skills/dart-pro/SKILL.md) — Idiomatic Dart: null safety, async, Flutter-ready patterns, packages, and tooling. Use when writing, reviewing, or struc
+- [dashboard-design](skills/dashboard-design/SKILL.md) — Clean, honest dashboard UI for web and SwiftUI — KPI cards, charts, heatmaps, bullet graphs, funnels, cohort grids, upti
+- [dashboard-designer](skills/dashboard-designer/SKILL.md) — Design clear, actionable dashboards with KPI hierarchy, data visualization best practices, and layout patterns.
+- [dashmotion](skills/dashmotion/SKILL.md) — Create dark-themed, animated technical diagrams as self-contained HTML+SVG files — flowcharts whose connectors visibly f
+- [dask](skills/dask/SKILL.md) — Parallel/distributed computing. Scale pandas/NumPy beyond memory, parallel DataFrames/Arrays, multi-file processing, tas
+- [data-analysis-nlp](skills/data-analysis-nlp/SKILL.md) — Analyze text data with NLP — preprocessing, embeddings, topic modeling, sentiment, classification, and evaluation. Use w
+- [data-context-extractor](skills/data-context-extractor/SKILL.md) — >
+- [data-dashboard](skills/data-dashboard/SKILL.md) — Build a dense, data-heavy screen - an analytics console or a trading terminal - with real charts drawn from tokens: cand
+- [data-data-visualization](skills/data-data-visualization/SKILL.md) — Create effective data visualizations with Python (matplotlib, seaborn, plotly). Use when building charts, choosing the r
+- [data-engineer](skills/data-engineer/SKILL.md) — Build scalable data pipelines, modern data warehouses, and real-time streaming architectures. Implements Apache Spark, d
+- [data-feeds](skills/data-feeds/SKILL.md) — Extract structured data from 40+ websites including Amazon, LinkedIn, Instagram, TikTok, Facebook, YouTube, and more. Us
+- [data-labeling](skills/data-labeling/SKILL.md) — Design annotation pipelines that produce reliable training labels — guidelines, agreement measurement, and quality contr
+- [data-privacy-compliance](skills/data-privacy-compliance/SKILL.md) — Data privacy and regulatory compliance specialist for GDPR, CCPA, HIPAA, and international data protection laws. Use whe
+- [data-processing-nemo-curator](skills/data-processing-nemo-curator/SKILL.md) — GPU-accelerated data curation for LLM training. Supports text/image/video/audio. Features fuzzy deduplication (16× faste
+- [data-processing-ray-data](skills/data-processing-ray-data/SKILL.md) — Scalable data processing for ML workloads. Streaming execution across CPU/GPU, supports Parquet/CSV/JSON/images. Integra
+- [data-scientist](skills/data-scientist/SKILL.md) — Run the data science workflow end to end — framing, exploration, feature engineering, modeling, validation, and communic
+- [data-statistical-analysis](skills/data-statistical-analysis/SKILL.md) — Apply statistical methods including descriptive stats, trend analysis, outlier detection, and hypothesis testing. Use wh
+- [data-structure-protocol](skills/data-structure-protocol/SKILL.md) — >-
+- [data-visualization](skills/data-visualization/SKILL.md) — Select chart types and design data encodings — marks, axes, labels, and accessible chart styling. Use when presenting da
+- [database](skills/database/SKILL.md) — Add official Railway database services (Postgres, Redis, MySQL, MongoDB). Use when user wants to add a database, says "a
+- [database-architect](skills/database-architect/SKILL.md) — Expert database architect specializing in data layer design from scratch, technology selection, schema modeling, and sca
+- [database-design](skills/database-design/SKILL.md) — Database design principles and decision-making. Schema design, indexing strategy, ORM selection, serverless databases.
+- [database-designer](skills/database-designer/SKILL.md) — Relational schema design — normalization, keys, constraints, and evolution — use when modeling data or reviewing a schem
+- [database-migration](skills/database-migration/SKILL.md) — Master database schema and data migrations across ORMs (Sequelize, TypeORM, Prisma), including rollback strategies and z
+- [database-optimizer](skills/database-optimizer/SKILL.md) — Expert database optimizer specializing in modern performance tuning, query optimization, and scalable architectures.
+- [database-schema-designer](skills/database-schema-designer/SKILL.md) — Design robust, scalable database schemas for SQL and NoSQL databases. Provides normalization guidelines, indexing strate
+- [datacommons-client](skills/datacommons-client/SKILL.md) — Work with Data Commons, a platform providing programmatic access to public statistical data from global sources. Use thi
+- [datadog-cli](skills/datadog-cli/SKILL.md) — Datadog CLI for searching logs, querying metrics, tracing requests, and managing dashboards. Use this when debugging pro
+- [datadog-pro](skills/datadog-pro/SKILL.md) — Datadog guidance — APM, logs, metrics, monitors, SLOs, dashboards, and cost control on the Datadog platform.
+- [datamol](skills/datamol/SKILL.md) — Pythonic wrapper around RDKit with simplified interface and sensible defaults. Preferred for standard drug discovery: SM
+- [datasets-library](skills/datasets-library/SKILL.md) — Manage ML datasets with the datasets ecosystem — loading, streaming, preprocessing, versioning, and sharing. Use when da
+- [dayu-upload](skills/dayu-upload/SKILL.md) — 通过 social-auto-upload 的 sau CLI 完成大鱼号登录、账号核验、视频和文章的立即或定时发布，以及原作品结果查询。文章接收 HTML、Markdown 或 TXT 文件，Markdown 可选择主题。适用于已安装 s
+- [dbt-fusion-engine](skills/dbt-fusion-engine/SKILL.md) — Analytics engineering with dbt — models, tests, and modular SQL pipelines — use when building or maintaining dbt project
+- [ddd-architecture](skills/ddd-architecture/SKILL.md) — Domain-Driven Design: bounded contexts, ubiquitous language, aggregates, and tactical patterns. Use when modeling comple
+- [deadline-prep](skills/deadline-prep/SKILL.md) — Generate a structured demo outline from your session's change log and git history. Reads .claude/critical_log_changes.cs
+- [deal-advance-gap](skills/deal-advance-gap/SKILL.md) — Forward-looking gap check on one opportunity - exactly what is missing to advance it to the next stage and to close, wit
+- [deal-review](skills/deal-review/SKILL.md) — Deep-dive on a single opportunity - signal-adjusted health score, risks, gaps in qualification, and recommended next act
+- [deal-signals](skills/deal-signals/SKILL.md) — Proactive watch over your book - deals gone quiet, close dates slipping into view, champion changes, renewal windows ope
+- [deal-slip-scenario](skills/deal-slip-scenario/SKILL.md) — Model what happens to your number if a deal slips, shrinks, or dies - quota impact, coverage ratio change, and the subst
+- [debug](skills/debug/SKILL.md) — Structured debugging session — reproduce, isolate, diagnose, and fix. Trigger with an error message or stack trace, "thi
+- [debug-optimize-lcp](skills/debug-optimize-lcp/SKILL.md) — Guides debugging and optimizing Largest Contentful Paint (LCP) using Chrome DevTools MCP tools. Use this skill whenever 
+- [debug-zoom](skills/debug-zoom/SKILL.md) — Debug a broken Zoom integration by isolating the failure point and routing into the right Zoom references. Use when auth
+- [debug-zoom-integration](skills/debug-zoom-integration/SKILL.md) — Debug broken Zoom implementations quickly. Use when auth, webhooks, SDK joins, connector transport, or real-time media w
+- [debugger](skills/debugger/SKILL.md) — Debugging specialist for errors, test failures, and unexpected
+- [debugging-and-error-recovery](skills/debugging-and-error-recovery/SKILL.md) — Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavi
+- [debugging-pro](skills/debugging-pro/SKILL.md) — Systematic debugging: reproduce, isolate, hypothesize, verify — with tooling for hard bugs. Use when stuck on a bug, fla
+- [debugging-strategies](skills/debugging-strategies/SKILL.md) — Transform debugging from frustrating guesswork into systematic problem-solving with proven strategies, powerful tools, a
+- [deep-research](skills/deep-research/SKILL.md) — Run a disciplined, multi-source research investigation for a high-stakes
+- [deep-work](skills/deep-work/SKILL.md) — Use when someone wants to plan a deep work day, time-block their calendar
+- [deep-work-planner](skills/deep-work-planner/SKILL.md) — Plan and protect deep work: scheduling focus blocks, task selection, shutdown rituals, and measuring depth. Use when imp
+- [deepchem](skills/deepchem/SKILL.md) — Molecular machine learning toolkit. Property prediction (ADMET, toxicity), GNNs (GCN, MPNN), MoleculeNet benchmarks, pre
+- [deepinfra-guide](skills/deepinfra-guide/SKILL.md) — Affordable serverless GPU inference on DeepInfra — broad open-model catalog with straightforward pricing.
+- [deepread](skills/deepread/SKILL.md) — Use when the user asks to deeply read a book, article, PDF, or document
+- [deepseek-coder](skills/deepseek-coder/SKILL.md) — Build with DeepSeek Coder — open code models with strong reasoning and long-context code understanding.
+- [deepseek-guide](skills/deepseek-guide/SKILL.md) — Build with DeepSeek's models — efficient open-weight reasoning models and low-cost API inference.
+- [deeptools](skills/deeptools/SKILL.md) — NGS analysis toolkit. BAM to bigWig conversion, QC (correlation, PCA, fingerprints), heatmaps/profiles (TSS, peaks), for
+- [define-goal](skills/define-goal/SKILL.md) — Help the user define a concrete, measurable goal before starting work, especially when they ask to use the goal tool, cr
+- [defuddle](skills/defuddle/SKILL.md) — Extract the main content of any web page as clean Markdown or HTML (Obsidian Web Clipper's engine). Use when you need ar
+- [deja-history](skills/deja-history/SKILL.md) — Search the user's past AI coding sessions. Holds what they already settled and never wrote into the repo (naming rules, 
+- [deja-reflect](skills/deja-reflect/SKILL.md) — End-of-session reflection and memory curation with deja-vu. Review what was decided, what commands broke and what repair
+- [deja-search](skills/deja-search/SKILL.md) — deja-vu memory — search the user's past AI coding sessions with the deja CLI. Holds what they already settled and never 
+- [delivery-gate](skills/delivery-gate/SKILL.md) — Stop hook that blocks Claude from finishing until quality checks pass. Detects rationalization patterns (surface text he
+- [dembrandt](skills/dembrandt/SKILL.md) — Orchestrator that routes a UI/UX task through brand, tokens, layout, components, polish and accessibility. Use for multi
+- [deno-pro](skills/deno-pro/SKILL.md) — Deno runtime guidance — TypeScript-first development, permissions, standard library, and deploying Deno apps.
+- [dependabot-review](skills/dependabot-review/SKILL.md) — Review Dependabot PRs efficiently: triage, risk assessment, batching, and auto-merge policies. Use when dependency updat
+- [dependency-scanner](skills/dependency-scanner/SKILL.md) — Manage software composition analysis — SBOMs, vulnerability triage, and remediation of third-party dependencies.
+- [dependency-updater](skills/dependency-updater/SKILL.md) — Smart dependency management for any language. Auto-detects project type, applies safe updates automatically, prompts for
+- [deploy](skills/deploy/SKILL.md) — Deploy code to Railway using "railway up". Use when user wants to push code, says "railway up", "deploy", "ship", or "pu
+- [deploy-checklist](skills/deploy-checklist/SKILL.md) — Pre-deployment verification checklist. Use when about to ship a release, deploying a change with database migrations or 
+- [deploy-templates](skills/deploy-templates/SKILL.md) — Reusable deployment templates — one-click deploys, blueprints, and environment-as-code — vendor-neutral patterns.
+- [deploy-to-vercel](skills/deploy-to-vercel/SKILL.md) — Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app", "deploy 
+- [deployment](skills/deployment/SKILL.md) — Manage Railway deployments - view logs, redeploy, restart, or remove deployments. Use for deployment lifecycle (remove, 
+- [deployment-patterns](skills/deployment-patterns/SKILL.md) — Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and producti
+- [deployment-procedures](skills/deployment-procedures/SKILL.md) — Production deployment principles and decision-making. Safe deployment workflows, rollback strategies, and verification. 
+- [deprecation-and-migration](skills/deprecation-and-migration/SKILL.md) — Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one i
+- [design](skills/design/SKILL.md) — Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, 
+- [design-brief](skills/design-brief/SKILL.md) — Write a project brief — problem space, constraints, audience, and success criteria. Use at kickoff for one specific proj
+- [design-code](skills/design-code/SKILL.md) — Generate production-ready, accessible, token-driven component code for ANY framework — React+Tailwind, Next.js, SwiftUI,
+- [design-component](skills/design-component/SKILL.md) — Design a UI component spec to the house quality bar — anatomy, variants, sizes, the 8 states, token mapping, and accessi
+- [design-critique](skills/design-critique/SKILL.md) — Facilitate a structured team critique — framing, feedback rules, and actionable outcomes. Use when running a session wit
+- [design-critique-partner](skills/design-critique-partner/SKILL.md) — Run structured design critiques with frameworks for feedback that is honest, specific, and actionable.
+- [design-debt-audit](skills/design-debt-audit/SKILL.md) — Inventory and prioritise accumulated design inconsistencies across a product. Use when drift has built up over time. For
+- [design-design-critique](skills/design-design-critique/SKILL.md) — Get structured design feedback on usability, hierarchy, and consistency. Trigger with "review this design", "critique th
+- [design-design-system](skills/design-design-system/SKILL.md) — Audit, document, or extend your design system. Use when checking for naming inconsistencies or hardcoded values across c
+- [design-doctrine](skills/design-doctrine/SKILL.md) — The house rules for ANY design or UI work - the verification protocol (run the gate, never claim a number), the absolute
+- [design-first-ui-prompting](skills/design-first-ui-prompting/SKILL.md) — Use when you need design-first, spec-driven, skimmable prompts for UI generation. Covers prompt structure, constraints, 
+- [design-handoff](skills/design-handoff/SKILL.md) — Generate developer handoff specs from a design. Use when a design is ready for engineering and needs a spec sheet coveri
+- [design-handoff-specialist](skills/design-handoff-specialist/SKILL.md) — Prepare flawless design-to-development handoffs with specs, assets, behaviors, and QA processes.
+- [design-impact-reporting](skills/design-impact-reporting/SKILL.md) — Communicate design's contribution to business and user outcomes in stakeholder language. Use when reporting results upwa
+- [design-mcp-workflow](skills/design-mcp-workflow/SKILL.md) — Design a Zoom connector workflow for Muse AI. Use when deciding whether Zoom connector fits a task, when planning tool-b
+- [design-md](skills/design-md/SKILL.md) — Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files
+- [design-mirror](skills/design-mirror/SKILL.md) — Replicate the visual style of any website and apply it to your existing codebase. Use this skill whenever the user wants
+- [design-negotiation](skills/design-negotiation/SKILL.md) — Advocate for design quality, scope, and timeline with partners and leadership using evidence and shared goals. Use in th
+- [design-patterns-pro](skills/design-patterns-pro/SKILL.md) — Apply classic design patterns judiciously: when each pattern fits, modern alternatives, and anti-patterns. Use when desi
+- [design-principles](skills/design-principles/SKILL.md) — Define actionable principles that resolve trade-offs when the team disagrees. Use when the same decisions keep getting r
+- [design-qa](skills/design-qa/SKILL.md) — Set up or run design QA gates — token + hardcoded-value lint, automated a11y (axe), contrast, visual regression across v
+- [design-qa-checklist](skills/design-qa-checklist/SKILL.md) — Build a QA checklist for verifying that a build matches the design. Use at implementation review. For the spec engineers
+- [design-rationale](skills/design-rationale/SKILL.md) — Write rationale connecting decisions to user needs, business goals, and principles. Use when a decision needs defending 
+- [design-review](skills/design-review/SKILL.md) — Review or audit a design/UI across 6 weighted dimensions with Nielsen's 10 heuristics and a prioritized findings table. 
+- [design-review-process](skills/design-review-process/SKILL.md) — Establish review gates — criteria, checkpoints, and approval flow. Use when work ships without consistent review. For ru
+- [design-screens](skills/design-screens/SKILL.md) — Use when designing, building, or changing a product screen, flow, or component in Figma — new screens, states, redesigns
+- [design-slides](skills/design-slides/SKILL.md) — Use when creating, restyling, reviewing, or editing a presentation, pitch deck, slide deck, talk, or design review deck,
+- [design-sprint-plan](skills/design-sprint-plan/SKILL.md) — Plan and facilitate a design sprint from challenge framing through prototype testing. Use when compressing discovery int
+- [design-system](skills/design-system/SKILL.md) — Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), C
+- [design-system-adoption](skills/design-system-adoption/SKILL.md) — Create adoption strategy and enablement materials to drive design system usage. Use when the system exists but teams ign
+- [design-system-governance](skills/design-system-governance/SKILL.md) — Define how the system evolves — contribution model, versioning, deprecation, and change management. Use when multiple te
+- [design-system-starter](skills/design-system-starter/SKILL.md) — Create and evolve design systems with design tokens, component architecture, accessibility guidelines, and documentation
+- [design-taste-frontend](skills/design-taste-frontend/SKILL.md) — >-
+- [design-token](skills/design-token/SKILL.md) — Define and organise tokens for colour, spacing, type, and elevation with naming and usage rules. Use when establishing t
+- [design-token-audit](skills/design-token-audit/SKILL.md) — Audit token usage across a product for coverage, drift, and hard-coded values. Use when tokens exist and you suspect the
+- [designing-data-intensive-applications](skills/designing-data-intensive-applications/SKILL.md) — Apply Martin Kleppmann-inspired data-system rules when designing reliability, scalability, consistency, replication, tra
+- [detox-skill](skills/detox-skill/SKILL.md) — >
+- [develop-web-game](skills/develop-web-game/SKILL.md) — Use when Codex is building or iterating on a web game (HTML/JS) and needs a reliable development + testing loop: impleme
+- [developer-growth-analysis](skills/developer-growth-analysis/SKILL.md) — Analyzes your recent Claude Code chat history to identify coding patterns, development gaps, and areas for improvement, 
+- [devil](skills/devil/SKILL.md) — >
+- [devils-advocate](skills/devils-advocate/SKILL.md) — Apply the devil's advocate technique: structured critical thinking that stress-tests ideas, plans, and decisions. Use wh
+- [devops-iac-engineer](skills/devops-iac-engineer/SKILL.md) — Implements infrastructure as code using Terraform, Kubernetes, and cloud platforms. Designs scalable architectures, CI/C
+- [devsecops-pro](skills/devsecops-pro/SKILL.md) — Embed security into DevOps — pipeline security gates, guardrails, and culture that ships fast and safe.
+- [dft-workflows](skills/dft-workflows/SKILL.md) — Density functional theory calculations end to end — structure relaxation, convergence, band structures, and defect energ
+- [diagnosing-bugs](skills/diagnosing-bugs/SKILL.md) — Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports som
+- [diagnostic-test-accuracy](skills/diagnostic-test-accuracy/SKILL.md) — Evaluating diagnostic tests — sensitivity, specificity, ROC analysis, likelihood ratios, and study design.
+- [diagram-design](skills/diagram-design/SKILL.md) — Create branded architecture, IT current-state, flowchart, sequence, state machine, ER/data model, timeline, swimlane, qu
+- [diagrammer](skills/diagrammer/SKILL.md) — Render clean blueprint-style SVG diagrams from JSON specs. Use when users ask to draw, sketch, or diagram a request flow
+- [diary-study-plan](skills/diary-study-plan/SKILL.md) — Design a diary study — prompts, cadence, duration, participant criteria, and analysis frame. Use when behaviour unfolds 
+- [diff-checker](skills/diff-checker/SKILL.md) — Compare files, text, and data effectively with diff strategies, semantic comparison, and review workflows.
+- [diffdock](skills/diffdock/SKILL.md) — Diffusion-based molecular docking. Predict protein-ligand binding poses from PDB/SMILES, confidence scores, virtual scre
+- [differential-diagnosis-framework](skills/differential-diagnosis-framework/SKILL.md) — Structured differential diagnosis — generating, prioritizing, and ruling out diagnostic hypotheses.
+- [differential-review](skills/differential-review/SKILL.md) — Performs security-focused differential review of code changes. Adapts analysis depth to codebase size, uses git blame fo
+- [difficult-workplace-conversations](skills/difficult-workplace-conversations/SKILL.md) — Structured approach to workplace conflicts, performance discussions, and challenging feedback using preparation-delivery
+- [diffusion-pro](skills/diffusion-pro/SKILL.md) — Generate and edit images with diffusion models: prompting, seeds, CFG, img2img, inpainting, conditioning, and API integr
+- [digest](skills/digest/SKILL.md) — Generate a daily or weekly digest of activity across all connected sources. Use when catching up after time away, starti
+- [digest-emails](skills/digest-emails/SKILL.md) — Create digest emails — curated summaries, personalization, frequency strategy, and engagement optimization.
+- [director-readiness-advisor](skills/director-readiness-advisor/SKILL.md) — Guide the PM-to-Director transition across preparing, interviewing, landing, and recalibrating. Use when leadership scop
+- [discernment-nudge](skills/discernment-nudge/SKILL.md) — Build discernment habits: nudges and checklists for evaluating claims, spotting manipulation, and thinking clearly under
+- [discord-bot-architect](skills/discord-bot-architect/SKILL.md) — Specialized skill for building production-ready Discord bots. Covers Discord.js (JavaScript) and Pycord (Python), gatewa
+- [discord-pro](skills/discord-pro/SKILL.md) — Run professional Discord servers — community structure, moderation, events, bots, and engagement for teams and audiences
+- [discover-brand](skills/discover-brand/SKILL.md) — >
+- [discovery-interview-prep](skills/discovery-interview-prep/SKILL.md) — Plan customer discovery interviews with the right goal, segment, constraints, and method. Use when preparing interviews 
+- [discovery-process](skills/discovery-process/SKILL.md) — Run a full discovery cycle from problem hypothesis to validated solution. Use when a team needs a structured path throug
+- [disney-animation-rule-skill](skills/disney-animation-rule-skill/SKILL.md) — Apply Disney's 12 principles as practical design and engineering rules for procedural animation. Use when creating, impr
+- [dispatching-parallel-agents](skills/dispatching-parallel-agents/SKILL.md) — Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies
+- [distillation](skills/distillation/SKILL.md) — Distill large models into smaller ones — teacher-student training, data generation, loss design, and quality validation.
+- [distribb](skills/distribb/SKILL.md) — Distribb is an SEO platform that handles keyword research, original data research, content publishing to WordPress/Webfl
+- [distributed-training-accelerate](skills/distributed-training-accelerate/SKILL.md) — Simplest distributed training API. 4 lines to add distributed support to any PyTorch script. Unified API for DeepSpeed/F
+- [distributed-training-deepspeed](skills/distributed-training-deepspeed/SKILL.md) — Expert guidance for distributed training with DeepSpeed - ZeRO optimization stages, pipeline parallelism, FP16/BF16/FP8,
+- [distributed-training-megatron-core](skills/distributed-training-megatron-core/SKILL.md) — Trains large language models (2B-462B parameters) using NVIDIA Megatron-Core with advanced parallelism strategies. Use w
+- [distributed-training-pytorch-fsdp](skills/distributed-training-pytorch-fsdp/SKILL.md) — Expert guidance for Fully Sharded Data Parallel training with PyTorch FSDP - parameter sharding, mixed precision, CPU of
+- [distributed-training-pytorch-lightning](skills/distributed-training-pytorch-lightning/SKILL.md) — High-level PyTorch framework with Trainer class, automatic distributed training (DDP/FSDP/DeepSpeed), callbacks system, 
+- [distributed-training-ray-train](skills/distributed-training-ray-train/SKILL.md) — Distributed training orchestration across clusters. Scales PyTorch/TensorFlow/HuggingFace from laptop to 1000s of nodes.
+- [dither-background](skills/dither-background/SKILL.md) — Create a dark monochrome procedural background with enlarged square pixels and visible Bayer-style ordered dithering. Us
+- [dither-laser-dark-mode](skills/dither-laser-dark-mode/SKILL.md) — Create a dark premium design system that combines near-black surfaces, subtle ordered-dither texture, and a thin accent-
+- [django-pro](skills/django-pro/SKILL.md) — Django guidance — project structure, ORM mastery, admin, auth, async views, and production deployment.
+- [dlp-pro](skills/dlp-pro/SKILL.md) — Design data loss prevention — data discovery, classification, policy enforcement across endpoint, network, and cloud.
+- [dna-methylation-analysis](skills/dna-methylation-analysis/SKILL.md) — DNA methylation analysis — array and bisulfite-seq processing, DMP/DMR calling, and epigenetic clocks.
+- [dnanexus-integration](skills/dnanexus-integration/SKILL.md) — DNAnexus cloud genomics platform. Build apps/applets, manage data (upload/download), dxpy Python SDK, run workflows, FAS
+- [dns](skills/dns/SKILL.md) — Hostinger DNS API for zone record management, snapshots, and validation. Use when creating, updating, or deleting DNS re
+- [do](skills/do/SKILL.md) — Execute a phased implementation plan using subagents. Use when asked to execute, run, or carry out a plan — especially o
+- [doc](skills/doc/SKILL.md) — Use when the task involves reading, creating, or editing `.docx` documents, especially when formatting or layout fidelit
+- [doc-chaser-lite](skills/doc-chaser-lite/SKILL.md) — Free lite skill — drafts one friendly (level-1) client document-request email for a single tax client from a short brief
+- [doc-coauthoring](skills/doc-coauthoring/SKILL.md) — Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, pr
+- [docker-expert](skills/docker-expert/SKILL.md) — Docker containerization expert with deep knowledge of multi-stage builds, image optimization, container security, Docker
+- [docker-pro](skills/docker-pro/SKILL.md) — Docker guidance — Dockerfile best practices, multi-stage builds, Compose, networking, volumes, and image security.
+- [docs-search](skills/docs-search/SKILL.md) — Search documentation effectively for agents: index docs, query precisely, and cite sources. Use when agents need accurat
+- [document-parser](skills/document-parser/SKILL.md) — Building robust document ingestion — chunking, metadata, and multi-format pipelines for search and RAG.
+- [document-translator](skills/document-translator/SKILL.md) — Translating documents while preserving layout, tables, and formatting — use for multilingual document workflows.
+- [documentary-brutalist-agency](skills/documentary-brutalist-agency/SKILL.md) — Create or redesign creative agency, production studio, architecture, culture, and portfolio websites with billboard typo
+- [documentation](skills/documentation/SKILL.md) — Write and maintain technical documentation. Trigger with "write docs for", "document this", "create a README", "write a 
+- [documentation-and-adrs](skills/documentation-and-adrs/SKILL.md) — Records decisions and documentation. Use when you need to document an architecture decision (ADR) or the reasoning behin
+- [documentation-template](skills/documentation-template/SKILL.md) — Generate a reusable documentation scaffold for components, patterns, or guidelines. Use when standardising how the syste
+- [docx](skills/docx/SKILL.md) — Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). Triggers inclu
+- [docx-official](skills/docx-official/SKILL.md) — Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). Triggers inclu
+- [doherty-threshold](skills/doherty-threshold/SKILL.md) — Apply the Doherty Threshold — keep system response under 400ms to preserve user flow. Use when diagnosing perceived slow
+- [domain](skills/domain/SKILL.md) — Add, view, or remove domains for Railway services. Use when user wants to add a domain, generate a railway domain, check
+- [domain-driven-design](skills/domain-driven-design/SKILL.md) — Apply Eric Evans-inspired DDD rules when modeling a complex domain, defining bounded contexts, protecting ubiquitous lan
+- [domain-driven-design-distilled](skills/domain-driven-design-distilled/SKILL.md) — Apply Vaughn Vernon-inspired lightweight DDD rules when using bounded contexts, subdomains, context maps, and tactical m
+- [domain-modeling](skills/domain-modeling/SKILL.md) — Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a CONTEXT.md, o
+- [domain-name-brainstormer](skills/domain-name-brainstormer/SKILL.md) — Generates creative domain name ideas for your project and checks availability across multiple TLDs (.com, .io, .dev, .ai
+- [domains](skills/domains/SKILL.md) — Hostinger Domains API for domain portfolio management, availability checks, forwarding, WHOIS profiles, nameservers, dom
+- [doordash-allergy-shield](skills/doordash-allergy-shield/SKILL.md) — Persistent dietary safety layer for DoorDash CLI (dd-cli) ordering. Stores a personal/household dietary profile (allerge
+- [doordash-group-orders](skills/doordash-group-orders/SKILL.md) — Group food ordering through the DoorDash CLI (dd-cli) from a persistent team roster. One request (\"lunch for the team\"
+- [doordash-order-ledger](skills/doordash-order-ledger/SKILL.md) — Accountability layer for agent-driven DoorDash ordering. Works with the doordash-audit-log hook (which appends every dd-
+- [doordash-order-playbooks](skills/doordash-order-playbooks/SKILL.md) — Named, context-bound saved DoorDash orders ("post-gym", "late-night deploy") recalled through the DoorDash CLI (dd-cli) 
+- [doordash-spend-guard](skills/doordash-spend-guard/SKILL.md) — Hard spending policy for agent-driven DoorDash ordering through the DoorDash CLI (dd-cli). Per-order ceiling, daily/week
+- [dose-response-analysis](skills/dose-response-analysis/SKILL.md) — Dose-response modeling — EC50 estimation, curve fitting, synergy analysis, and benchmark-dose methods.
+- [dotnet-backend](skills/dotnet-backend/SKILL.md) — Build ASP.NET Core 8+ backend services with EF Core, auth, background jobs, and production API patterns.
+- [dotnet-pro](skills/dotnet-pro/SKILL.md) — .NET guidance — ASP.NET Core APIs, Entity Framework Core, DI, configuration, testing, and container deployment.
+- [doubt-driven-development](skills/doubt-driven-development/SKILL.md) — Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assu
+- [douyin-upload](skills/douyin-upload/SKILL.md) — 当 agent 需要通过已安装的 `sau` CLI 完成抖音登录、cookie 校验、视频上传或图文发布时使用这个 skill。该 skill 适用于已经安装 `social-auto-upload` 且可调用 `sau` 命令的环境。优
+- [dpo-guide](skills/dpo-guide/SKILL.md) — Align language models with human preferences using Direct Preference Optimization — no reward model, no RL loop.
+- [draft-content](skills/draft-content/SKILL.md) — Draft blog posts, social media, email newsletters, landing pages, press releases, and case studies with channel-specific
+- [draft-nda](skills/draft-nda/SKILL.md) — Draft a detailed Non-Disclosure Agreement between two parties covering information types, jurisdiction, and clauses need
+- [draft-offer](skills/draft-offer/SKILL.md) — Draft an offer letter with comp details and terms. Use when a candidate is ready for an offer, assembling a total comp p
+- [draft-outreach](skills/draft-outreach/SKILL.md) — Draft a personalized outreach email or multi-touch sequence to a prospect, create it as an email draft for review, and a
+- [draft-response](skills/draft-response/SKILL.md) — Draft a professional customer-facing response tailored to the situation and relationship. Use when answering a product q
+- [draw-io](skills/draw-io/SKILL.md) — draw.io diagram creation, editing, and review. Use for .drawio XML editing, PNG conversion, layout adjustment, and AWS i
+- [drizzle-orm-expert](skills/drizzle-orm-expert/SKILL.md) — Expert in Drizzle ORM for TypeScript — schema design, relational queries, migrations, and serverless database integratio
+- [drizzle-pro](skills/drizzle-pro/SKILL.md) — Drizzle ORM guidance — schema-as-code, relational queries, migrations, and SQL-first TypeScript data access.
+- [drug-interaction-screening](skills/drug-interaction-screening/SKILL.md) — Screening for drug-drug interactions — mechanistic prediction, database checks, and clinical risk assessment.
+- [drug-repurposing](skills/drug-repurposing/SKILL.md) — Systematic drug repurposing — computational screening, evidence triangulation, and validation strategy.
+- [drugbank-database](skills/drugbank-database/SKILL.md) — Access and analyze comprehensive drug information from the DrugBank database including drug properties, interactions, ta
+- [dspy-programming](skills/dspy-programming/SKILL.md) — Program language models instead of prompting them — DSPy signatures, modules, and optimizers that tune prompts automatic
+- [dubbing](skills/dubbing/SKILL.md) — Auto-dub (voice-translate) videos into other languages, with lip-sync (Perso AI Dubbing).
+- [duckdb-docs](skills/duckdb-docs/SKILL.md) — >
+- [dummy-dataset](skills/dummy-dataset/SKILL.md) — Generate realistic dummy datasets for testing with customizable columns, constraints, and output formats (CSV, JSON, SQL
+- [durable-objects](skills/durable-objects/SKILL.md) — Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination.
+- [dwarf-expert](skills/dwarf-expert/SKILL.md) — Analyzes DWARF debug information in compiled binaries. Use when inspecting .debug_* sections, DIE trees, or DW_TAG_/DW_A
+- [e2e](skills/e2e/SKILL.md) — Writes, runs, and debugs web, mobile, and desktop end-to-end tests with e2e (mixing agent.act goals with locator asserti
+- [e2e-testing-patterns](skills/e2e-testing-patterns/SKILL.md) — Build reliable, fast, and maintainable end-to-end test suites that provide confidence to ship code quickly and catch reg
+- [e2e-testing-pro](skills/e2e-testing-pro/SKILL.md) — End-to-end testing mastery: critical journeys, Playwright/Cypress patterns, flakiness control, and CI integration. Use w
+- [echarts-pro](skills/echarts-pro/SKILL.md) — Build rich visualizations with Apache ECharts: option config, dataset transforms, large-data performance, and custom ren
+- [ecom](skills/ecom/SKILL.md) — >
+- [ecommerce](skills/ecommerce/SKILL.md) — Hostinger Ecommerce API for managing online stores. Use when listing the stores on an account or creating a new store (w
+- [economy-designer](skills/economy-designer/SKILL.md) — Virtual economy architect - Masters currency systems, sources and sinks, monetization modeling, inflation control, and d
+- [edit-gambar-bagus](skills/edit-gambar-bagus/SKILL.md) — Edit dan buat gambar bagus untuk ipongjkbase — poster, foto profil/avatar akun (wowo, owi), thumbnail drama, edit foto, 
+- [edit-timeline-studio](skills/edit-timeline-studio/SKILL.md) — Analyze images, video, speech, motion, products, and websites; route local media models; auto-edit, replicate, enhance, 
+- [editorial-portfolio-chapters](skills/editorial-portfolio-chapters/SKILL.md) — Create or redesign creative-studio, agency, photographer, artist, and portfolio websites where project work leads the st
+- [editorial-service-booking](skills/editorial-service-booking/SKILL.md) — Create or redesign appointment-based service websites for salons, barbers, spas, wellness studios, clinics, and hospital
+- [editorial-tech](skills/editorial-tech/SKILL.md) — Blend editorial magazine composition with precision product-tech detailing using asymmetrical grids, cinematic media ban
+- [edr-pro](skills/edr-pro/SKILL.md) — Deploy and operate endpoint detection and response — policy tuning, behavioral detections, threat hunting, and response 
+- [eeat-audit](skills/eeat-audit/SKILL.md) — Use when auditing a page for E-E-A-T signals. The agent reads the page and scores Experience, Expertise, Authoritativene
+- [eeg-signal-processing](skills/eeg-signal-processing/SKILL.md) — EEG preprocessing and analysis — filtering, artifact removal, time-frequency decomposition, and ERP workflows.
+- [ehr-data-analysis](skills/ehr-data-analysis/SKILL.md) — Electronic health record analysis — phenotyping, missingness, bias, and observational study design with EHR data.
+- [elasticsearch-pro](skills/elasticsearch-pro/SKILL.md) — Elasticsearch search and analytics — mappings, queries, and cluster health — use when building search or log analytics.
+- [elasticsearch-pro-dev](skills/elasticsearch-pro-dev/SKILL.md) — Elasticsearch guidance — index design, mappings, query DSL, aggregations, cluster operations, and performance tuning.
+- [electron](skills/electron/SKILL.md) — |
+- [electron-development](skills/electron-development/SKILL.md) — Master Electron desktop app development with secure IPC, contextIsolation, preload scripts, multi-process architecture, 
+- [elisa-assay-design](skills/elisa-assay-design/SKILL.md) — ELISA development and validation — sandwich vs competitive formats, standard curves, and assay qualification.
+- [elixir-pro](skills/elixir-pro/SKILL.md) — Idiomatic Elixir: functional design, OTP supervision, GenServers, Ecto, and Phoenix patterns. Use when writing, reviewin
+- [eln-workflows](skills/eln-workflows/SKILL.md) — Electronic lab notebook workflows — structuring entries, templates, linking data, and audit-ready records.
+- [email-and-password-best-practices](skills/email-and-password-best-practices/SKILL.md) — Configure email verification, implement password reset flows, set password policies, and customise hashing algorithms fo
+- [email-best-practices](skills/email-best-practices/SKILL.md) — Use when building email features, emails going to spam, high bounce rates, setting up SPF/DKIM/DMARC authentication, imp
+- [email-composer](skills/email-composer/SKILL.md) — Draft professional emails for various contexts including business, technical, and customer communication. Use when the u
+- [email-designer](skills/email-designer/SKILL.md) — Design effective emails with inbox-friendly layouts, accessible HTML, dark mode, and testing checklists.
+- [email-marketer](skills/email-marketer/SKILL.md) — Run email marketing end-to-end — list building, campaigns, automation flows, deliverability, and performance optimizatio
+- [email-marketing-bible](skills/email-marketing-bible/SKILL.md) — >
+- [email-pro](skills/email-pro/SKILL.md) — Master professional email — inbox zero systems, high-impact writing, etiquette, and managing email at scale.
+- [email-sequence](skills/email-sequence/SKILL.md) — When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email pro
+- [email-systems](skills/email-systems/SKILL.md) — Email has the highest ROI of any marketing channel. $36 for every $1 spent. Yet most startups treat it as an afterthough
+- [email-template-builder](skills/email-template-builder/SKILL.md) — Build complete transactional email systems: React Email templates, provider
+- [email-templates](skills/email-templates/SKILL.md) — Build HTML emails that render everywhere: table layouts, MJML, dark mode, testing, and deliverability basics. Use for tr
+- [email-testing](skills/email-testing/SKILL.md) — Preview and check an email in Outlook, Gmail, Apple Mail, Yahoo Mail, AOL Mail and other email clients, locally and free
+- [email-triage](skills/email-triage/SKILL.md) — Reach and sustain inbox zero: triage workflows, filters, templates, batching, and unsubscribing systems. Use when email 
+- [emails](skills/emails/SKILL.md) — When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or f
+- [embedded-iot-mentor](skills/embedded-iot-mentor/SKILL.md) — Mentor for embedded and IoT hardware projects. Helps select MCUs, dev
+- [embeddings-guide](skills/embeddings-guide/SKILL.md) — Work with text embeddings — choosing models, pooling, similarity measures, evaluation, and multilingual considerations. 
+- [emerging-techniques-knowledge-distillation](skills/emerging-techniques-knowledge-distillation/SKILL.md) — Compress large language models using knowledge distillation from teacher to student models. Use when deploying smaller m
+- [emerging-techniques-long-context](skills/emerging-techniques-long-context/SKILL.md) — Extend context windows of transformer models using RoPE, YaRN, ALiBi, and position interpolation techniques. Use when pr
+- [emerging-techniques-model-merging](skills/emerging-techniques-model-merging/SKILL.md) — Merge multiple fine-tuned models using mergekit to combine capabilities without retraining. Use when creating specialize
+- [emerging-techniques-model-pruning](skills/emerging-techniques-model-pruning/SKILL.md) — Reduce LLM size and accelerate inference using pruning techniques like Wanda and SparseGPT. Use when compressing models 
+- [emerging-techniques-moe-training](skills/emerging-techniques-moe-training/SKILL.md) — Train Mixture of Experts (MoE) models using DeepSpeed or HuggingFace. Use when training large-scale models with limited 
+- [emerging-techniques-speculative-decoding](skills/emerging-techniques-speculative-decoding/SKILL.md) — Accelerate LLM inference using speculative decoding, Medusa multiple heads, and lookahead decoding techniques. Use when 
+- [emil-design-eng](skills/emil-design-eng/SKILL.md) — This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible det
+- [emotion-pro](skills/emotion-pro/SKILL.md) — Style React with Emotion: css prop, styled API, theming, SSR, and zero-config patterns. Use when choosing or using Emoti
+- [empathy-map](skills/empathy-map/SKILL.md) — Build a Says, Thinks, Does, Feels map for one user or segment. Use when sharing user understanding quickly. For a compos
+- [emulo](skills/emulo/SKILL.md) — Use when the user explicitly asks to run, set up, update, re-mine, or deepen Emulo from real local AI coding-session his
+- [ena-database](skills/ena-database/SKILL.md) — Access European Nucleotide Archive via API/FTP. Retrieve DNA/RNA sequences, raw reads (FASTQ), genome assemblies by acce
+- [end-of-day](skills/end-of-day/SKILL.md) — The closing beat of the day - every call processed or explicitly skipped, the CRM brought current, commitments captured,
+- [energy-manager](skills/energy-manager/SKILL.md) — Manage energy, not just time: map your ultradian rhythms, align tasks to energy states, and design recovery. Use when ti
+- [engineering-architecture](skills/engineering-architecture/SKILL.md) — Create or evaluate an architecture decision record (ADR). Use when choosing between technologies (e.g., Kafka vs SQS), d
+- [engineering-code-review](skills/engineering-code-review/SKILL.md) — Review code changes for security, performance, and correctness. Trigger with a PR URL or diff, "review this before I mer
+- [engineering-incident-response](skills/engineering-incident-response/SKILL.md) — Run an incident response workflow — triage, communicate, and write postmortem. Trigger with "we have an incident", "prod
+- [engramory](skills/engramory/SKILL.md) — >-
+- [enhance-prompt](skills/enhance-prompt/SKILL.md) — Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords, injects de
+- [enrich-lead](skills/enrich-lead/SKILL.md) — Instant lead enrichment. Drop a name, company, LinkedIn URL, or email and get the full contact card with email, phone, t
+- [ensembl-database](skills/ensembl-database/SKILL.md) — Query Ensembl genome database REST API for 250+ species. Gene lookups, sequence retrieval, variant analysis, comparative
+- [enterprise-search-search](skills/enterprise-search-search/SKILL.md) — Search across all connected sources in one query. Trigger with "find that doc about...", "what did we decide on...", "wh
+- [entra-agent-id](skills/entra-agent-id/SKILL.md) — Provision Microsoft Entra Agent Identity Blueprints, BlueprintPrincipals, and per-instance Agent Identities via Microsof
+- [entry-point-analyzer](skills/entry-point-analyzer/SKILL.md) — Analyzes smart contract codebases to identify state-changing entry points for security auditing. Detects externally call
+- [env-secrets-manager](skills/env-secrets-manager/SKILL.md) — Manage environment-variable hygiene and secrets safety across local development
+- [environment](skills/environment/SKILL.md) — Query, stage, and apply configuration changes for Railway environments. Use for ANY variable or env var operations, serv
+- [environment-setup-guide](skills/environment-setup-guide/SKILL.md) — Guide developers through setting up development environments with proper tools, dependencies, and configurations
+- [eol-message](skills/eol-message/SKILL.md) — Write a right-sized EOL announcement — brief notice through full phased comms — with rationale, customer impact, and nex
+- [epic-breakdown-advisor](skills/epic-breakdown-advisor/SKILL.md) — Break down epics into user stories with Humanizing Work split patterns. Use when a backlog item is too large to estimate
+- [epic-design](skills/epic-design/SKILL.md) — Build immersive, cinematic 2.5D interactive websites using scroll storytelling,
+- [epic-hypothesis](skills/epic-hypothesis/SKILL.md) — Frame an epic as a testable hypothesis with target user, expected outcome, and validation method. Use when defining a ma
+- [epub-pro](skills/epub-pro/SKILL.md) — EPUB ebook creation and processing — structure, metadata, validation — use when generating or parsing ebooks.
+- [error-handling-ux](skills/error-handling-ux/SKILL.md) — Design error prevention, detection, and recovery across a product — message content, placement, and escape routes. Use w
+- [error-resolver](skills/error-resolver/SKILL.md) — Systematic error diagnosis and resolution using first-principle analysis. Use when encountering any error message, stack
+- [error-tracking-setup](skills/error-tracking-setup/SKILL.md) — Setting up application error tracking — SDK integration, grouping, and context — works with any error-monitoring platfor
+- [esbuild-pro](skills/esbuild-pro/SKILL.md) — Use esbuild for extreme-speed builds: bundling, transforming, plugins, and integration into larger pipelines. Use when b
+- [escalation-policies](skills/escalation-policies/SKILL.md) — Design escalation policies — tiers, timeouts, stakeholder matrices, and escalation paths that actually work.
+- [eskill](skills/eskill/SKILL.md) — >
+- [esm](skills/esm/SKILL.md) — Comprehensive toolkit for protein language models including ESM3 (generative multimodal protein design across sequence, 
+- [espresso-skill](skills/espresso-skill/SKILL.md) — >
+- [etetoolkit](skills/etetoolkit/SKILL.md) — Phylogenetic tree toolkit (ETE). Tree manipulation (Newick/NHX), evolutionary event detection, orthology/paralogy, NCBI 
+- [ethical-hacking-methodology](skills/ethical-hacking-methodology/SKILL.md) — This skill should be used when the user asks to "learn ethical hacking", "understand penetration testing lifecycle", "pe
+- [eval-frameworks](skills/eval-frameworks/SKILL.md) — Build evaluation frameworks for LLM systems — harness design, graders, datasets, regression tracking, and human-in-the-l
+- [eval-genius](skills/eval-genius/SKILL.md) — >-
+- [evaluate-skill](skills/evaluate-skill/SKILL.md) — Run, read, and diagnose a skill's Caliper eval — its success rate over k attempts, whether it fires, and whether it beat
+- [evaluation](skills/evaluation/SKILL.md) — This skill should be used when building agent evaluation systems: deterministic checks, regression suites, multi-dimensi
+- [evaluation-bigcode-evaluation-harness](skills/evaluation-bigcode-evaluation-harness/SKILL.md) — Evaluates code generation models across HumanEval, MBPP, MultiPL-E, and 15+ benchmarks with pass@k metrics. Use when ben
+- [evaluation-lm-evaluation-harness](skills/evaluation-lm-evaluation-harness/SKILL.md) — Evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K, TruthfulQA, HellaSwag). Use when benchmarking mod
+- [evaluation-nemo-evaluator](skills/evaluation-nemo-evaluator/SKILL.md) — Evaluates LLMs across 100+ benchmarks from 18+ harnesses (MMLU, HumanEval, GSM8K, safety, VLM) with multi-backend execut
+- [event-marketing](skills/event-marketing/SKILL.md) — Plan and promote events — conferences, trade shows, webinars-as-events, and field marketing that drives pipeline.
+- [event-sourcing-architect](skills/event-sourcing-architect/SKILL.md) — Expert in event sourcing, CQRS, and event-driven architecture patterns. Masters event store design, projection building,
+- [everyinfra](skills/everyinfra/SKILL.md) — Route a task to the correct EveryInfra product and use its MCP or REST contract safely. Use when the user mentions Every
+- [evident-charts](skills/evident-charts/SKILL.md) — >-
+- [exa-search](skills/exa-search/SKILL.md) — Semantic search, similar content discovery, and structured research using Exa API
+- [excalidraw](skills/excalidraw/SKILL.md) — Use when working with *.excalidraw or *.excalidraw.json files, user mentions diagrams/flowcharts, or requests architectu
+- [excalidraw-cli](skills/excalidraw-cli/SKILL.md) — Create editable Excalidraw flowcharts and diagrams, or export .excalidraw files to PNG or SVG.
+- [excel-analysis](skills/excel-analysis/SKILL.md) — Analyze Excel spreadsheets, create pivot tables, generate charts, and perform data analysis. Use when analyzing Excel fi
+- [excel-pro](skills/excel-pro/SKILL.md) — Spreadsheet automation — reading, writing, and analyzing Excel workbooks — use for xlsx generation, parsing, and data wo
+- [executing-marketing-campaigns](skills/executing-marketing-campaigns/SKILL.md) — Plans, creates, and optimizes marketing campaigns including content strategy, social media, email, and analytics. Helps 
+- [executing-plans](skills/executing-plans/SKILL.md) — Use when you have a written implementation plan to execute in a separate session with review checkpoints
+- [executive-coach](skills/executive-coach/SKILL.md) — Coach senior leaders on strategic thinking, stakeholder management, presence, and organizational impact.
+- [executive-onboarding-playbook](skills/executive-onboarding-playbook/SKILL.md) — Plan a VP or CPO 30-60-90 day diagnostic onboarding path. Use when entering a new executive product role and avoiding pr
+- [executive-resume-writer](skills/executive-resume-writer/SKILL.md) — Create C-suite and VP-level resumes emphasizing strategic leadership, P&L ownership, and board-level impact. Use when th
+- [exoplanet-detection](skills/exoplanet-detection/SKILL.md) — Finding exoplanets — transit and radial-velocity methods, light-curve vetting, and false-positive rejection.
+- [expansion-whitespace](skills/expansion-whitespace/SKILL.md) — Find the expansion whitespace in an account or a book - what they own vs. what they could own, the evidence for each pla
+- [experience-map](skills/experience-map/SKILL.md) — Map the full ecosystem of touchpoints, channels, and relationships across a service. Use when the experience spans more 
+- [experiment-designer](skills/experiment-designer/SKILL.md) — Design rigorous experiments — hypotheses, controls, randomization, power analysis, and preregistration. Use when plannin
+- [experimental-design-psych](skills/experimental-design-psych/SKILL.md) — Designing psychology experiments — variables, controls, randomization, counterbalancing, and preregistration.
+- [expert-interview](skills/expert-interview/SKILL.md) — Use when extracting first-party expertise from a subject-matter expert before writing content. Produces a knowledge docu
+- [exploratory-data-analysis](skills/exploratory-data-analysis/SKILL.md) — Perform comprehensive exploratory data analysis on scientific data files across 200+ file formats. This skill should be 
+- [explore-data](skills/explore-data/SKILL.md) — Profile and explore a dataset to understand its shape, quality, and patterns. Use when encountering a new table or file,
+- [expo-deployment](skills/expo-deployment/SKILL.md) — Deploy Expo apps to production
+- [expo-dev-client](skills/expo-dev-client/SKILL.md) — Build and distribute Expo development clients locally or via TestFlight for internal testing. For production TestFlight 
+- [expo-pro](skills/expo-pro/SKILL.md) — Build React Native apps with Expo: managed workflow, EAS Build/Update, config plugins, push notifications, and store sub
+- [expo-ui](skills/expo-ui/SKILL.md) — Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android. Default to @expo/ui for s
+- [express-pro](skills/express-pro/SKILL.md) — Express.js API guidance — routing, middleware architecture, error handling, security hardening, and production setup.
+- [extreme-weather-stats](skills/extreme-weather-stats/SKILL.md) — Statistical analysis of extreme weather — EVT, return periods, thresholds, and detection/attribution of rare events.
+- [face-restoration](skills/face-restoration/SKILL.md) — Face restoration for degraded footage: CodeFormer vs GFPGAN, fidelity trade-offs, restore-before-enhance ordering.
+- [facebook-upload](skills/facebook-upload/SKILL.md) — 使用 sau CLI 登录 Facebook 个人主页，立即发布视频或图文，查询原作品、移至垃圾箱或永久删除。
+- [fal-ai-media](skills/fal-ai-media/SKILL.md) — Unified media generation via fal.ai MCP — image, video, and audio. Covers text-to-image (Nano Banana), text/image-to-vid
+- [fal-workflow](skills/fal-workflow/SKILL.md) — Author fal workflow JSON or orchestrate multi-step genmedia jobs. Use for reusable model chains, batch pipelines and fra
+- [falcon-guide](skills/falcon-guide/SKILL.md) — Build with the Falcon open models — UAE's TII models with strong multilingual and efficient architectures.
+- [falling-leaves](skills/falling-leaves/SKILL.md) — Build falling leaves that read as leaves, with each one tumbling on its own axis so it presents a face, thins to an edge
+- [fastapi-endpoint](skills/fastapi-endpoint/SKILL.md) — Plan and build production-ready FastAPI endpoints with async SQLAlchemy, Pydantic v2 models, dependency injection for au
+- [fastapi-pro](skills/fastapi-pro/SKILL.md) — FastAPI guidance — typed endpoints, Pydantic validation, dependency injection, async patterns, and production deployment
+- [fastapi-router-py](skills/fastapi-router-py/SKILL.md) — Create FastAPI routers with CRUD operations, authentication dependencies, and proper response models. Use when building 
+- [fastmcp-server](skills/fastmcp-server/SKILL.md) — Complete guide for building MCP servers with FastMCP 3.0 - tools, resources, authentication, providers, middleware, and 
+- [fcpxml](skills/fcpxml/SKILL.md) — Work with Final Cut Pro timelines and .fcpxml/.fcpxmld files. Use when the user mentions FCPXML, Final Cut Pro or FCP, a
+- [fda-consultant-specialist](skills/fda-consultant-specialist/SKILL.md) — Senior FDA consultant and specialist for medical device companies including HIPAA compliance and requirement management.
+- [fda-database](skills/fda-database/SKILL.md) — Query openFDA API for drugs, devices, adverse events, recalls, regulatory submissions (510k, PMA), substance identificat
+- [featherless-guide](skills/featherless-guide/SKILL.md) — Uncensored open-model inference on Featherless AI — raw model behavior for research and evaluation.
+- [feature-design-assistant](skills/feature-design-assistant/SKILL.md) — Turn ideas into fully formed designs and specs through natural collaborative dialogue. Use when planning new features, d
+- [feature-investment-advisor](skills/feature-investment-advisor/SKILL.md) — Evaluate feature investments using revenue impact, cost structure, ROI, and strategy. Use when deciding whether a featur
+- [featured-snippet-optimizer](skills/featured-snippet-optimizer/SKILL.md) — Use when you want to win a featured snippet for a keyword you already rank for. The agent checks the current snippet for
+- [feedback-mastery](skills/feedback-mastery/SKILL.md) — Navigate difficult conversations and deliver constructive feedback using structured frameworks. Covers the Preparation-D
+- [feedback-patterns](skills/feedback-patterns/SKILL.md) — Design confirmations, status updates, and notifications that tell users an action registered. Use when the system must a
+- [few-shot-learning](skills/few-shot-learning/SKILL.md) — Teach models new tasks from a handful of examples — prompting strategies, example selection, and in-context learning mec
+- [ffmpeg-pro](skills/ffmpeg-pro/SKILL.md) — Master FFmpeg for video/audio conversion, compression, trimming, subtitles, streaming, and batch processing.
+- [ffmpeg-skill](skills/ffmpeg-skill/SKILL.md) — Edit video and audio with local FFmpeg: cut, join, reframe, speed, captions, overlays, silence removal, sync, loudness, 
+- [ffuf-web-fuzzing](skills/ffuf-web-fuzzing/SKILL.md) — Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, auto
+- [figma](skills/figma/SKILL.md) — Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma 
+- [figma-code-connect-components](skills/figma-code-connect-components/SKILL.md) — Connects Figma design components to code components using Code Connect mapping tools. Use when user says "code connect",
+- [figma-create-design-system-rules](skills/figma-create-design-system-rules/SKILL.md) — Generates custom design system rules for the user's codebase. Use when user says "create design system rules", "generate
+- [figma-create-new-file](skills/figma-create-new-file/SKILL.md) — Create a new blank Figma file. Use when the user wants to create a new Figma design or FigJam file, or when you need a n
+- [figma-expert](skills/figma-expert/SKILL.md) — Master Figma workflows with auto layout, components, variables, prototyping, and team collaboration.
+- [figma-fix-variable-bindings](skills/figma-fix-variable-bindings/SKILL.md) — Fix detached or missing variable bindings in Figma — typography (fontFamily, fontStyle, fontSize, fontWeight), padding/s
+- [figma-generate-design](skills/figma-generate-design/SKILL.md) — Use this skill alongside figma-use when the task involves translating an application page, view, or multi-section layout
+- [figma-generate-library](skills/figma-generate-library/SKILL.md) — Build or update a professional-grade design system in Figma from a codebase. Use when the user wants to create variables
+- [figma-implement-design](skills/figma-implement-design/SKILL.md) — Translates Figma designs into production-ready application code with 1:1 visual fidelity. Use when implementing UI code 
+- [figma-integration](skills/figma-integration/SKILL.md) — Keep Figma and code in sync — map the 3-tier DTCG tokens to Figma Variables (collections + modes), sync in either direct
+- [figma-plugin-api-rules](skills/figma-plugin-api-rules/SKILL.md) — MANDATORY prerequisite before any programmatic Figma write — use_figma, create_new_file, Plugin API scripts. Field-teste
+- [figma-pro-dev](skills/figma-pro-dev/SKILL.md) — Developer-Figma collaboration: dev mode, design tokens, component inspection, handoff, and design-system alignment. Use 
+- [figma-use](skills/figma-use/SKILL.md) — **MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` direc
+- [figure-captions](skills/figure-captions/SKILL.md) — Writing figure captions that make figures self-contained — what to include, ordering, and statistical reporting.
+- [file-organizer](skills/file-organizer/SKILL.md) — Organize files so you can find anything: naming conventions, folder structures, archiving, and deduplication. Use when d
+- [file-path-traversal](skills/file-path-traversal/SKILL.md) — This skill should be used when the user asks to "test for directory traversal", "exploit path traversal vulnerabilities"
+- [final-cut-pro](skills/final-cut-pro/SKILL.md) — Edit Final Cut Pro timelines with natural language via FCPXML. Use when the user wants to analyze, cut, trim, mark up, t
+- [finance-based-pricing-advisor](skills/finance-based-pricing-advisor/SKILL.md) — Evaluate pricing changes using ARPU, conversion, churn risk, NRR, and payback. Use when deciding whether a pricing move 
+- [finance-metrics-quickref](skills/finance-metrics-quickref/SKILL.md) — Look up SaaS finance metrics, formulas, and benchmarks fast. Use when you need a quick metric definition, formula, or be
+- [financial-modeler](skills/financial-modeler/SKILL.md) — Build financial models — revenue forecasts, unit economics, scenario analysis, and investor-grade spreadsheets.
+- [financial-statements](skills/financial-statements/SKILL.md) — Generate financial statements (income statement, balance sheet, cash flow) with period-over-period comparison and varian
+- [find-animation-opportunities](skills/find-animation-opportunities/SKILL.md) — Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it pr
+- [find-bugs](skills/find-bugs/SKILL.md) — Find bugs, security vulnerabilities, and code quality issues in local branch changes. Use when asked to review changes, 
+- [find-quotes](skills/find-quotes/SKILL.md) — Use Arcmira to find exact quotes on YouTube, podcasts included: the line, often who said it, the date, and a timestamped
+- [find-reverse-engineered](skills/find-reverse-engineered/SKILL.md) — Find an open-source, reverse-engineered tool for a closed app, API, device, protocol, file format or game, then read or 
+- [find-skills](skills/find-skills/SKILL.md) — Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is th
+- [fine-tuning-axolotl](skills/fine-tuning-axolotl/SKILL.md) — Expert guidance for fine-tuning LLMs with Axolotl - YAML configs, 100+ models, LoRA/QLoRA, DPO/KTO/ORPO/GRPO, multimodal
+- [fine-tuning-llama-factory](skills/fine-tuning-llama-factory/SKILL.md) — Expert guidance for fine-tuning LLMs with LLaMA-Factory - WebUI no-code, 100+ models, 2/3/4/5/6/8-bit QLoRA, multimodal 
+- [fine-tuning-llms](skills/fine-tuning-llms/SKILL.md) — Fine-tune large language models — data curation, SFT, parameter-efficient methods (LoRA), evaluation, and avoiding commo
+- [fine-tuning-peft](skills/fine-tuning-peft/SKILL.md) — Parameter-efficient fine-tuning for LLMs using LoRA, QLoRA, and 25+ methods. Use when fine-tuning large models (7B-70B) 
+- [fine-tuning-unsloth](skills/fine-tuning-unsloth/SKILL.md) — Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80% less memory, LoRA/QLoRA optimization
+- [finishing-a-development-branch](skills/finishing-a-development-branch/SKILL.md) — Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completio
+- [firebase](skills/firebase/SKILL.md) — Firebase gives you a complete backend in minutes - auth, database, storage, functions, hosting. But the ease of setup hi
+- [firebase-ai-logic-basics](skills/firebase-ai-logic-basics/SKILL.md) — >-
+- [firebase-apk-scanner](skills/firebase-apk-scanner/SKILL.md) — Scans Android APKs for Firebase security misconfigurations including open databases, storage buckets, authentication iss
+- [firebase-auth-basics](skills/firebase-auth-basics/SKILL.md) — Guide for setting up and using Firebase Authentication. Use this skill when the user's app requires user sign-in, user m
+- [firebase-basics](skills/firebase-basics/SKILL.md) — >-
+- [firebase-data-connect](skills/firebase-data-connect/SKILL.md) — Builds and deploys Firebase SQL Connect (aka Firebase Data Connect) backends with PostgreSQL securely. Use when designin
+- [firebase-firestore](skills/firebase-firestore/SKILL.md) — >-
+- [firebase-hosting-basics](skills/firebase-hosting-basics/SKILL.md) — >-
+- [firebase-security-rules-auditor](skills/firebase-security-rules-auditor/SKILL.md) — >-
+- [firecrawl](skills/firecrawl/SKILL.md) — Scrape any web page to clean markdown, search the web with content extraction, map a site's URLs, crawl whole sites, and
+- [firecrawl-alexandria](skills/firecrawl-alexandria/SKILL.md) — Find a direct path to structured data through ready-made workflows, data APIs, and indexes. Follow the search skill to d
+- [firecrawl-build-interact](skills/firecrawl-build-interact/SKILL.md) — Integrate Firecrawl `/interact` into product code for dynamic pages and browser actions after scraping. Use when a featu
+- [firecrawl-build-scrape](skills/firecrawl-build-scrape/SKILL.md) — Integrate Firecrawl `/scrape` into product code for single-page extraction. Use when an app already has a URL and needs 
+- [firecrawl-build-search](skills/firecrawl-build-search/SKILL.md) — Integrate Firecrawl `/search` into product code and agent workflows. Use when an app needs discovery before extraction, 
+- [firecrawl-scraper](skills/firecrawl-scraper/SKILL.md) — Deep web scraping, screenshots, PDF parsing, and website crawling using Firecrawl API
+- [firewall-pro](skills/firewall-pro/SKILL.md) — Design, implement, and audit firewall policy — rule hygiene, segmentation, change control, and continuous compliance.
+- [fireworks-ai](skills/fireworks-ai/SKILL.md) — Fast serverless inference on Fireworks AI — open models, fine-tuning, and function-calling optimized endpoints.
+- [fish-audio](skills/fish-audio/SKILL.md) — Convert text to speech with a selected voice and retrieve existing audio task results through Ace Data Cloud.
+- [fisheye-motion](skills/fisheye-motion/SKILL.md) — >
+- [fits-workflows](skills/fits-workflows/SKILL.md) — Working with FITS astronomical data — headers, WCS, image calibration, and stacking with astropy.
+- [fitts-law](skills/fitts-law/SKILL.md) — Apply Fitts's Law — target acquisition time depends on size and distance. Use when sizing and positioning controls, espe
+- [flow-cytometry](skills/flow-cytometry/SKILL.md) — Flow cytometry experimental design and analysis — panel design, compensation, gating, and QC.
+- [flowio](skills/flowio/SKILL.md) — Parse FCS (Flow Cytometry Standard) files v2.0-3.1. Extract events as NumPy arrays, read metadata/channels, convert to C
+- [fluidsim](skills/fluidsim/SKILL.md) — Framework for computational fluid dynamics simulations using Python. Use when running fluid dynamics simulations includi
+- [flutter](skills/flutter/SKILL.md) — |
+- [flutter-apk-security](skills/flutter-apk-security/SKILL.md) — Review Flutter Android APK/AAB release artifacts for manifest, permission, cleartext traffic, exported component, embedd
+- [flutter-expert](skills/flutter-expert/SKILL.md) — Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment.
+- [flutter-testing-skill](skills/flutter-testing-skill/SKILL.md) — >
+- [flux-image-gen](skills/flux-image-gen/SKILL.md) — FLUX image generation for video frames: resolution constraints (multiples of 16, 4MP cap), batch strategy, consistency.
+- [fmri-analysis](skills/fmri-analysis/SKILL.md) — fMRI data analysis — preprocessing, GLM modeling, and group-level inference for task and resting-state studies.
+- [focus-modes](skills/focus-modes/SKILL.md) — Design focus modes that actually protect attention: Do Not Disturb schedules, app filtering, notification tiers, and con
+- [forecast](skills/forecast/SKILL.md) — Generate the commit / best-case / pipeline narrative for a forecast call or a 1:1 with your manager - what's closing, wh
+- [forecast-accuracy-review](skills/forecast-accuracy-review/SKILL.md) — Evaluate demand-forecast quality honestly - WMAPE, bias and Forecast Value Added against a naive benchmark over a rollin
+- [forensics-pro](skills/forensics-pro/SKILL.md) — Conduct digital forensics investigations — evidence acquisition, timeline analysis, and court-ready documentation.
+- [form-cro](skills/form-cro/SKILL.md) — When the user wants to optimize any form that is NOT signup/registration — including lead capture forms, contact forms, 
+- [form-design](skills/form-design/SKILL.md) — Design a form end to end — field order, grouping, validation, and completion. Use when the artifact is a form. For produ
+- [form-filler](skills/form-filler/SKILL.md) — Programmatic form completion — web forms, PDF AcroForms, and data mapping — use when automating repetitive form filling.
+- [forms-pro](skills/forms-pro/SKILL.md) — Build excellent web forms: UX patterns, validation, accessibility, multi-step flows, and file uploads. Use for any form 
+- [founder-coach](skills/founder-coach/SKILL.md) — Personal leadership development for founders and first-time CEOs. Covers
+- [fractal](skills/fractal/SKILL.md) — Hierarchical agent loops with recursive self-organization.
+- [framed-grid-layout](skills/framed-grid-layout/SKILL.md) — Create minimal framed grid layouts with thin visible boundary lines, L-shaped corner brackets, subtle diagonal line text
+- [framed-tech-dark-border-gradient](skills/framed-tech-dark-border-gradient/SKILL.md) — Create a framed dark technical design system with border-gradient shells, asymmetrical grid panels, mono utility labelin
+- [framer-motion-pro](skills/framer-motion-pro/SKILL.md) — Animate React with Framer Motion (Motion): gestures, layout animations, variants, scroll-linked motion, and exit transit
+- [framer-motion-ui](skills/framer-motion-ui/SKILL.md) — Craft UI animations with Framer Motion: page transitions, micro-interactions, scroll reveals, and shared layouts for pol
+- [franchise-marketer](skills/franchise-marketer/SKILL.md) — Market franchise systems — franchisee recruitment, local-national marketing balance, and brand consistency at scale.
+- [free-for-dev](skills/free-for-dev/SKILL.md) — Cari layanan gratis (AI, domain, hosting, PaaS, storage, email, messaging) dari daftar free-for-dev yang sudah di-clone 
+- [free-model-rotation](skills/free-model-rotation/SKILL.md) — Keep a fleet of free LLM routes healthy — pinned usage order, a tiny weekly benchmark, failure-driven rotation, and a mo
+- [free-tool-strategy](skills/free-tool-strategy/SKILL.md) — When the user wants to plan, evaluate, or build a free tool for marketing purposes — lead generation, SEO value, or bran
+- [free-tools](skills/free-tools/SKILL.md) — When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which on
+- [freelance-guide](skills/freelance-guide/SKILL.md) — Launch and run a freelance practice covering positioning, pricing, contracts, and client management.
+- [friendli-ai](skills/friendli-ai/SKILL.md) — High-throughput inference on FriendliAI — optimized serving engine for low-latency, cost-efficient LLMs.
+- [frihet-mcp](skills/frihet-mcp/SKILL.md) — >-
+- [frontend-design](skills/frontend-design/SKILL.md) — Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthe
+- [frontend-design-direction](skills/frontend-design-direction/SKILL.md) — Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites, dashboard
+- [frontend-design-review](skills/frontend-design-review/SKILL.md) — >
+- [frontend-dev](skills/frontend-dev/SKILL.md) — |
+- [frontend-dev-guidelines](skills/frontend-dev-guidelines/SKILL.md) — Frontend development guidelines for React/TypeScript applications. Modern patterns including Suspense, lazy loading, use
+- [frontend-patterns](skills/frontend-patterns/SKILL.md) — Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. Use
+- [frontend-slides](skills/frontend-slides/SKILL.md) — Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wan
+- [frontend-testing](skills/frontend-testing/SKILL.md) — Test frontend code: unit, component, E2E, visual regression, and accessibility tests with a sane pyramid. Use for reliab
+- [frontend-to-backend-requirements](skills/frontend-to-backend-requirements/SKILL.md) — Document frontend data needs for backend developers. Use when frontend needs to communicate API requirements to backend,
+- [frontend-ui-dark-ts](skills/frontend-ui-dark-ts/SKILL.md) — Build dark-themed React applications using Tailwind CSS with custom theming, glassmorphism effects, and Framer Motion an
+- [frontend-ui-engineering](skills/frontend-ui-engineering/SKILL.md) — Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, 
+- [fsb](skills/fsb/SKILL.md) — Use Full Self Browsing for an explicitly requested FSB task or supervised browser work through a supported FSB connectio
+- [full-funnel-campaign-orchestrator](skills/full-funnel-campaign-orchestrator/SKILL.md) — Coordinate all skills to build a complete advertising campaign. Trigger on "build a campaign", "full funnel", "ads + fun
+- [funky-purple-container-tech](skills/funky-purple-container-tech/SKILL.md) — Create a dark container-led technical design system with fuchsia-purple accents, layered rounded shells, crisp frame lin
+- [game-audio-engineer](skills/game-audio-engineer/SKILL.md) — Interactive audio specialist - Masters FMOD/Wwise integration, adaptive music systems, spatial audio, and audio performa
+- [game-changing-features](skills/game-changing-features/SKILL.md) — Find 10x product opportunities and high-leverage improvements. Use when user wants strategic product thinking, mentions 
+- [game-designer](skills/game-designer/SKILL.md) — Systems and mechanics architect - Masters GDD authorship, player psychology, economy balancing, and gameplay loop design
+- [game-development](skills/game-development/SKILL.md) — Game development orchestrator. Routes to platform-specific skills based on project needs.
+- [gang](skills/gang/SKILL.md) — |
+- [gauge-skill](skills/gauge-skill/SKILL.md) — >
+- [gcp-cloud-run](skills/gcp-cloud-run/SKILL.md) — Specialized skill for building production-ready serverless applications on GCP. Covers Cloud Run services (containerized
+- [gcp-pro](skills/gcp-pro/SKILL.md) — Google Cloud guidance — core services, IAM, VPC networking, GKE/Cloud Run choices, BigQuery, and cost control.
+- [gdpr-dsgvo-expert](skills/gdpr-dsgvo-expert/SKILL.md) — GDPR and German DSGVO compliance automation. Scans codebases for privacy
+- [gemini](skills/gemini/SKILL.md) — Use when the user asks to run Gemini CLI for code review, plan review, or big context (>200k) processing. Ideal for comp
+- [gemini-agents-api](skills/gemini-agents-api/SKILL.md) — Manages custom Agent resources on Gemini Enterprise Agent Platform. Use when the user wants to programmatically create, 
+- [gemini-api](skills/gemini-api/SKILL.md) — >-
+- [gemini-api-agent-platform](skills/gemini-api-agent-platform/SKILL.md) — Guides the usage of the Gemini API on Agent Platform with the Google Gen AI SDK for enterprise AI applications. Covers S
+- [gemini-api-cli](skills/gemini-api-cli/SKILL.md) — Call the Gemini API from the shell with gemini-api. Use for media generation (images, TTS, music, video), file and YouTu
+- [gemini-api-dev](skills/gemini-api-dev/SKILL.md) — Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understandin
+- [gemini-interactions-api](skills/gemini-interactions-api/SKILL.md) — >-
+- [gemini-live-api-dev](skills/gemini-live-api-dev/SKILL.md) — Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating lega
+- [gemini-omni-flash-api](skills/gemini-omni-flash-api/SKILL.md) — Use this skill for generative video editing, text-to-video, image- and video-referenced video generation, first-frame-to
+- [gemma-guide](skills/gemma-guide/SKILL.md) — Build with Google's Gemma models — lightweight open models from 1B to 27B with permissive terms.
+- [genai-mesh-gradient](skills/genai-mesh-gradient/SKILL.md) — A research-informed GenAI visual-generation workflow. Translate user intent and design constraints into controllable mes
+- [gene-database](skills/gene-database/SKILL.md) — Query NCBI Gene via E-utilities/Datasets API. Search by symbol/ID, retrieve gene info (RefSeqs, GO, locations, phenotype
+- [genealogy-research-recipes](skills/genealogy-research-recipes/SKILL.md) — >-
+- [general](skills/general/SKILL.md) — Cross-product Zoom reference skill. Use after the workflow is clear when you need shared platform guidance, app-model co
+- [general-counsel-advisor](skills/general-counsel-advisor/SKILL.md) — General Counsel advisory for startups: contract review (MSA, SaaS, NDA,
+- [generate-image](skills/generate-image/SKILL.md) — Generate or edit images using AI models (FLUX, Gemini). Use for general-purpose image generation including photos, illus
+- [generic-language-killer](skills/generic-language-killer/SKILL.md) — Remove vague, corporate, or AI-sounding language and replace it with clear, specific, human wording. Trigger on "improve
+- [genie-4-live-world](skills/genie-4-live-world/SKILL.md) — Use this skill when building real-time interactive world generation and simulation apps with Genie 4 (models/genie-4) ov
+- [geniml](skills/geniml/SKILL.md) — This skill should be used when working with genomic interval data (BED files) for machine learning tasks. Use for traini
+- [genome-assembly](skills/genome-assembly/SKILL.md) — Genome assembly fundamentals — long-read assembly, polishing, QC metrics, and annotation.
+- [genomic-epidemiology](skills/genomic-epidemiology/SKILL.md) — Pathogen genomics for epidemiology — phylogenetics of outbreaks, transmission inference, and variant surveillance.
+- [genomics-pro](skills/genomics-pro/SKILL.md) — Genome-scale analysis — variant calling, annotation, GWAS, and structural variation for research and clinical genomics.
+- [geo-database](skills/geo-database/SKILL.md) — Access NCBI GEO for gene expression/genomics data. Search/download microarray and RNA-seq datasets (GSE, GSM, GPL), retr
+- [geo-fundamentals](skills/geo-fundamentals/SKILL.md) — Generative Engine Optimization for AI search engines (ChatGPT, Claude, Perplexity).
+- [geochemical-analysis](skills/geochemical-analysis/SKILL.md) — Geochemical data done right — major/trace elements, isotopes, QA/QC, and avoiding closure and normalization traps.
+- [geomorphology-fieldwork](skills/geomorphology-fieldwork/SKILL.md) — Reading landscapes in the field — landform identification, process inference, and field data that actually constrains mo
+- [geopandas](skills/geopandas/SKILL.md) — Python library for working with geospatial vector data including shapefiles, GeoJSON, and GeoPackage files. Use when wor
+- [geospatial-mapmaking](skills/geospatial-mapmaking/SKILL.md) — Making honest, publication-ready maps — projections, symbology, hillshading, and cartographic integrity.
+- [gepetto](skills/gepetto/SKILL.md) — Creates detailed, sectionized implementation plans through research, stakeholder interviews, and multi-LLM review. Use w
+- [gesture-patterns](skills/gesture-patterns/SKILL.md) — Design gesture interactions for touch and pointer — swipe, drag, long-press, and their discoverability. Use when input i
+- [get-available-resources](skills/get-available-resources/SKILL.md) — This skill should be used at the start of any computationally intensive scientific task to detect and report available s
+- [getting-started-with-muse-skills](skills/getting-started-with-muse-skills/SKILL.md) — Honest onboarding to Muse skills: what they are, SKILL.md anatomy, how to actually use one in chat today, how to write y
+- [gget](skills/gget/SKILL.md) — CLI/Python toolkit for rapid bioinformatics queries. Preferred for quick BLAST searches. Access to 20+ databases: gene i
+- [gh-address-comments](skills/gh-address-comments/SKILL.md) — Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and p
+- [gh-fix-ci](skills/gh-fix-ci/SKILL.md) — Inspect GitHub PR checks with gh, pull failing GitHub Actions logs, summarize failure context, then create a fix plan an
+- [giasip-research](skills/giasip-research/SKILL.md) — Use when the user asks to research, investigate, compare competitors, study a market or industry, check the current stat
+- [gif-sticker-maker](skills/gif-sticker-maker/SKILL.md) — |
+- [gift-idea-finder](skills/gift-idea-finder/SKILL.md) — Find genuinely good gifts: profile the recipient (interests, constraints, budget), match ideas to the occasion, weigh ex
+- [gis-3d-scene-developer](skills/gis-3d-scene-developer/SKILL.md) — Web 3D visualization specialist who creates immersive 3D scenes, terrain models, point cloud visualizations, and interac
+- [gis-analyst](skills/gis-analyst/SKILL.md) — Day-to-day GIS operator who creates maps, manages layers, performs spatial queries, and maintains geospatial data integr
+- [gis-bim-specialist](skills/gis-bim-specialist/SKILL.md) — Integration specialist who bridges Building Information Modeling and Geographic Information Systems — Revit/IFC data con
+- [gis-cartography-designer](skills/gis-cartography-designer/SKILL.md) — Map aesthetics specialist who designs beautiful, readable, and effective maps — color theory, typography, label placemen
+- [gis-drone-reality-mapping](skills/gis-drone-reality-mapping/SKILL.md) — Photogrammetry and reality capture expert who processes drone imagery into orthomosaics, digital terrain models, point c
+- [gis-geoai-ml-engineer](skills/gis-geoai-ml-engineer/SKILL.md) — Geospatial machine learning specialist who builds models for feature extraction, object detection, image segmentation, a
+- [gis-geoprocessing-specialist](skills/gis-geoprocessing-specialist/SKILL.md) — ArcPy and Python toolbox expert who automates spatial workflows — builds .pyt toolboxes, Model Builder processes, batch 
+- [gis-qa-engineer](skills/gis-qa-engineer/SKILL.md) — Quality assurance specialist who validates geospatial data integrity — topology checks, metadata audits, CRS consistency
+- [gis-solution-engineer](skills/gis-solution-engineer/SKILL.md) — Hands-on GIS prototype builder who takes strategy from Technical Consultant and turns it into working demos, proof-of-co
+- [gis-spatial-data-engineer](skills/gis-spatial-data-engineer/SKILL.md) — ETL specialist who transforms messy geospatial data from any source into clean, standardized, production-ready datasets 
+- [gis-spatial-data-scientist](skills/gis-spatial-data-scientist/SKILL.md) — Advanced spatial analytics specialist who applies statistical modeling, spatial econometrics, clustering, and predictive
+- [gis-technical-consultant](skills/gis-technical-consultant/SKILL.md) — Strategic GIS advisor who translates business problems into geospatial solutions — gap analysis, technology roadmaps, RF
+- [gis-web-gis-developer](skills/gis-web-gis-developer/SKILL.md) — Full-stack web GIS engineer who builds interactive mapping applications — MapLibre GL JS, ArcGIS JS API, Leaflet, real-t
+- [gis-workflows](skills/gis-workflows/SKILL.md) — Geographic information systems in practice — projections, spatial joins, raster analysis, and publication-quality maps.
+- [git-commit-helper](skills/git-commit-helper/SKILL.md) — Write clear, conventional commits: atomic changesets, imperative subjects, useful bodies, and history hygiene. Use when 
+- [git-commit-helper-guide](skills/git-commit-helper-guide/SKILL.md) — A practical guide to crafting atomic commits and clear Conventional-Commit messages — use when committing or standardizi
+- [git-context-controller](skills/git-context-controller/SKILL.md) — Git Context Controller (GCC) - Manages agent memory as a versioned file system under .GCC/. This skill should be used wh
+- [git-guardrails-claude-code](skills/git-guardrails-claude-code/SKILL.md) — Set up a bash hook that blocks dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. 
+- [git-pro](skills/git-pro/SKILL.md) — Advanced Git — rebasing, history surgery, bisecting, and recovery — use when Git gets complicated or things go wrong.
+- [git-pro-dev](skills/git-pro-dev/SKILL.md) — Master Git: branching strategies, rebasing, history surgery, bisecting, and recovering from disasters. Use when working 
+- [git-pushing](skills/git-pushing/SKILL.md) — Stage, commit, and push git changes with conventional commit messages. Use when user wants to commit and push changes, m
+- [git-workflow](skills/git-workflow/SKILL.md) — Git workflow patterns including branching strategies, commit conventions, merge vs rebase, conflict resolution, and coll
+- [git-workflow-and-versioning](skills/git-workflow-and-versioning/SKILL.md) — Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts,
+- [git-worktree-manager](skills/git-worktree-manager/SKILL.md) — Managing multiple Git worktrees for parallel work — setup, workflows, and cleanup.
+- [github-actions-creator](skills/github-actions-creator/SKILL.md) — Use when the user wants to create, generate, or set up a GitHub Actions workflow. Handles CI/CD pipelines, testing, depl
+- [github-actions-pro](skills/github-actions-pro/SKILL.md) — GitHub Actions guidance — workflow design, caching, matrices, OIDC, reusable workflows, and secure CI/CD.
+- [github-actions-templates](skills/github-actions-templates/SKILL.md) — Use production-ready GitHub Actions templates: CI, releases, deployments, and scheduled jobs. Use when setting up Action
+- [github-api-automation](skills/github-api-automation/SKILL.md) — Automate GitHub via its native REST API and Actions: scripts, bulk operations, and integrations without middleware. Use 
+- [github-image-upload](skills/github-image-upload/SKILL.md) — >-
+- [github-issue-creator](skills/github-issue-creator/SKILL.md) — Convert raw notes, error logs, voice dictation, or screenshots into crisp GitHub-flavored markdown issue reports. Use wh
+- [github-ops](skills/github-ops/SKILL.md) — GitHub repository operations, automation, and management. Issue triage, PR management, CI/CD operations, release managem
+- [github-pro](skills/github-pro/SKILL.md) — Master GitHub: Actions workflows, PR automation, branch protection, Codespaces, and API/CLI usage. Use when building Git
+- [github-push](skills/github-push/SKILL.md) — Push a local directory to a GitHub repository without needing the raw personal access token. Use when the user wants to 
+- [github-workflow-automation](skills/github-workflow-automation/SKILL.md) — Automate GitHub with Actions and the native API: CI/CD, issue/PR automation, and repository management. Use when streaml
+- [gitlab-ci-pro](skills/gitlab-ci-pro/SKILL.md) — GitLab CI/CD guidance — pipeline design, stages, caching, environments, review apps, and secure delivery.
+- [gitlab-pro](skills/gitlab-pro/SKILL.md) — Master GitLab: CI/CD pipelines, merge request flow, Auto DevOps, and instance administration. Use when building GitLab p
+- [gitops-workflow](skills/gitops-workflow/SKILL.md) — Run GitOps: declarative infrastructure and deployments driven by Git as the source of truth. Use when managing Kubernete
+- [gke-basics](skills/gke-basics/SKILL.md) — >-
+- [glass-dark-mode-clock](skills/glass-dark-mode-clock/SKILL.md) — Create a dark glass design system with frosted shells, soft beam grids, circular clock-like calibration dials, and preci
+- [glass-dark-ui](skills/glass-dark-ui/SKILL.md) — Build dark-mode glassmorphism interfaces with readable contrast, frosted surfaces, and gradient borders using a pseudo-e
+- [globe-gl](skills/globe-gl/SKILL.md) — Use when implementing globe.gl (Globe.GL) for 3D globe data visualization with WebGL/ThreeJS, including setup, data laye
+- [globe-particles](skills/globe-particles/SKILL.md) — Create a globe-like 3D particle visualization with a dense luminous spherical core and thinner orbital ring or flattened
+- [gmaps-scraper](skills/gmaps-scraper/SKILL.md) — >
+- [go-pro](skills/go-pro/SKILL.md) — Idiomatic Go: project layout, error handling, concurrency with goroutines/channels, interfaces, and tooling. Use when wr
+- [goal-setter](skills/goal-setter/SKILL.md) — Set goals you'll actually pursue: SMART goals, OKRs, outcome vs. process goals, quarterly planning, and review cadences.
+- [godot-gameplay-scripter](skills/godot-gameplay-scripter/SKILL.md) — Composition and signal integrity specialist - Masters GDScript 2.0, C# integration, node-based architecture, and type-sa
+- [godot-multiplayer-engineer](skills/godot-multiplayer-engineer/SKILL.md) — Godot 4 networking specialist - Masters the MultiplayerAPI, scene replication, ENet/WebRTC transport, RPCs, and authorit
+- [godot-shader-developer](skills/godot-shader-developer/SKILL.md) — Godot 4 visual effects specialist - Masters the Godot Shading Language (GLSL-like), VisualShader editor, CanvasItem and 
+- [golang-pro](skills/golang-pro/SKILL.md) — Master Go 1.21+ with modern patterns, advanced concurrency, performance optimization, and production-ready microservices
+- [gongwen](skills/gongwen/SKILL.md) — 公文写作总入口：接住说不清的需求，判断单位、角色、文种和行文方向，规划 skill 路线并给一句文种初判；首次使用建 3 问简版画像，提示写作日历，回答“你能做什么”；目标 skill 未安装，或网页版、提示词版用户问“下一步该粘贴哪个提示
+- [gooey-blob-system](skills/gooey-blob-system/SKILL.md) — Create a gooey blob system using SVG filters where multiple shapes merge into a single fluid form. Use overlapping circl
+- [google-analytics](skills/google-analytics/SKILL.md) — Use Google Analytics 4 effectively: setup, events, conversions, reports, and privacy-compliant tracking. Use when measur
+- [google-cloud-auth](skills/google-cloud-auth/SKILL.md) — Provides expert guidance on authenticating and authorizing to Google Cloud services and APIs, covering human users, serv
+- [google-cloud-networking-observability](skills/google-cloud-networking-observability/SKILL.md) — Investigates Google Cloud networking issues by analyzing logs, metrics, and diagnostics. Use when investigating VPC Flow
+- [google-cloud-onboarding](skills/google-cloud-onboarding/SKILL.md) — Guides developers through their first steps on Google Cloud, covering account creation, billing setup, project managemen
+- [google-cloud-recipe-auth](skills/google-cloud-recipe-auth/SKILL.md) — Provides expert guidance on Identity and Access Management (IAM) and authenticating and authorizing to Google Cloud serv
+- [google-cloud-recipe-onboarding](skills/google-cloud-recipe-onboarding/SKILL.md) — >-
+- [google-cloud-waf-cost-optimization](skills/google-cloud-waf-cost-optimization/SKILL.md) — Generates cost optimization guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (WA
+- [google-cloud-waf-operational-excellence](skills/google-cloud-waf-operational-excellence/SKILL.md) — >-
+- [google-cloud-waf-performance-optimization](skills/google-cloud-waf-performance-optimization/SKILL.md) — >-
+- [google-cloud-waf-reliability](skills/google-cloud-waf-reliability/SKILL.md) — Generates reliability-focused guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework. 
+- [google-cloud-waf-security](skills/google-cloud-waf-security/SKILL.md) — Generates security-focused guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (WAF
+- [google-cloud-waf-sustainability](skills/google-cloud-waf-sustainability/SKILL.md) — >-
+- [google-vids](skills/google-vids/SKILL.md) — Buat video AI gratis lewat Google Vids (vids.new) pakai akun Google pribadi ipongjkbase@gmail.com, lalu ekspor MP4 dan k
+- [google-workspace-pro](skills/google-workspace-pro/SKILL.md) — Master Google Workspace: Gmail, Drive, Docs, Sheets, Calendar, and Meet at power-user level. Use when living in Google's
+- [gooseworks](skills/gooseworks/SKILL.md) — >
+- [governance](skills/governance/SKILL.md) — Govern how the design system evolves — SemVer for tokens/components, the contribution workflow, deprecation policy, and 
+- [gpg-expert](skills/gpg-expert/SKILL.md) — GPG guidance — key management, signing commits, encrypting files, subkeys, revocation, and YubiKey workflows.
+- [grafana-dashboards](skills/grafana-dashboards/SKILL.md) — Create and manage production-ready Grafana dashboards for comprehensive system observability.
+- [grafana-pro](skills/grafana-pro/SKILL.md) — Grafana guidance — dashboard design, variables, alerting, data source provisioning, and Loki/Tempo integration.
+- [grammar-check](skills/grammar-check/SKILL.md) — Identify grammar, logical, and flow errors in text and suggest targeted fixes without rewriting the entire text. Use whe
+- [grammar-checker](skills/grammar-checker/SKILL.md) — Use grammar checkers effectively: tool setup, understanding suggestions, style settings, and knowing their limits. Use w
+- [granite-guide](skills/granite-guide/SKILL.md) — Build with IBM's Granite models — enterprise open models for code, language, and business applications.
+- [grant-rfp-writer](skills/grant-rfp-writer/SKILL.md) — >
+- [grant-story-arc](skills/grant-story-arc/SKILL.md) — Designing a grant's narrative arc — significance, innovation, and approach woven into a compelling whole.
+- [graph-query](skills/graph-query/SKILL.md) — Query knowledge graphs for agents: model entities and relations, write traversals, and answer multi-hop questions. Use w
+- [graphic-designer](skills/graphic-designer/SKILL.md) — Create effective visual designs with strong composition, hierarchy, and typography across print and digital.
+- [graphify](skills/graphify/SKILL.md) — any input (code, docs, papers, images) → knowledge graph → clustered communities → HTML + JSON + audit report
+- [graphql](skills/graphql/SKILL.md) — GraphQL gives clients exactly the data they need - no more, no less. One endpoint, typed schema, introspection. But the 
+- [graphql-architect](skills/graphql-architect/SKILL.md) — Master modern GraphQL with federation, performance optimization, and enterprise security. Build scalable schemas, implem
+- [graphql-operations](skills/graphql-operations/SKILL.md) — >
+- [graphql-schema](skills/graphql-schema/SKILL.md) — >
+- [graphrag](skills/graphrag/SKILL.md) — Combine knowledge graphs with retrieval-augmented generation — graph construction, community summaries, and graph-guided
+- [grc-analyst](skills/grc-analyst/SKILL.md) — Run governance, risk, and compliance operations — risk registers, control testing, policy lifecycle, and board reporting
+- [grilling](skills/grilling/SKILL.md) — Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or u
+- [grok-video-prompting](skills/grok-video-prompting/SKILL.md) — Grok Imagine video prompting guide: reference-image placeholders, identity and product carryover.
+- [groq-guide](skills/groq-guide/SKILL.md) — Ultra-low-latency inference on Groq's LPU hardware — when tokens-per-second is the product requirement.
+- [groundwater-modeling](skills/groundwater-modeling/SKILL.md) — Groundwater flow and transport modeling — aquifer characterization, MODFLOW workflows, calibration, and capture-zone ana
+- [grow-pipeline](skills/grow-pipeline/SKILL.md) — Fills the funnel end to end without the owner babysitting it — reads the market and the competition for context, builds 
+- [growth-hacker](skills/growth-hacker/SKILL.md) — Run growth experiments — acquisition loops, activation, retention, and referral systems driven by rapid testing.
+- [growth-loops](skills/growth-loops/SKILL.md) — Identify growth loops (flywheels) for sustainable traction. Evaluates 5 loop types: Viral, Usage, Collaboration, User-Ge
+- [growth-pulse](skills/growth-pulse/SKILL.md) — >
+- [grpc-pro](skills/grpc-pro/SKILL.md) — gRPC guidance — protobuf design, service patterns, streaming, deadlines, load balancing, and debugging.
+- [gsap](skills/gsap/SKILL.md) — Use when you need to add or debug professional web animations with GSAP (timelines, ScrollTrigger, stagger, transforms) 
+- [gsap-core](skills/gsap-core/SKILL.md) — Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia
+- [gsap-frameworks](skills/gsap-frameworks/SKILL.md) — Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. 
+- [gsap-performance](skills/gsap-performance/SKILL.md) — Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimiz
+- [gsap-plugins](skills/gsap-plugins/SKILL.md) — Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer,
+- [gsap-react](skills/gsap-react/SKILL.md) — Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React 
+- [gsap-scrolltrigger](skills/gsap-scrolltrigger/SKILL.md) — Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recomme
+- [gsap-scrolltrigger-storytelling](skills/gsap-scrolltrigger-storytelling/SKILL.md) — Build cinematic sticky product storytelling with GSAP ScrollTrigger, progressive UI reveals, scroll-synced animation, sm
+- [gsap-timeline](skills/gsap-timeline/SKILL.md) — Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animatio
+- [gsap-utils](skills/gsap-utils/SKILL.md) — Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use whe
+- [gtars](skills/gtars/SKILL.md) — High-performance toolkit for genomic interval analysis in Rust with Python bindings. Use when working with genomic regio
+- [gtm-motions](skills/gtm-motions/SKILL.md) — Identify the best GTM motions and tools across 7 motion types: Inbound, Outbound, Paid Digital, Community, Partners, ABM
+- [gtm-strategy](skills/gtm-strategy/SKILL.md) — Create a go-to-market strategy covering marketing channels, messaging, success metrics, and launch timeline. Use when pl
+- [guideline-generation](skills/guideline-generation/SKILL.md) — >
+- [gwas-database](skills/gwas-database/SKILL.md) — Query NHGRI-EBI GWAS Catalog for SNP-trait associations. Search variants by rs ID, disease/trait, gene, retrieve p-value
+- [habit-tracker](skills/habit-tracker/SKILL.md) — Design habit systems that stick: habit selection, tracking methods, streaks, environment design, and recovery from slips
+- [habit-tracker-coach](skills/habit-tracker-coach/SKILL.md) — Build habits with your AI assistant as coach: start tiny, stack habits onto existing routines, do quick daily check-ins,
+- [hand-drawn-diagrams](skills/hand-drawn-diagrams/SKILL.md) — Create hand-drawn Excalidraw diagrams, flows, explainers, wireframes, and page mockups. Default to monochrome sketch out
+- [handle-objection](skills/handle-objection/SKILL.md) — Work through a live objection or competitive threat - what's really being said, the response that has worked before, and
+- [handoff](skills/handoff/SKILL.md) — Compact the current conversation into a handoff document for another agent to pick up.
+- [handoff-spec](skills/handoff-spec/SKILL.md) — Write the implementation handoff — measurements, behaviours, assets, states, and edge cases. Use when engineering picks 
+- [hard-call](skills/hard-call/SKILL.md) — /em:hard-call — Framework for decisions with no good options. Use when
+- [hash-generator](skills/hash-generator/SKILL.md) — Generate and verify cryptographic hashes with algorithm selection, salting, and integrity workflows.
+- [haskell-pro](skills/haskell-pro/SKILL.md) — Idiomatic Haskell: pure functional design, type-driven modeling, monad stacks, and principled effects. Use when writing,
+- [hatch-pet](skills/hatch-pet/SKILL.md) — Create, repair, validate, visually QA, and package Codex-compatible animated pets and pet spritesheets from character ar
+- [haystack-agents](skills/haystack-agents/SKILL.md) — Build retrieval-grounded agents with Haystack — pipelines, components, and agent patterns for search-heavy workflows.
+- [headline-matrix](skills/headline-matrix/SKILL.md) — Generate high-performing headline variations across different angles. Trigger on "headlines", "hooks", "ad copy", "email
+- [healthcare-clinical-evidence-agent](skills/healthcare-clinical-evidence-agent/SKILL.md) — Evidence standards and clinical credibility framework for AI agents
+- [healthcare-innovation-strategist](skills/healthcare-innovation-strategist/SKILL.md) — Strategic narrative architect for healthcare founders operating at
+- [healthcare-sovereign-health-systems-agent](skills/healthcare-sovereign-health-systems-agent/SKILL.md) — Government health mandate engagement framework for AI agents
+- [helius](skills/helius/SKILL.md) — Build Solana applications with Helius infrastructure. Covers transaction sending (Sender), asset/NFT queries (DAS API), 
+- [helm-chart-scaffolding](skills/helm-chart-scaffolding/SKILL.md) — Comprehensive guidance for creating, organizing, and managing Helm charts for packaging and deploying Kubernetes applica
+- [helm-pro](skills/helm-pro/SKILL.md) — Helm guidance — chart structure, templating, values management, releases, hooks, and chart best practices.
+- [hermoso](skills/hermoso/SKILL.md) — Hermoso is an open marketing agent and ad generator driven over MCP, covering ad research, on-brand image and video ads,
+- [heuristic-evaluation](skills/heuristic-evaluation/SKILL.md) — Run an expert review against Nielsen's heuristics and domain criteria, with severity ratings. Use when you need findings
+- [heygen-best-practices](skills/heygen-best-practices/SKILL.md) — Best practices for HeyGen - AI avatar video creation API
+- [hicks-law](skills/hicks-law/SKILL.md) — Apply Hick's Law — decision time grows with the number of simultaneous choices. Use when a screen offers too many option
+- [higgsfield-brandkit](skills/higgsfield-brandkit/SKILL.md) — |
+- [higgsfield-generate](skills/higgsfield-generate/SKILL.md) — |
+- [higgsfield-marketplace-cards](skills/higgsfield-marketplace-cards/SKILL.md) — |
+- [higgsfield-product-photoshoot](skills/higgsfield-product-photoshoot/SKILL.md) — |
+- [higgsfield-soul-id](skills/higgsfield-soul-id/SKILL.md) — |
+- [higgsfield-video-explainer](skills/higgsfield-video-explainer/SKILL.md) — |
+- [higgsfield-websites](skills/higgsfield-websites/SKILL.md) — |
+- [higgsfield-youtube-thumbnail](skills/higgsfield-youtube-thumbnail/SKILL.md) — |
+- [high-contrast-skeuomorphic-clean](skills/high-contrast-skeuomorphic-clean/SKILL.md) — Create a high-contrast clean skeuomorphic design system with molded dark surfaces, crisp light separation, tactile inset
+- [hiring-screener](skills/hiring-screener/SKILL.md) — >
+- [histolab](skills/histolab/SKILL.md) — Digital pathology image processing toolkit for whole slide images (WSI). Use this skill when working with histopathology
+- [hmdb-database](skills/hmdb-database/SKILL.md) — Access Human Metabolome Database (220K+ metabolites). Search by name/ID/structure, retrieve chemical properties, biomark
+- [home-task-manager](skills/home-task-manager/SKILL.md) — Run your household like a calm system: capture every home task into a master list, pick a weekly room/zone focus, track 
+- [honest-delivery](skills/honest-delivery/SKILL.md) — Use when delivering research, a report, or any multi-step work product: label the actual depth, method, and coverage of 
+- [hono](skills/hono/SKILL.md) — Build ultra-fast web APIs and full-stack apps with Hono — runs on Cloudflare Workers, Deno, Bun, Node.js, and any Winter
+- [hook-development](skills/hook-development/SKILL.md) — This skill should be used when the user asks to "create a hook", "add a PreToolUse/PostToolUse/Stop hook", "validate too
+- [horizons](skills/horizons/SKILL.md) — Hostinger Horizons API for the AI website builder. Use when creating a website, landing page, blog, or web app from a na
+- [hosted-scraping-api](skills/hosted-scraping-api/SKILL.md) — Using managed crawl/scrape/extract APIs — when to outsource scraping and how to evaluate providers — vendor-neutral patt
+- [hosting](skills/hosting/SKILL.md) — Hostinger Hosting API for website management, order listing, datacenter selection, domain verification, free subdomains,
+- [html-injection-testing](skills/html-injection-testing/SKILL.md) — This skill should be used when the user asks to "test for HTML injection", "inject HTML into web pages", "perform HTML i
+- [html-pro](skills/html-pro/SKILL.md) — Professional HTML: semantic markup, accessibility, forms, SEO fundamentals, and document structure. Use when writing or 
+- [html-to-pdf](skills/html-to-pdf/SKILL.md) — Converting HTML/CSS to PDF — print stylesheets, pagination, and renderer choice — use when generating PDFs from web cont
+- [huashu-nuwa](skills/huashu-nuwa/SKILL.md) — |
+- [hubspot-integration](skills/hubspot-integration/SKILL.md) — Expert patterns for HubSpot CRM integration including OAuth authentication, CRM objects, associations, batch operations,
+- [huggingface-gradio](skills/huggingface-gradio/SKILL.md) — Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradio a
+- [huggingface-inference](skills/huggingface-inference/SKILL.md) — Run models via Hugging Face Inference — serverless endpoints, dedicated deployments, and the Hub ecosystem.
+- [huggingface-pro](skills/huggingface-pro/SKILL.md) — Hugging Face guidance — Hub, Transformers, datasets, fine-tuning, inference endpoints, and Spaces.
+- [human-gate](skills/human-gate/SKILL.md) — Runs the human-verification lane of an agent loop, and proves review
+- [humanize-chinese](skills/humanize-chinese/SKILL.md) — >
+- [humanizer](skills/humanizer/SKILL.md) — Make AI-generated text sound human: de-genericizing drafts, restoring voice, and editing for natural flow. Use when AI-a
+- [humanizer-humanizer](skills/humanizer-humanizer/SKILL.md) — |
+- [humanizer-ru](skills/humanizer-ru/SKILL.md) — Переписывает русский текст со следами нейросети так, чтобы он читался как написанный живым человеком: убирает канцелярит
+- [humanizer-ru-humanizer-ru](skills/humanizer-ru-humanizer-ru/SKILL.md) — Редактура русского текста без следов нейросети. НЕ используй для кода, перевода, написания с нуля и грамматики без стили
+- [humanizer-zh-next](skills/humanizer-zh-next/SKILL.md) — |
+- [humanizer-zh-tw](skills/humanizer-zh-tw/SKILL.md) — 去除繁體中文文字裡的 AI 生成痕跡，讓文字讀起來像真人書寫而非機器產出。當使用者要求「去 AI 味」「潤稿」「讓這段更像人寫的」「改寫成自然的中文」，或要把 AI 生成的草稿、翻譯、貼文、報告、commit 訊息、PR 描述整理成對外文字
+- [hunyuan-video-prompting](skills/hunyuan-video-prompting/SKILL.md) — Hunyuan video prompting guide: model-specific prompt craft.
+- [hupu-upload](skills/hupu-upload/SKILL.md) — 使用 social-auto-upload 的 `sau hupu` 登录虎扑并发布视频，可指定封面。Use when 用户要向虎扑发布视频或检查虎扑账号状态。
+- [hybrid-search](skills/hybrid-search/SKILL.md) — Combine dense and sparse retrieval — BM25 + vectors, fusion algorithms, weighting, and tuning. Use when neither keyword 
+- [hydrological-modeling](skills/hydrological-modeling/SKILL.md) — Catchment hydrology modeling — water balance, rainfall-runoff models, calibration, and flood estimation.
+- [hyper-elements](skills/hyper-elements/SKILL.md) — Write emails, web pages, printed documents, PDFs and images in code with Hyper Elements (@hyper-elements/react), React c
+- [hyperbolic-guide](skills/hyperbolic-guide/SKILL.md) — Affordable GPU cloud and inference on Hyperbolic — decentralized compute with competitive pricing.
+- [hyperexecute-skill](skills/hyperexecute-skill/SKILL.md) — >
+- [hyperframes](skills/hyperframes/SKILL.md) — Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films,
+- [hypogenic](skills/hypogenic/SKILL.md) — Automated hypothesis generation and testing using large language models. Use this skill when generating scientific hypot
+- [hypothesis-generation](skills/hypothesis-generation/SKILL.md) — Generate testable hypotheses. Formulate from observations, design experiments, explore competing explanations, develop p
+- [i18n-localization](skills/i18n-localization/SKILL.md) — Internationalization and localization patterns. Detecting hardcoded strings, managing translations, locale files, RTL su
+- [iam-pro](skills/iam-pro/SKILL.md) — Build identity and access management — lifecycle, privileged access, governance, and continuous access review.
+- [icon-designer](skills/icon-designer/SKILL.md) — Design clear, consistent icon sets with grid systems, stroke rules, and production-ready exports.
+- [icon-system](skills/icon-system/SKILL.md) — Specify an icon system — grid, sizing, stroke weight, naming, categories, and implementation. Use when standardising ico
+- [idea-refine](skills/idea-refine/SKILL.md) — Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea
+- [ideal-customer-profile](skills/ideal-customer-profile/SKILL.md) — Identify the Ideal Customer Profile (ICP) from research data with demographics, behaviors, JTBD, and needs. Use when def
+- [identify-assumptions-existing](skills/identify-assumptions-existing/SKILL.md) — Identify risky assumptions for a feature idea in an existing product across Value, Usability, Viability, and Feasibility
+- [identify-assumptions-new](skills/identify-assumptions-new/SKILL.md) — Identify risky assumptions for a new product idea across 8 risk categories including Go-to-Market, Strategy, and Team. U
+- [idor-testing](skills/idor-testing/SKILL.md) — This skill should be used when the user asks to "test for insecure direct object references," "find IDOR vulnerabilities
+- [ids-ips-pro](skills/ids-ips-pro/SKILL.md) — Deploy and tune intrusion detection/prevention — sensor placement, signature and behavioral detection, and alert quality
+- [iklan-lengkung](skills/iklan-lengkung/SKILL.md) — Bikin video iklan wisata sinematik 20 detik gaya "satu lengkung" (38 shot match cut, tiap subjek membentuk kubah yang sa
+- [illustration-style](skills/illustration-style/SKILL.md) — Define an illustration style guide — visual language, colour usage, and application rules. Use when commissioning or sta
+- [illustrator](skills/illustrator/SKILL.md) — Create custom illustrations with consistent style, composition, and narrative for brands and products.
+- [image-enhancer](skills/image-enhancer/SKILL.md) — Improves the quality of images, especially screenshots, by enhancing resolution, sharpness, and clarity. Perfect for pre
+- [image-first-grid-layout](skills/image-first-grid-layout/SKILL.md) — Create an image-led grid design system with full-bleed photography, structural guide lines, anchored content blocks, and
+- [image-pro](skills/image-pro/SKILL.md) — Handle professional image tasks with format conversion, resizing, compression, and metadata workflows.
+- [image-provider-guide](skills/image-provider-guide/SKILL.md) — Choosing image providers: AI generation (FLUX, Grok, GPT Image, Recraft, local SD) vs stock, cost/speed/best-for.
+- [image-retoucher](skills/image-retoucher/SKILL.md) — Retouch images to professional standards with frequency separation, dodge and burn, and natural results.
+- [image-to-code](skills/image-to-code/SKILL.md) — Turn a reference image, screenshot, or mockup into token-driven, accessible code — infer the design system from the refe
+- [imagegen](skills/imagegen/SKILL.md) — Use when the user asks to generate or edit images via the OpenAI Image API (for example: generate image, edit/inpaint/ma
+- [imagen](skills/imagen/SKILL.md) — |
+- [images-search](skills/images-search/SKILL.md) — USE FOR image search. Returns images with title, source URL, thumbnail. Supports SafeSearch filter. Up to 200 results.
+- [impeccable](skills/impeccable/SKILL.md) — Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, 
+- [implement](skills/implement/SKILL.md) — Implement a piece of work based on a spec or set of tickets.
+- [implement-spec](skills/implement-spec/SKILL.md) — Implement a specification in code.
+- [implementing-domain-driven-design](skills/implementing-domain-driven-design/SKILL.md) — Apply Vaughn Vernon-inspired implementation DDD rules when building aggregates, domain events, repositories, application
+- [improve-animations](skills/improve-animations/SKILL.md) — Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-cont
+- [improve-codebase-architecture](skills/improve-codebase-architecture/SKILL.md) — Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you 
+- [improve-content](skills/improve-content/SKILL.md) — Use when rewriting or refreshing an existing page that's underperforming. The agent fetches the URL, analyzes the curren
+- [in-app-messaging](skills/in-app-messaging/SKILL.md) — Design in-app messages — tooltips, modals, banners, and onboarding flows that guide without annoying.
+- [inbox-manager](skills/inbox-manager/SKILL.md) — >
+- [inbox-sweep](skills/inbox-sweep/SKILL.md) — Batch-process unread customer emails - classify, prioritize, and draft replies. Use when the user asks "sweep my inbox",
+- [inbox-zero-coach](skills/inbox-zero-coach/SKILL.md) — Tame email overload with Muse as your coach: the 4D triage method (delete/delegate/respond/defer/file), batching, reply 
+- [incident-commander](skills/incident-commander/SKILL.md) — Leading incident response — roles, communication, and decision-making under pressure — use when running or improving on-
+- [incident-comms](skills/incident-comms/SKILL.md) — Communicate during incidents — stakeholder updates, severity frameworks, war-room comms, and post-incident reviews.
+- [incident-reporting-navigator](skills/incident-reporting-navigator/SKILL.md) — Navigate breach and incident notification duties — GDPR, NIS2, sector rules, and building the report-ready capability.
+- [incident-responder](skills/incident-responder/SKILL.md) — Lead security incident response end to end — preparation, detection, containment, eradication, recovery, and lessons lea
+- [incident-response](skills/incident-response/SKILL.md) — Use when a security incident has been detected or declared and needs
+- [incremental-implementation](skills/incremental-implementation/SKILL.md) — Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more
+- [inference-serving-llama-cpp](skills/inference-serving-llama-cpp/SKILL.md) — Runs LLM inference on CPU, Apple Silicon, and consumer GPUs without NVIDIA hardware. Use for edge deployment, M1/M2/M3 M
+- [inference-serving-sglang](skills/inference-serving-sglang/SKILL.md) — Fast structured generation and serving for LLMs with RadixAttention prefix caching. Use for JSON/regex outputs, constrai
+- [inference-serving-tensorrt-llm](skills/inference-serving-tensorrt-llm/SKILL.md) — Optimizes LLM inference with NVIDIA TensorRT for maximum throughput and lowest latency. Use for production deployment on
+- [inference-serving-vllm](skills/inference-serving-vllm/SKILL.md) — Serves LLMs with high throughput using vLLM's PagedAttention and continuous batching. Use when deploying production LLM 
+- [influencer-outreach](skills/influencer-outreach/SKILL.md) — Plan influencer partnerships — finding creators, outreach, negotiation, campaign management, and ROI measurement.
+- [infographic-designer](skills/infographic-designer/SKILL.md) — Turn complex data and processes into clear, honest infographics with strong visual storytelling.
+- [information-architecture](skills/information-architecture/SKILL.md) — Design content structure, hierarchy, labelling, and the navigation model. Use when organising what exists. For the UI th
+- [information-security-manager-iso27001](skills/information-security-manager-iso27001/SKILL.md) — Senior Information Security Manager specializing in ISO 27001 and ISO 27002 implementation for HealthTech and MedTech co
+- [infrastructure-lambda-labs](skills/infrastructure-lambda-labs/SKILL.md) — Reserved and on-demand GPU cloud instances for ML training and inference. Use when you need dedicated GPU instances with
+- [infrastructure-modal](skills/infrastructure-modal/SKILL.md) — Serverless GPU cloud platform for running ML workloads. Use when you need on-demand GPU access without infrastructure ma
+- [infrastructure-skypilot](skills/infrastructure-skypilot/SKILL.md) — Multi-cloud orchestration for ML workloads with automatic cost optimization. Use when you need to run training or batch 
+- [ink-theater-animation](skills/ink-theater-animation/SKILL.md) — Ink-theater explainer animation method: concept-to-metaphor generator (action/object/mascot), archetypes, strict color g
+- [inngest](skills/inngest/SKILL.md) — Build durable serverless workflows with Inngest: step functions, event-driven flows, retries, and scheduling. Use when b
+- [inspect-in-devtools](skills/inspect-in-devtools/SKILL.md) — Use this skill to connect to the Chrome DevTools UI for interactive debugging, UI/UX review, Q&A, showing elements/netwo
+- [instagram-upload](skills/instagram-upload/SKILL.md) — 使用 sau CLI 在 Instagram 独立网页登录、立即发布 Reels/单图/轮播、核验原作品并移至最近删除。
+- [instructor-library](skills/instructor-library/SKILL.md) — Get structured, validated outputs from LLMs with Instructor — Pydantic schemas, retries, and reliable JSON extraction.
+- [instrument-data-to-allotrope](skills/instrument-data-to-allotrope/SKILL.md) — Convert laboratory instrument output files (PDF, CSV, Excel, TXT) to Allotrope Simple Model (ASM) JSON format or flatten
+- [integration-patterns](skills/integration-patterns/SKILL.md) — Design SaaS integrations — data sync strategies, embedded experiences, marketplace apps, and partner ecosystems.
+- [interactive-portfolio](skills/interactive-portfolio/SKILL.md) — Expert in building portfolios that actually land jobs and clients - not just showing work, but creating memorable experi
+- [interactive-science-plots](skills/interactive-science-plots/SKILL.md) — Building interactive scientific visualizations — Plotly/Bokeh dashboards, linked views, and exploratory data apps.
+- [interfaces-that-feel](skills/interfaces-that-feel/SKILL.md) — Apply an emotional resonance lens to a UI that is technically correct but flat, prescribing changes at the copy, motion,
+- [internal-comms](skills/internal-comms/SKILL.md) — A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use
+- [internal-comms-anthropic](skills/internal-comms-anthropic/SKILL.md) — A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use
+- [internal-comms-community](skills/internal-comms-community/SKILL.md) — A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use
+- [internal-narrative](skills/internal-narrative/SKILL.md) — Build and maintain one coherent company story across all audiences —
+- [internet-court](skills/internet-court/SKILL.md) — The trust layer for agent-to-agent commerce — natural-language mandates, delegated permissions (ERC-7710), x402 payments
+- [internlm-guide](skills/internlm-guide/SKILL.md) — Build with Shanghai AI Lab's InternLM models — open models strong in reasoning, code, and Chinese.
+- [interview-coach](skills/interview-coach/SKILL.md) — Run realistic mock interviews with structured feedback on answers, body language, and storytelling technique.
+- [interview-guide](skills/interview-guide/SKILL.md) — Plan and conduct research interviews — guides, probing techniques, rapport, recording, and ethical practice. Use when ga
+- [interview-me](skills/interview-me/SKILL.md) — Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at
+- [interview-prep](skills/interview-prep/SKILL.md) — Create structured interview plans with competency-based questions and scorecards. Trigger with "interview plan for", "in
+- [interview-prep-generator](skills/interview-prep-generator/SKILL.md) — Generate STAR stories, practice questions, and talking points from a resume. Use when the user mentions interview prep, 
+- [interview-script](skills/interview-script/SKILL.md) — Write a structured interview guide — warm-up, core exploration, and wrap-up. Use before running interviews. For analysin
+- [inventory-planner](skills/inventory-planner/SKILL.md) — >
+- [invoice-chase](skills/invoice-chase/SKILL.md) — >
+- [invoice-organizer](skills/invoice-organizer/SKILL.md) — Automatically organizes invoices and receipts for tax preparation by reading messy files, extracting key information, re
+- [ionic-pro](skills/ionic-pro/SKILL.md) — Build cross-platform mobile apps with Ionic: UI components, navigation, Capacitor integration, theming, and performance.
+- [ios](skills/ios/SKILL.md) — Zoom Contact Center SDK for iOS. Use for native iOS chat/video/ZVA/scheduled callback integrations, app lifecycle bridgi
+- [ios-application-dev](skills/ios-application-dev/SKILL.md) — |
+- [ios-simulator-skill](skills/ios-simulator-skill/SKILL.md) — Build, test, and drive iOS apps in the Simulator with 31 token-efficient scripts. Use when asked to build or test an Xco
+- [isms-audit-expert](skills/isms-audit-expert/SKILL.md) — Senior ISMS Audit Expert for internal and external information security management system auditing. Provides ISO 27001 a
+- [issue-triage](skills/issue-triage/SKILL.md) — Triaging error reports — prioritization, ownership, and keeping the backlog actionable — works with any error tracker.
+- [it-operations](skills/it-operations/SKILL.md) — Manages IT infrastructure, monitoring, incident response, and service reliability. Provides frameworks for ITIL service 
+- [iterate-pr](skills/iterate-pr/SKILL.md) — Iterate on a PR until CI passes. Use when you need to fix CI failures, address review feedback, or continuously push fix
+- [itqan](skills/itqan/SKILL.md) — >-
+- [jailbreak-analysis](skills/jailbreak-analysis/SKILL.md) — Analyze LLM jailbreak techniques defensively — how bypasses work, detection signals, and hardening strategies. Use for s
+- [jakobs-law](skills/jakobs-law/SKILL.md) — Apply Jakob's Law — users expect your product to work like the others they already use. Use when deciding whether to inn
+- [jasmine-skill](skills/jasmine-skill/SKILL.md) — >
+- [java-pro](skills/java-pro/SKILL.md) — Idiomatic modern Java: project structure, streams, records, concurrency, build tooling, and testing. Use when writing, r
+- [javascript-mastery](skills/javascript-mastery/SKILL.md) — Comprehensive JavaScript reference covering 33+ essential concepts every developer should know. From fundamentals like p
+- [javascript-pro](skills/javascript-pro/SKILL.md) — Idiomatic modern JavaScript: ES2022+ features, async patterns, modules, and runtime behavior mastery. Use when writing, 
+- [javascript-testing-patterns](skills/javascript-testing-patterns/SKILL.md) — Comprehensive guide for implementing robust testing strategies in JavaScript/TypeScript applications using modern testin
+- [jenkins-pro](skills/jenkins-pro/SKILL.md) — Jenkins guidance — pipeline-as-code, agents, shared libraries, credentials, scaling, and hardening.
+- [jest-skill](skills/jest-skill/SKILL.md) — >
+- [jetpack-compose-pro](skills/jetpack-compose-pro/SKILL.md) — Professional Jetpack Compose: declarative UI, state hoisting, side effects, navigation, and performance. Use when writin
+- [jev-seo](skills/jev-seo/SKILL.md) — >
+- [jev-social](skills/jev-social/SKILL.md) — Run browser-grounded, read-only social research through Jev Social when a user wants posts, profiles, comments, video ev
+- [jira-api-automation](skills/jira-api-automation/SKILL.md) — Automate Jira via its native REST API: bulk issue operations, custom reports, and integrations without middleware. Use w
+- [jira-pro](skills/jira-pro/SKILL.md) — Run Jira effectively: project setup, workflows, JQL, automation, and reporting for software teams. Use when configuring 
+- [job-application-agent](skills/job-application-agent/SKILL.md) — JobAppAgent, the open-source AI job application agent. Finds, evaluates, fills, submits (only with the candidate's appro
+- [job-description-analyzer](skills/job-description-analyzer/SKILL.md) — Analyze job postings, calculate match scores, identify gaps, and create an application strategy. Use when the user share
+- [job-post-builder](skills/job-post-builder/SKILL.md) — >
+- [job-search-strategist](skills/job-search-strategist/SKILL.md) — Build a targeted job search system with pipeline tracking, outreach scripts, and weekly operating cadence.
+- [job-stories](skills/job-stories/SKILL.md) — Create job stories using the 'When [situation], I want to [motivation], so I can [outcome]' format with detailed accepta
+- [jobs-to-be-done](skills/jobs-to-be-done/SKILL.md) — Map functional, emotional, and social jobs with outcome expectations. Use when reframing decisions around motivation rat
+- [join-meeting](skills/join-meeting/SKILL.md) — >
+- [jotai-pro](skills/jotai-pro/SKILL.md) — Manage atomic React state with Jotai: atoms, derived atoms, async atoms, and scoped providers. Use for granular, bottom-
+- [journal-entry](skills/journal-entry/SKILL.md) — Prepare journal entries with proper debits, credits, and supporting detail. Use when booking month-end accruals (AP, pay
+- [journal-entry-prep](skills/journal-entry-prep/SKILL.md) — Prepare journal entries with proper debits, credits, and supporting documentation for month-end close. Use when booking 
+- [journey-map](skills/journey-map/SKILL.md) — Map one persona's end-to-end experience with stages, touchpoints, emotions, and pain points. Use when improving an exist
+- [json-canvas](skills/json-canvas/SKILL.md) — Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas fi
+- [json-formatter](skills/json-formatter/SKILL.md) — Format, validate, query, and transform JSON with pretty-printing, schema checks, and jq-style workflows.
+- [json-pro](skills/json-pro/SKILL.md) — JSON processing mastery — parsing, validation, transformation, and large-file strategies — use when working with JSON da
+- [julia-pro](skills/julia-pro/SKILL.md) — Idiomatic Julia: multiple dispatch, type stability, performance patterns, and scientific computing workflows. Use when w
+- [junit-5-skill](skills/junit-5-skill/SKILL.md) — >
+- [jupyter-notebook](skills/jupyter-notebook/SKILL.md) — Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutor
+- [jupyter-pro](skills/jupyter-pro/SKILL.md) — Jupyter guidance — notebook best practices, kernels, nbconvert, widgets, reproducibility, and JupyterLab workflows.
+- [just](skills/just/SKILL.md) — >
+- [k6-load-testing](skills/k6-load-testing/SKILL.md) — Comprehensive k6 load testing skill for API, browser, and scalability testing. Write realistic load scenarios, analyze r
+- [kafka-pro](skills/kafka-pro/SKILL.md) — Apache Kafka guidance — topics, partitions, consumer groups, exactly-once semantics, schema registry, and operations.
+- [kaizen](skills/kaizen/SKILL.md) — Guide for continuous improvement, error proofing, and standardization. Use this skill when the user wants to improve cod
+- [kanecli-skill](skills/kanecli-skill/SKILL.md) — Browser automation + AI test authoring via kane-cli - run browser objectives, generate & refine test scenarios/cases fro
+- [kb-article](skills/kb-article/SKILL.md) — Draft a knowledge base article from a resolved issue or common question. Use when a ticket resolution is worth documenti
+- [keep-the-why](skills/keep-the-why/SKILL.md) — In a project with a .keep-the-why, or when asked about Keep the Why or to set it up - extract and preserve the reasoning
+- [kegg-database](skills/kegg-database/SKILL.md) — Direct REST API access to KEGG (academic use only). Pathway analysis, gene-pathway mapping, metabolic pathways, drug int
+- [keyboard-shortcuts-pro](skills/keyboard-shortcuts-pro/SKILL.md) — Build a keyboard-first workflow: essential shortcuts per app and OS, custom bindings, and a learning system. Use when yo
+- [keyword-deep-dive](skills/keyword-deep-dive/SKILL.md) — Use when planning to rank for a specific keyword. The agent Googles it, reads the top 10, classifies intent, reads the t
+- [kicad](skills/kicad/SKILL.md) — >-
+- [kiln](skills/kiln/SKILL.md) — Makes and fixes 3D assets in Blender, for games, the web and AR. Use when the user wants a 3D model, prop, character or 
+- [kilo-kit-core](skills/kilo-kit-core/SKILL.md) — >-
+- [kms-pro](skills/kms-pro/SKILL.md) — Design key management with KMS/HSM — envelope encryption, key hierarchy, rotation, and access governance.
+- [knex-pro](skills/knex-pro/SKILL.md) — Knex.js query-builder guidance — migrations, seeds, transactions, query patterns, and production config.
+- [knowledge-graphs](skills/knowledge-graphs/SKILL.md) — Build and query knowledge graphs — entity extraction, relation modeling, graph databases, and graph-based reasoning. Use
+- [knowledge-ops](skills/knowledge-ops/SKILL.md) — Use when a Head of Ops, Knowledge Manager, or TPM-Internal needs to author,
+- [knowledge-synthesis](skills/knowledge-synthesis/SKILL.md) — Combines search results from multiple sources into coherent, deduplicated answers with source attribution. Handles confi
+- [kordoc](skills/kordoc/SKILL.md) — Use this skill whenever the user wants to read, create, fill, edit, compare, validate, or preview Korean Hangul/official
+- [kotlin-coroutines-expert](skills/kotlin-coroutines-expert/SKILL.md) — Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and testing.
+- [kotlin-pro](skills/kotlin-pro/SKILL.md) — Idiomatic Kotlin: null safety, coroutines, data classes, sealed hierarchies, and Android/JVM patterns. Use when writing,
+- [kuaishou-upload](skills/kuaishou-upload/SKILL.md) — 当 agent 需要通过已安装的 `sau` CLI 完成快手登录、cookie 校验、视频上传或图文发布时使用这个 skill。该 skill 适用于已经安装 `social-auto-upload` 且可调用 `sau` 命令的环境。优
+- [kubegap](skills/kubegap/SKILL.md) — Kubernetes cluster operations gap audit — /kubegap [daily|full|setup|focus <area>|explain <finding-id>] [--context <name
+- [kubernetes-architect](skills/kubernetes-architect/SKILL.md) — Expert Kubernetes architect specializing in cloud-native infrastructure, advanced GitOps workflows (ArgoCD/Flux), and en
+- [kubernetes-pro](skills/kubernetes-pro/SKILL.md) — Kubernetes guidance — workloads, services, config, RBAC, Helm/Kustomize, troubleshooting, and cluster operations.
+- [kubernetes-security](skills/kubernetes-security/SKILL.md) — Harden Kubernetes clusters — RBAC, pod security, network policies, secrets, and control-plane protection.
+- [lab-data-management](skills/lab-data-management/SKILL.md) — Research data management for labs — storage tiers, naming, metadata, backups, and FAIR practices.
+- [labarchive-integration](skills/labarchive-integration/SKILL.md) — Electronic lab notebook API integration. Access notebooks, manage entries/attachments, backup notebooks, integrate with 
+- [lamindb](skills/lamindb/SKILL.md) — This skill should be used when working with LaminDB, an open-source data framework for biology that makes data queryable
+- [landing-page](skills/landing-page/SKILL.md) — Use when designing or rewriting a high-converting landing page (single-offer page) for SaaS/apps/services. Covers struct
+- [landing-page-designer](skills/landing-page-designer/SKILL.md) — Design high-converting landing pages with message hierarchy, social proof, and CTA optimization.
+- [langchain-pro](skills/langchain-pro/SKILL.md) — LangChain guidance — chains, agents, tools, RAG pipelines, LangGraph, evaluation, and production hardening.
+- [langfuse](skills/langfuse/SKILL.md) — Expert in Langfuse - the open-source LLM observability platform. Covers tracing, prompt management, evaluation, datasets
+- [langgraph](skills/langgraph/SKILL.md) — Build stateful agent workflows as graphs — nodes, edges, conditional routing, cycles, and persistent state. Use when age
+- [laravel-expert](skills/laravel-expert/SKILL.md) — Senior Laravel Engineer role for production-grade, maintainable, and idiomatic Laravel solutions. Focuses on clean archi
+- [laravel-pro](skills/laravel-pro/SKILL.md) — Laravel guidance — Eloquent ORM, routing, queues, Blade/Livewire, and deploying PHP apps well.
+- [latchbio-integration](skills/latchbio-integration/SKILL.md) — Latch platform for bioinformatics workflows. Build pipelines with Latch SDK, @workflow/@task decorators, deploy serverle
+- [latex-posters](skills/latex-posters/SKILL.md) — Create professional research posters in LaTeX using beamerposter, tikzposter, or baposter. Support for conference presen
+- [latex-pro](skills/latex-pro/SKILL.md) — LaTeX authoring and automation — documents, templates, and programmatic generation — use for academic papers, reports, a
+- [launch](skills/launch/SKILL.md) — When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user mentions
+- [launch-strategy](skills/launch-strategy/SKILL.md) — When the user wants to plan a product launch, feature announcement, or
+- [law-of-closure](skills/law-of-closure/SKILL.md) — Apply the Law of Closure — the eye completes implied shapes from partial forms. Use when reducing visual weight by dropp
+- [law-of-common-region](skills/law-of-common-region/SKILL.md) — Apply the Law of Common Region — a shared container, background, or border groups elements regardless of spacing. Use wh
+- [law-of-continuity](skills/law-of-continuity/SKILL.md) — Apply the Law of Continuity — the eye follows alignment and unbroken paths. Use when sequencing steps, aligning content,
+- [law-of-figure-ground](skills/law-of-figure-ground/SKILL.md) — Apply the Law of Figure-Ground — establish which layer is foreground and actionable versus background. Use when designin
+- [law-of-proximity](skills/law-of-proximity/SKILL.md) — Apply the Law of Proximity — spatial closeness groups elements more strongly than any other cue. Use when spacing alone 
+- [law-of-similarity](skills/law-of-similarity/SKILL.md) — Apply the Law of Similarity — shared colour, shape, or size signals that elements belong to one category. Use when signa
+- [layout-designer](skills/layout-designer/SKILL.md) — Compose strong layouts with grid systems, visual hierarchy, rhythm, and balance for any format.
+- [layout-grid](skills/layout-grid/SKILL.md) — Define a responsive grid — columns, gutters, margins, and breakpoint behaviour. Use when establishing page structure. Fo
+- [ldap-pro](skills/ldap-pro/SKILL.md) — Secure LDAP and Active Directory integrations — LDAPS, bind hardening, injection defense, and directory hygiene.
+- [lead-finder](skills/lead-finder/SKILL.md) — >
+- [lead-research-assistant](skills/lead-research-assistant/SKILL.md) — Identifies high-quality leads for your product or service by analyzing your business, searching for target companies, an
+- [lead-scoring](skills/lead-scoring/SKILL.md) — Build lead scoring models — fit and behavior criteria, thresholds, decay, and sales-ready handoff processes.
+- [leadership-coach](skills/leadership-coach/SKILL.md) — Develop leadership capability with frameworks for influence, decision-making, feedback, and team culture.
+- [lean-canvas](skills/lean-canvas/SKILL.md) — Generate a Lean Canvas with problem, solution, metrics, cost structure, UVP, unfair advantage, channels, segments, and r
+- [lean-ux-canvas](skills/lean-ux-canvas/SKILL.md) — Guide teams through Lean UX Canvas v2. Use when framing a business problem, surfacing assumptions, and defining what to 
+- [learn-from-materials](skills/learn-from-materials/SKILL.md) — Turn books, PDFs, slides, documents, web pages and text into a source-grounded knowledge base, interactive learning HTML
+- [learning-sprint-planner](skills/learning-sprint-planner/SKILL.md) — Learn any topic in a focused 2–4 week sprint: define a concrete outcome, break it into daily 25-minute sessions mixing i
+- [learning-target-authoring-guide](skills/learning-target-authoring-guide/SKILL.md) — Author learning targets for a competency across developmental bands with precise, observable progression language. Use w
+- [learnmuse-community](skills/learnmuse-community/SKILL.md) — LearnMuse community
+- [learnmuse-curator](skills/learnmuse-curator/SKILL.md) — LearnMuse curator
+- [learnmuse-journey](skills/learnmuse-journey/SKILL.md) — LearnMuse journey
+- [learnmuse-learn](skills/learnmuse-learn/SKILL.md) — LearnMuse learn
+- [learnmuse-memory](skills/learnmuse-memory/SKILL.md) — LearnMuse memory
+- [learnmuse-orchestrator](skills/learnmuse-orchestrator/SKILL.md) — LearnMuse orchestrator
+- [learnmuse-review](skills/learnmuse-review/SKILL.md) — LearnMuse review
+- [learnmuse-update](skills/learnmuse-update/SKILL.md) — LearnMuse update
+- [learnmuse-verify](skills/learnmuse-verify/SKILL.md) — LearnMuse verify
+- [legal-response](skills/legal-response/SKILL.md) — Generate a response to a common legal inquiry using configured templates, with built-in escalation checks for situations
+- [legal-risk-assessment](skills/legal-risk-assessment/SKILL.md) — Assess and classify legal risks using a severity-by-likelihood framework with escalation criteria. Use when evaluating c
+- [lepton-ai](skills/lepton-ai/SKILL.md) — Run models and build AI apps on Lepton AI — cloud GPUs, model APIs, and photon-based deployment.
+- [less-pro](skills/less-pro/SKILL.md) — Write and maintain Less stylesheets: variables, mixins, guards, imports, and build integration. Use when working with Le
+- [lettuce-skill](skills/lettuce-skill/SKILL.md) — >
+- [level-designer](skills/level-designer/SKILL.md) — Spatial storytelling and flow specialist - Masters layout theory, pacing architecture, encounter design, and environment
+- [levelsio-vps-deploy](skills/levelsio-vps-deploy/SKILL.md) — >-
+- [license-auditor](skills/license-auditor/SKILL.md) — Audit open-source license compliance — inventory obligations, manage copyleft risk, and build approval workflows.
+- [light-mode-paper-technical](skills/light-mode-paper-technical/SKILL.md) — Create a light-mode technical design system with warm paper surfaces, dark outer framing, subtle diagonal texture, preci
+- [light-spotlight-render](skills/light-spotlight-render/SKILL.md) — Generate a swinging spotlight text-reveal HTML animation with configurable text, swing angle, lamp scale, glow, and colo
+- [linear](skills/linear/SKILL.md) — Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear
+- [linear-algebra-practice](skills/linear-algebra-practice/SKILL.md) — Applied linear algebra — decompositions, least squares, conditioning, and numerical habits for real matrices.
+- [linear-api-automation](skills/linear-api-automation/SKILL.md) — Automate Linear via its native GraphQL API: issues, projects, cycles, and integrations without middleware. Use when scri
+- [linear-pro-dev](skills/linear-pro-dev/SKILL.md) — Run Linear effectively: issue workflow, cycles, triage, integrations, and team habits. Use when configuring Linear or im
+- [linkbuilding](skills/linkbuilding/SKILL.md) — Use when planning link acquisition. Classifies the site's authority phase from site age and visible signals, then recomm
+- [linkedin-analytics](skills/linkedin-analytics/SKILL.md) — Use when someone wants to understand their own LinkedIn numbers — which
+- [linkedin-content](skills/linkedin-content/SKILL.md) — Use when someone wants to write, edit, or lint a LinkedIn post — a story,
+- [linkedin-engagement](skills/linkedin-engagement/SKILL.md) — Use when someone wants to grow reach through comments, replies, groups,
+- [linkedin-optimizer](skills/linkedin-optimizer/SKILL.md) — Rewrite LinkedIn profiles for recruiter search visibility, headline impact, and inbound opportunity flow.
+- [linkedin-outreach](skills/linkedin-outreach/SKILL.md) — >
+- [linkedin-profile](skills/linkedin-profile/SKILL.md) — Use when someone wants their LinkedIn profile audited or rewritten —
+- [linkedin-profile-optimizer](skills/linkedin-profile-optimizer/SKILL.md) — Optimize a LinkedIn profile for searchability, recruiter visibility, and engagement. Use when the user mentions LinkedIn
+- [linkedin-strategy](skills/linkedin-strategy/SKILL.md) — Use when someone needs a LinkedIn plan rather than a post — content pillars,
+- [lint-and-validate](skills/lint-and-validate/SKILL.md) — Automatic quality control, linting, and static analysis procedures. Use after every code modification to ensure syntax c
+- [lintlang](skills/lintlang/SKILL.md) — Lint AI agent instruction files (SKILL.md, CLAUDE.md, AGENTS.md, GEMINI.md), tool definitions, system prompts, and agent
+- [linux](skills/linux/SKILL.md) — Zoom Meeting SDK for Linux - C++ headless meeting bots with raw audio/video access, transcription, recording, and AI int
+- [linux-desktop-pro](skills/linux-desktop-pro/SKILL.md) — Master the Linux desktop as a daily driver: distro choice, desktop environments, tiling WMs, package management, and dot
+- [linux-privilege-escalation](skills/linux-privilege-escalation/SKILL.md) — This skill should be used when the user asks to "escalate privileges on Linux", "find privesc vectors on Linux systems",
+- [linux-shell-scripting](skills/linux-shell-scripting/SKILL.md) — This skill should be used when the user asks to "create bash scripts", "automate Linux tasks", "monitor system resources
+- [lip-sync](skills/lip-sync/SKILL.md) — Lip-sync craft for dubbing/audio replacement: Wav2Lip model selection, face padding, photo-vs-video input rules.
+- [liquid-glass-design](skills/liquid-glass-design/SKILL.md) — iOS 26 Liquid Glass design system — dynamic glass material with blur, reflection, and interactive morphing for SwiftUI, 
+- [liquid-metal-border](skills/liquid-metal-border/SKILL.md) — Add and tune animated liquid-metal WebGL borders with the React `metal-fx` package. Use when buttons, icon controls, chi
+- [listmonk](skills/listmonk/SKILL.md) — Self-hosted newsletter and mailing-list manager (open-source Mailchimp alternative). Use when the user wants to run news
+- [literature-review](skills/literature-review/SKILL.md) — Conduct systematic literature reviews — search strategy, screening, quality appraisal, synthesis, and gap identification
+- [literature-review-writing](skills/literature-review-writing/SKILL.md) — Writing literature reviews that synthesize — search strategy, thematic organization, critical synthesis, and gap identif
+- [litreview](skills/litreview/SKILL.md) — Academic literature orientation skill that searches papers via free keyless
+- [little-canary](skills/little-canary/SKILL.md) — Use when you need to screen inbound untrusted text before it reaches a primary model — detecting prompt injection by its
+- [live-api-web-console](skills/live-api-web-console/SKILL.md) — Google Gemini Live API Web Console — app web React untuk mencoba Gemini Live API (audio/video realtime). Use when user m
+- [livekit-agents](skills/livekit-agents/SKILL.md) — LiveKit Agents — framework voice/multimodal agent realtime (WebRTC, STT-LLM-TTS, telefoni SIP). Use when bikin agent sua
+- [llama-guide](skills/llama-guide/SKILL.md) — Build with Meta's Llama models — the open-weight ecosystem standard for fine-tuning and deployment.
+- [llamacpp-guide](skills/llamacpp-guide/SKILL.md) — Run and optimize models with llama.cpp — GGUF quantization, CPU/GPU offloading, server mode, and performance tuning. Use
+- [llamaindex-pro](skills/llamaindex-pro/SKILL.md) — LlamaIndex guidance — data ingestion, indexing, query engines, agents, evaluation, and RAG optimization.
+- [llm-app-patterns](skills/llm-app-patterns/SKILL.md) — Production-ready patterns for building LLM applications. Covers RAG pipelines, agent architectures, prompt IDEs, and LLM
+- [llm-benchmarks](skills/llm-benchmarks/SKILL.md) — Use LLM benchmarks wisely — what major benchmarks measure, their limits, contamination risks, and how to interpret score
+- [llm-context](skills/llm-context/SKILL.md) — USE FOR RAG/LLM grounding. Returns pre-extracted web content (text, tables, code) optimized for LLMs. GET + POST. Adjust
+- [llm-cost-optimizer](skills/llm-cost-optimizer/SKILL.md) — Use proactively whenever LLM API costs come up -- or should. Triggers
+- [llm-evaluation](skills/llm-evaluation/SKILL.md) — Master comprehensive evaluation strategies for LLM applications, from automated metrics to human evaluation and A/B test
+- [llm-ops](skills/llm-ops/SKILL.md) — LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt engineering avancado, custos de LLM, evals de q
+- [llm-pro](skills/llm-pro/SKILL.md) — Integrate LLMs into apps: prompting, structured output, streaming, function calling, RAG, evals, cost and latency contro
+- [llm-wiki](skills/llm-wiki/SKILL.md) — Use when building or maintaining a persistent personal knowledge base
+- [llm-wiki-manager](skills/llm-wiki-manager/SKILL.md) — Build, maintain, and query a personal LLM-managed wiki — a markdown knowledge base where the LLM owns all writing, cross
+- [lmql-guide](skills/lmql-guide/SKILL.md) — Write LMQL queries that blend prompts with constraints — scripting language-model generation with logic.
+- [loading-states](skills/loading-states/SKILL.md) — Design waiting experiences — spinners, skeletons, optimistic updates, and progressive reveal. Use when content takes tim
+- [local-descriptions](skills/local-descriptions/SKILL.md) — USE FOR getting AI-generated POI text descriptions. Requires POI IDs from local-place-search, or from web-search with re
+- [local-pois](skills/local-pois/SKILL.md) — USE FOR getting local business/POI details. Requires POI IDs from local-place-search, or from web-search with result_fil
+- [local-scrape](skills/local-scrape/SKILL.md) — Extract clean article text from web pages for free with Trafilatura — no API credits, no browser needed. Use this skill 
+- [local-seo-specialist](skills/local-seo-specialist/SKILL.md) — Win local search — Google Business Profile optimization, local citations, reviews, and "near me" rankings.
+- [local-turnstile-route](skills/local-turnstile-route/SKILL.md) — Turnstile 本地正解 (Local Turnstile Route)
+- [localization-design](skills/localization-design/SKILL.md) — Design for multiple languages, writing directions, and cultural contexts — text expansion, RTL mirroring, and locale for
+- [log-activity](skills/log-activity/SKILL.md) — Log a call, meeting, or email exchange to the CRM after the fact as a completed activity on the right account, opportuni
+- [logo-designer](skills/logo-designer/SKILL.md) — Design distinctive, versatile logos through research, concept exploration, and systematic refinement.
+- [loki-mode](skills/loki-mode/SKILL.md) — Multi-agent autonomous startup system for Claude Code. Triggers on "Loki Mode". Orchestrates 100+ specialized agents acr
+- [long-form-video](skills/long-form-video/SKILL.md) — Long-form YouTube craft (8-15 min): 30-second cliff, pattern interrupts, retention targets, chapters, narration pace.
+- [looks-good-to-ai](skills/looks-good-to-ai/SKILL.md) — Code review skill for pull requests and diffs written by AI coding agents (Claude Code, Codex, Copilot, Cursor). Use it 
+- [loom-pro](skills/loom-pro/SKILL.md) — Master Loom for async video: recording, editing, organizing, and replacing meetings with video messages. Use when adopti
+- [loop-me](skills/loop-me/SKILL.md) — Grill me about specs for the workflows I want to build, within this workspace.
+- [lorem-ipsum-pro](skills/lorem-ipsum-pro/SKILL.md) — Generate better placeholder content with alternatives, realistic mock copy, and layout testing strategy.
+- [loyalty-programs](skills/loyalty-programs/SKILL.md) — Design loyalty programs — points, tiers, rewards, and retention mechanics that keep customers coming back.
+- [ltx-video-prompting](skills/ltx-video-prompting/SKILL.md) — LTX video prompting guide: model-specific prompt craft for short-clip generation.
+- [lua-pro](skills/lua-pro/SKILL.md) — Idiomatic Lua: tables as the universal structure, metatables, modules, and embedding patterns. Use when writing, reviewi
+- [luma-imagegen](skills/luma-imagegen/SKILL.md) — Use when the user asks to generate images via the Luma AI API (Dream Machine / Photon); collects a prompt and options in
+- [m365-agents-dotnet](skills/m365-agents-dotnet/SKILL.md) — |
+- [mac-storage-cleaner](skills/mac-storage-cleaner/SKILL.md) — Reclaim Mac storage systematically: finding space hogs, safe cleanup, and preventing re-clutter. Use when disk space run
+- [macos](skills/macos/SKILL.md) — |
+- [macos-spatial-metal-engineer](skills/macos-spatial-metal-engineer/SKILL.md) — Native Swift and Metal specialist building high-performance 3D rendering systems and spatial computing experiences for m
+- [maggy](skills/maggy/SKILL.md) — Maggy is a local AI engineering command center. AI-prioritized inbox across issue trackers (GitHub Issues/Asana), one-cl
+- [make-interfaces-feel-better](skills/make-interfaces-feel-better/SKILL.md) — Apply concrete design-engineering details that make interfaces feel polished. Use when reviewing or improving UI spacing
+- [malware-analyst](skills/malware-analyst/SKILL.md) — Analyze suspicious files safely with static and dynamic techniques to determine capability, indicators, and defensive mi
+- [managed-postgres](skills/managed-postgres/SKILL.md) — Using managed Postgres on PaaS platforms — provisioning, connecting, backups, and limits — vendor-neutral patterns.
+- [managed-redis](skills/managed-redis/SKILL.md) — Using managed Redis on PaaS platforms — caching, eviction, persistence, and sizing — vendor-neutral patterns.
+- [management-trainer](skills/management-trainer/SKILL.md) — Train new and practicing managers in 1:1s, hiring, delegation, performance management, and team rituals.
+- [manifest](skills/manifest/SKILL.md) — Install and configure the Manifest observability plugin for your agents. Use when setting up telemetry, configuring API 
+- [manim](skills/manim/SKILL.md) — Comprehensive guide for Manim Community - Python framework for creating mathematical animations and educational videos w
+- [manim-video](skills/manim-video/SKILL.md) — Build reusable Manim explainers for technical concepts, graphs, system diagrams, and product walkthroughs, then hand off
+- [markdown-pro](skills/markdown-pro/SKILL.md) — Markdown authoring and processing — flavors, linting, conversion, and docs pipelines — use when writing or transforming 
+- [market-research](skills/market-research/SKILL.md) — Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution
+- [market-research-reports](skills/market-research-reports/SKILL.md) — Generate comprehensive market research reports (50+ pages) in the style of top consulting firms (McKinsey, BCG, Gartner)
+- [market-researcher](skills/market-researcher/SKILL.md) — Conduct market research — sizing, segmentation, competitor analysis, surveys, and actionable market intelligence.
+- [market-segments](skills/market-segments/SKILL.md) — Identify 3-5 potential customer segments with demographics, JTBD, and product fit analysis. Use when exploring market se
+- [market-sizing](skills/market-sizing/SKILL.md) — Estimate market size using TAM, SAM, and SOM with top-down and bottom-up approaches. Use when sizing a market opportunit
+- [marketing-analyst](skills/marketing-analyst/SKILL.md) — Analyze marketing performance — attribution, funnel analysis, cohort reports, dashboards, and data-driven recommendation
+- [marketing-automation](skills/marketing-automation/SKILL.md) — Build marketing automation — nurture sequences, behavioral triggers, lead lifecycle workflows, and personalization at sc
+- [marketing-competitive-brief](skills/marketing-competitive-brief/SKILL.md) — Research competitors and generate a positioning and messaging comparison with content gaps, opportunities, and threats. 
+- [marketing-demand-acquisition](skills/marketing-demand-acquisition/SKILL.md) — Multi-channel demand generation, paid media optimization, SEO strategy, and partnership programs for Series A+ startups.
+- [marketing-email-sequence](skills/marketing-email-sequence/SKILL.md) — Design and draft multi-email sequences with full copy, timing, branching logic, exit conditions, and performance benchma
+- [marketing-ideas](skills/marketing-ideas/SKILL.md) — When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. Also use when the us
+- [marketing-monday](skills/marketing-monday/SKILL.md) — Delivers the weekly growth briefing as one merged read — whether the growth engine is working, what customers are saying
+- [marketing-ops](skills/marketing-ops/SKILL.md) — Run marketing operations — martech stack, data hygiene, campaign processes, budgeting, and scalable marketing infrastruc
+- [marketing-plan-generator](skills/marketing-plan-generator/SKILL.md) — Generate complete marketing plans — situation analysis, objectives, strategy, tactics, budgets, and measurement framewor
+- [marketing-psychology](skills/marketing-psychology/SKILL.md) — When the user wants to apply psychological principles, mental models,
+- [marketing-seo-audit](skills/marketing-seo-audit/SKILL.md) — Run a comprehensive SEO audit — keyword research, on-page analysis, content gaps, technical checks, and competitor compa
+- [marketing-strategy-pmm](skills/marketing-strategy-pmm/SKILL.md) — Product marketing, positioning, GTM strategy, and competitive intelligence. Includes ICP definition, April Dunford posit
+- [marketingskills-content-strategy](skills/marketingskills-content-strategy/SKILL.md) — When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring
+- [marketingskills-copy-editing](skills/marketingskills-copy-editing/SKILL.md) — When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a lin
+- [marketingskills-copywriting](skills/marketingskills-copywriting/SKILL.md) — When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise
+- [marketingskills-launch](skills/marketingskills-launch/SKILL.md) — When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get not
+- [marketingskills-marketing-ideas](skills/marketingskills-marketing-ideas/SKILL.md) — When the user wants marketing ideas or growth tactics for a software product, or asks what to try to get attention or th
+- [marketingskills-marketing-psychology](skills/marketingskills-marketing-psychology/SKILL.md) — When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a
+- [marketingskills-onboarding](skills/marketingskills-onboarding/SKILL.md) — When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should
+- [marketingskills-programmatic-seo](skills/marketingskills-programmatic-seo/SKILL.md) — When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: locat
+- [marketingskills-seo-audit](skills/marketingskills-seo-audit/SKILL.md) — When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like ca
+- [marketplace](skills/marketplace/SKILL.md) — Use this skill when the operator wants the full marketplace mount, routing metadata, or client setup. Trigger on "один M
+- [markitdown](skills/markitdown/SKILL.md) — Convert files and office documents to Markdown. Supports PDF, DOCX, PPTX, XLSX, images (with OCR), audio (with transcrip
+- [markstream-install](skills/markstream-install/SKILL.md) — Install and wire markstream-vue, markstream-react, markstream-vue2, markstream-angular, markstream-svelte, or markstream
+- [marp-slide](skills/marp-slide/SKILL.md) — Create professional Marp presentation slides with 7 beautiful themes (default, minimal, colorful, dark, gradient, tech, 
+- [marquee-loop](skills/marquee-loop/SKILL.md) — Apply seamless infinite marquee loops using duplicated items.
+- [masked-reveal](skills/masked-reveal/SKILL.md) — Create masked staggered word reveals on scroll with GSAP ScrollTrigger. Use when headings, hero copy, section titles, or
+- [match-prediction](skills/match-prediction/SKILL.md) — Predict sports match outcomes with statistical models: Elo, Poisson, expected goals, features, and proper evaluation. Us
+- [matchms](skills/matchms/SKILL.md) — Mass spectrometry analysis. Process mzML/MGF/MSP, spectral similarity (cosine, modified cosine), metadata harmonization,
+- [materials-characterization](skills/materials-characterization/SKILL.md) — Choosing and combining characterization techniques — diffraction, microscopy, spectroscopy, and thermal methods — to ful
+- [matplotlib](skills/matplotlib/SKILL.md) — Foundational plotting library. Create line plots, scatter, bar, histograms, heatmaps, 3D, subplots, export PNG/PDF/SVG, 
+- [matterjs](skills/matterjs/SKILL.md) — Use when implementing 2D physics interactions with Matter.js, including Engine/World setup, Render/Runner configuration,
+- [mcp-builder](skills/mcp-builder/SKILL.md) — Design and build Model Context Protocol servers: tools, resources, prompts, transports, and security. Use when exposing 
+- [mcp-integration](skills/mcp-integration/SKILL.md) — Integrate with the Model Context Protocol — its primitives (tools, resources, prompts), transports, auth, and debugging.
+- [mcp-postgres](skills/mcp-postgres/SKILL.md) — Accessing Postgres via the open Model Context Protocol — setup, tools, and secure querying patterns.
+- [mcp-servers](skills/mcp-servers/SKILL.md) — Model Context Protocol reference servers — monorepo server MCP contoh resmi (everything, fetch, filesystem, git, memory,
+- [mdr-745-specialist](skills/mdr-745-specialist/SKILL.md) — EU MDR 2017/745 regulation specialist and consultant for medical device requirement management. Provides comprehensive M
+- [meal-plan-generator](skills/meal-plan-generator/SKILL.md) — Build a flexible weekly meal plan with an AI assistant: start from your preferences and constraints, get a 7-day plan wi
+- [mechanical-engineering-research](skills/mechanical-engineering-research/SKILL.md) — Apply source-aware mechanical-engineering judgment to research, analysis, coding, writing, teaching, research identity, 
+- [mechanical-testing-basics](skills/mechanical-testing-basics/SKILL.md) — Mechanical property measurement — tensile, hardness, fracture, and fatigue testing with proper specimen and data practic
+- [mechanism-builder](skills/mechanism-builder/SKILL.md) — Use when you need to explain why your solution works and others failed. Trigger on "unique mechanism", "why this works",
+- [mechanistic-interpretability](skills/mechanistic-interpretability/SKILL.md) — Reverse-engineer how language models think — features, circuits, and neurons — to explain and audit their behavior.
+- [mechanistic-interpretability-nnsight](skills/mechanistic-interpretability-nnsight/SKILL.md) — Provides guidance for interpreting and manipulating neural network internals using nnsight with optional NDIF remote exe
+- [mechanistic-interpretability-pyvene](skills/mechanistic-interpretability-pyvene/SKILL.md) — Provides guidance for performing causal interventions on PyTorch models using pyvene's declarative intervention framewor
+- [mechanistic-interpretability-saelens](skills/mechanistic-interpretability-saelens/SKILL.md) — Provides guidance for training and analyzing Sparse Autoencoders (SAEs) using SAELens to decompose neural network activa
+- [mechanistic-interpretability-transformer-lens](skills/mechanistic-interpretability-transformer-lens/SKILL.md) — Provides guidance for mechanistic interpretability research using TransformerLens to inspect and manipulate transformer 
+- [medchem](skills/medchem/SKILL.md) — Medicinal chemistry filters. Apply drug-likeness rules (Lipinski, Veber), PAINS filters, structural alerts, complexity m
+- [medical-imaging-basics](skills/medical-imaging-basics/SKILL.md) — Medical imaging fundamentals — modalities, DICOM handling, visualization, and quantitative image analysis.
+- [meeting-briefing](skills/meeting-briefing/SKILL.md) — Prepare structured briefings for meetings with legal relevance and track resulting action items. Use when preparing for 
+- [meeting-insights-analyzer](skills/meeting-insights-analyzer/SKILL.md) — Analyzes meeting transcripts and recordings to uncover behavioral patterns, communication insights, and actionable feedb
+- [meeting-notes-ai](skills/meeting-notes-ai/SKILL.md) — Use AI for meeting notes — automated summaries, action item extraction, and turning meetings into searchable knowledge.
+- [meeting-optimizer](skills/meeting-optimizer/SKILL.md) — Make meetings fewer, shorter, and better: agenda design, facilitation, async alternatives, and meeting audits. Use when 
+- [meeting-prep-brief](skills/meeting-prep-brief/SKILL.md) — Prepare for any meeting in minutes: build a 5-minute brief (purpose, people, your goal, questions, materials), research 
+- [meeting-sdk](skills/meeting-sdk/SKILL.md) — Reference skill for Zoom Meeting SDK. Use after routing to a meeting-embed workflow when implementing real Zoom meeting 
+- [meeting-sdk-android](skills/meeting-sdk-android/SKILL.md) — |
+- [meeting-sdk-electron](skills/meeting-sdk-electron/SKILL.md) — |
+- [meeting-sdk-ios](skills/meeting-sdk-ios/SKILL.md) — |
+- [meeting-sdk-linux](skills/meeting-sdk-linux/SKILL.md) — Zoom Meeting SDK for Linux - C++ headless meeting bots with raw audio/video access, transcription, recording, and AI int
+- [meeting-sdk-macos](skills/meeting-sdk-macos/SKILL.md) — |
+- [meeting-sdk-react-native](skills/meeting-sdk-react-native/SKILL.md) — Zoom Meeting SDK for React Native. Use when embedding Zoom meetings in React Native iOS/Android apps with @zoom/meetings
+- [meeting-sdk-unreal](skills/meeting-sdk-unreal/SKILL.md) — |
+- [meeting-sdk-web](skills/meeting-sdk-web/SKILL.md) — |
+- [meeting-sdk-web-client-view](skills/meeting-sdk-web-client-view/SKILL.md) — |
+- [meeting-sdk-web-component-view](skills/meeting-sdk-web-component-view/SKILL.md) — |
+- [meeting-sdk-windows](skills/meeting-sdk-windows/SKILL.md) — |
+- [meetings](skills/meetings/SKILL.md) — Use when someone wants to decide whether a meeting is worth calling,
+- [mem0](skills/mem0/SKILL.md) — Mem0 memory layer untuk AI agent — simpan/cari memori jangka panjang per user. Use when agent perlu ingatan persisten li
+- [meme-factory](skills/meme-factory/SKILL.md) — Generate memes using the memegen.link API. Use when users request memes, want to add humor to content, or need visual ai
+- [memory-engineering](skills/memory-engineering/SKILL.md) — Use when designing, reviewing, or paying for an agent memory system —
+- [memory-leak-debugging](skills/memory-leak-debugging/SKILL.md) — Diagnoses and resolves memory leaks in JavaScript/Node.js applications. Use when a user reports high memory usage, OOM e
+- [memory-management](skills/memory-management/SKILL.md) — Two-tier memory system that makes Muse AI a true workplace collaborator. Decodes shorthand, acronyms, nicknames, and int
+- [memory-search](skills/memory-search/SKILL.md) — Search agent memory effectively: recall prior decisions, facts, and context across conversations. Use when an agent need
+- [memory-systems](skills/memory-systems/SKILL.md) — This skill should be used for persistent semantic memory in agent systems: cross-session knowledge retention, entity tra
+- [mental-models](skills/mental-models/SKILL.md) — Apply mental models — your own, or 21 sourced ones — to any problem. Use when user requests decision analysis, says "hel
+- [merchant-platform-ops](skills/merchant-platform-ops/SKILL.md) — Operate the merchant side of a delivery platform — onboarding, menu management, order handling, payouts, and performance
+- [mermaid-diagram-specialist](skills/mermaid-diagram-specialist/SKILL.md) — Mermaid diagram specialist for creating flowcharts, sequence diagrams, ERDs,
+- [mermaid-diagrams](skills/mermaid-diagrams/SKILL.md) — Comprehensive guide for creating software diagrams using Mermaid syntax. Use when users need to create, visualize, or do
+- [mesh-gradient-dark-blue-clean](skills/mesh-gradient-dark-blue-clean/SKILL.md) — Create a futuristic, premium, clean dark-blue mesh-gradient design system across background rendering, hero shell, navig
+- [meta-upload](skills/meta-upload/SKILL.md) — 使用 sau CLI 登录 Facebook Page，发布视频或图文、设置北京时间排期、查询原作品并删除。
+- [metabolomics-workbench-database](skills/metabolomics-workbench-database/SKILL.md) — Access NIH Metabolomics Workbench via REST API (4,200+ studies). Query metabolites, RefMet nomenclature, MS/NMR data, m/
+- [metagenomics](skills/metagenomics/SKILL.md) — Metagenomic analysis — taxonomic profiling, assembly, binning, and functional annotation of microbiomes.
+- [metasploit-framework](skills/metasploit-framework/SKILL.md) — This skill should be used when the user asks to "use Metasploit for penetration testing", "exploit vulnerabilities with 
+- [methods-writing](skills/methods-writing/SKILL.md) — Writing reproducible Methods sections — detail calibration, reporting standards, and the reproducibility checklist.
+- [metrics](skills/metrics/SKILL.md) — Query resource usage metrics for Railway services. Use when user asks about resource usage, CPU, memory, network, disk, 
+- [metrics-dashboard](skills/metrics-dashboard/SKILL.md) — Define and design a product metrics dashboard with key metrics, data sources, visualization types, and alert thresholds.
+- [metrics-definition](skills/metrics-definition/SKILL.md) — Define UX metrics and KPIs that connect design decisions to measurable outcomes. Use when choosing what to measure. For 
+- [metrics-review](skills/metrics-review/SKILL.md) — Review and analyze product metrics with trend analysis and actionable insights. Use when running a weekly, monthly, or q
+- [mfa-rollout](skills/mfa-rollout/SKILL.md) — Plan and execute organization-wide MFA adoption — phishing-resistant methods, enrollment, exceptions, and measurement.
+- [micro-frontends-pro](skills/micro-frontends-pro/SKILL.md) — Architect micro-frontends: module federation, single-spa, routing, shared dependencies, and team autonomy patterns. Use 
+- [micro-interaction-spec](skills/micro-interaction-spec/SKILL.md) — Specify one micro-interaction completely — trigger, rules, feedback, loops, and modes. Use when handing a single interac
+- [micro-saas-launcher](skills/micro-saas-launcher/SKILL.md) — Expert in launching small, focused SaaS products fast - the indie hacker approach to building profitable software. Cover
+- [microbiome-analysis](skills/microbiome-analysis/SKILL.md) — 16S and microbiome data analysis — denoising, diversity, differential abundance, and compositional methods.
+- [microscopy-basics](skills/microscopy-basics/SKILL.md) — Light microscopy fundamentals — brightfield, fluorescence, confocal, image acquisition, and quantitative analysis.
+- [microservices-patterns](skills/microservices-patterns/SKILL.md) — Master microservices architecture patterns including service boundaries, inter-service communication, data management, a
+- [microservices-pro](skills/microservices-pro/SKILL.md) — Design and operate microservices: decomposition, inter-service communication, data ownership, and operational maturity. 
+- [microsoft-365-pro](skills/microsoft-365-pro/SKILL.md) — Master Microsoft 365: Outlook, OneDrive, Teams, Word/Excel/PowerPoint, and OneNote at power-user level. Use when working
+- [microsoft-azure-webjobs-extensions-authentication-events-dotnet](skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet/SKILL.md) — Microsoft Entra Authentication Events SDK for .NET. Azure Functions triggers for custom authentication extensions. Use f
+- [microsoft-skills-mcp-builder](skills/microsoft-skills-mcp-builder/SKILL.md) — Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services
+- [microsoft-skills-skill-creator](skills/microsoft-skills-skill-creator/SKILL.md) — Guide for creating effective skills for AI coding agents working with Azure SDKs and Microsoft Foundry services. Use whe
+- [migrate-design-system](skills/migrate-design-system/SKILL.md) — Map this token system to or from any external design system (Material Design 3, Apple HIG, Fluent, Carbon, Ant, shadcn/u
+- [migrate-to-codex](skills/migrate-to-codex/SKILL.md) — Migrate supported instruction files, skills, agents, and MCP config into Codex project and global files.
+- [migrate-to-shoehorn](skills/migrate-to-shoehorn/SKILL.md) — Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to re
+- [millers-law](skills/millers-law/SKILL.md) — Apply Miller's Law — chunk information into groups of about four to fit working memory. Use when grouping fields, menu i
+- [milvus](skills/milvus/SKILL.md) — Operate Milvus vector database with pymilvus Python SDK. Use when the user wants to connect to Milvus, create collection
+- [mind-mapper](skills/mind-mapper/SKILL.md) — Use mind mapping effectively: brainstorming, planning, studying, and visual thinking. Use when ideas need spatial organi
+- [minimalist](skills/minimalist/SKILL.md) — Use when the user asks to write code efficiently, avoid over-engineering,
+- [minimax-docx](skills/minimax-docx/SKILL.md) — >
+- [minimax-xlsx](skills/minimax-xlsx/SKILL.md) — Open, create, read, analyze, edit, or validate Excel/spreadsheet files (.xlsx, .xlsm, .csv, .tsv). Use when the user ask
+- [mistral-guide](skills/mistral-guide/SKILL.md) — Build with Mistral AI's models — efficient open and commercial models with strong multilingual and code performance.
+- [ml-engineer](skills/ml-engineer/SKILL.md) — Build production ML systems with PyTorch 2.x, TensorFlow, and modern ML frameworks. Implements model serving, feature en
+- [ml-paper-writing](skills/ml-paper-writing/SKILL.md) — Write publication-ready ML/AI papers for NeurIPS, ICML, ICLR, ACL, AAAI, COLM. Use when drafting papers from research re
+- [mlops-mlflow](skills/mlops-mlflow/SKILL.md) — Track ML experiments, manage model registry with versioning, deploy models to production, and reproduce experiments with
+- [mlops-pro](skills/mlops-pro/SKILL.md) — MLOps guidance — experiment tracking, model registry, feature stores, training pipelines, deployment, and monitoring.
+- [mlops-tensorboard](skills/mlops-tensorboard/SKILL.md) — Visualize training metrics, debug models with histograms, compare experiments, visualize model graphs, and profile perfo
+- [mlops-weights-and-biases](skills/mlops-weights-and-biases/SKILL.md) — Track ML experiments with automatic logging, visualize training in real-time, optimize hyperparameters with sweeps, and 
+- [mobbin-skills-search](skills/mobbin-skills-search/SKILL.md) — Gets better results from every Mobbin search, so the references match what you're working on. Use before every call to s
+- [mobile-app-designer](skills/mobile-app-designer/SKILL.md) — Design native-feeling mobile apps with platform guidelines, gestures, navigation patterns, and thumb-zone UX.
+- [mobile-app-operations](skills/mobile-app-operations/SKILL.md) — Operate mobile apps — release management, crash monitoring, phased rollouts, push coordination, and app store ops.
+- [mobile-design](skills/mobile-design/SKILL.md) — Mobile-first design thinking and decision-making for iOS and Android apps. Touch interaction, performance patterns, plat
+- [mobile-native](skills/mobile-native/SKILL.md) — Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a website in a browser" from som
+- [mocha-skill](skills/mocha-skill/SKILL.md) — >
+- [modal](skills/modal/SKILL.md) — Run Python code in the cloud with serverless containers, GPUs, and autoscaling. Use when deploying ML models, running ba
+- [modal-guide](skills/modal-guide/SKILL.md) — Run serverless GPUs with Modal — deploy models, batch jobs, and agents on demand without managing infrastructure.
+- [model-architecture-litgpt](skills/model-architecture-litgpt/SKILL.md) — Implements and trains LLMs using Lightning AI's LitGPT with 20+ pretrained architectures (Llama, Gemma, Phi, Qwen, Mistr
+- [model-architecture-mamba](skills/model-architecture-mamba/SKILL.md) — State-space model with O(n) complexity vs Transformers' O(n²). 5× faster inference, million-token sequences, no KV cache
+- [model-architecture-nanogpt](skills/model-architecture-nanogpt/SKILL.md) — Educational GPT implementation in ~300 lines. Reproduces GPT-2 (124M) on OpenWebText. Clean, hackable code for learning 
+- [model-architecture-rwkv](skills/model-architecture-rwkv/SKILL.md) — RNN+Transformer hybrid with O(n) inference. Linear time, infinite context, no KV cache. Train like GPT (parallel), infer
+- [model-architecture-torchtitan](skills/model-architecture-torchtitan/SKILL.md) — Provides PyTorch-native distributed LLM pretraining using torchtitan with 4D parallelism (FSDP2, TP, PP, CP). Use when p
+- [model-context-protocol](skills/model-context-protocol/SKILL.md) — Understand the Model Context Protocol deeply — architecture, lifecycle, primitives, security model, and ecosystem patter
+- [model-hierarchy](skills/model-hierarchy/SKILL.md) — >
+- [modern-python](skills/modern-python/SKILL.md) — Configures Python projects with modern tooling (uv, ruff, ty). Use when creating projects, writing standalone scripts, o
+- [mole](skills/mole/SKILL.md) — Drive the Mole CLI (`mo`) on macOS or Windows: find what uses disk space, preview and run cleanup, uninstall apps, and r
+- [molfeat](skills/molfeat/SKILL.md) — Molecular featurization for ML (100+ featurizers). ECFP, MACCS, descriptors, pretrained models (ChemBERTa), convert SMIL
+- [monday-brief](skills/monday-brief/SKILL.md) — Runs the owner's Monday morning briefing as a two-link chain — business-pulse for the cross-connector snapshot of cash, 
+- [monetization-strategy](skills/monetization-strategy/SKILL.md) — Brainstorm 3-5 monetization strategies with audience fit, risks, and validation experiments. Use when exploring revenue 
+- [mongodb-atlas-stream-processing](skills/mongodb-atlas-stream-processing/SKILL.md) — Manages MongoDB Atlas Stream Processing (ASP) workflows. Handles workspace provisioning, data source/sink connections, p
+- [mongodb-connection](skills/mongodb-connection/SKILL.md) — Optimize MongoDB client connection configuration (pools, timeouts, patterns) for any supported driver language. Use this
+- [mongodb-natural-language-querying](skills/mongodb-natural-language-querying/SKILL.md) — Generate read-only MongoDB queries (find) or aggregation pipelines using natural language, with collection schema contex
+- [mongodb-pro](skills/mongodb-pro/SKILL.md) — MongoDB modeling, aggregation pipelines, and operations — use when designing schemas or tuning Mongo queries.
+- [mongodb-query-optimizer](skills/mongodb-query-optimizer/SKILL.md) — >-
+- [mongodb-schema-design](skills/mongodb-schema-design/SKILL.md) — MongoDB schema design patterns and anti-patterns. Use when designing data models, reviewing schemas, migrating from SQL,
+- [mongodb-search-and-ai](skills/mongodb-search-and-ai/SKILL.md) — |
+- [monorepo-architect](skills/monorepo-architect/SKILL.md) — Expert in monorepo architecture, build systems, and dependency management at scale. Masters Nx, Turborepo, Bazel, and Le
+- [monorepo-deploy](skills/monorepo-deploy/SKILL.md) — Deploying services from a monorepo to PaaS — selective builds, shared code, and per-service pipelines.
+- [monorepo-pro](skills/monorepo-pro/SKILL.md) — Run effective monorepos: workspace layout, task orchestration, versioning, CI scaling, and code sharing. Use when settin
+- [monte-carlo-methods](skills/monte-carlo-methods/SKILL.md) — Monte Carlo simulation done well — sampling, variance reduction, MCMC diagnostics, and honest uncertainty quantification
+- [month-end-prep](skills/month-end-prep/SKILL.md) — >
+- [moodle-external-api-development](skills/moodle-external-api-development/SKILL.md) — Create custom external web service APIs for Moodle LMS. Use when implementing web services for course management, user t
+- [motion](skills/motion/SKILL.md) — >
+- [motion-advanced](skills/motion-advanced/SKILL.md) — Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path drawing, custom hooks, i
+- [motion-canvas](skills/motion-canvas/SKILL.md) — Complete production-ready guide for Motion Canvas with ESM/CommonJS workarounds, full setup templates, and troubleshooti
+- [motion-design](skills/motion-design/SKILL.md) — >
+- [motion-designer](skills/motion-designer/SKILL.md) — Design purposeful motion and animation with timing, easing, choreography, and implementation specs.
+- [motion-foundations](skills/motion-foundations/SKILL.md) — Motion tokens, spring presets, performance rules, device adaptation, accessibility enforcement, and SSR safety for React
+- [motion-graphics-music-video-noimage](skills/motion-graphics-music-video-noimage/SKILL.md) — Create and revise beat-synced motion-graphics music videos from a supplied song and creative prompt, drawn entirely with
+- [motion-patterns](skills/motion-patterns/SKILL.md) — Production-ready animation patterns for React / Next.js — button, modal, toast, stagger, page transitions, exit animatio
+- [motion-system](skills/motion-system/SKILL.md) — Define motion tokens — durations, easing vocabulary, and reduced-motion handling — for consistency product-wide. Use whe
+- [motionboard](skills/motionboard/SKILL.md) — Make product launch videos, promo videos and motion graphics in code with HyperFrames (HTML + GSAP rendered to MP4), fro
+- [move-code-quality](skills/move-code-quality/SKILL.md) — Analyzes Move language packages against the official Move Book Code Quality Checklist. Use this skill when reviewing Mov
+- [move-pro](skills/move-pro/SKILL.md) — Write Move modules for Aptos and Sui: resources, abilities, object model, entry functions, unit testing, and package pub
+- [moyu](skills/moyu/SKILL.md) — >
+- [mpt-guide](skills/mpt-guide/SKILL.md) — Build with MosaicML's MPT models — open models with long-context training and commercial-friendly licensing.
+- [mri-preprocessing](skills/mri-preprocessing/SKILL.md) — Structural and functional MRI preprocessing — bias correction, skull-stripping, registration, and QC with fMRIPrep-style
+- [mstest-skill](skills/mstest-skill/SKILL.md) — >
+- [mui](skills/mui/SKILL.md) — Material-UI v7 component library patterns including sx prop styling, theme integration, responsive design, and MUI-speci
+- [multi-agent-architect](skills/multi-agent-architect/SKILL.md) — Design multi-agent systems — communication topologies, coordination protocols, shared state, consensus, and failure hand
+- [multi-agent-patterns](skills/multi-agent-patterns/SKILL.md) — This skill should be used when designing multi-agent systems that need context isolation, supervisor or swarm coordinati
+- [multi-llm](skills/multi-llm/SKILL.md) — Orchestrate code plan reviews, task generation, implementation, code reviews and commit reviews using multiple LLM provi
+- [multi-source-search](skills/multi-source-search/SKILL.md) — Portable multi-source research with cross-source validation and an offline evidence ledger. Use for fact-checking, compr
+- [multimodal-audiocraft](skills/multimodal-audiocraft/SKILL.md) — PyTorch library for audio generation including text-to-music (MusicGen) and text-to-sound (AudioGen). Use when you need 
+- [multimodal-blip-2](skills/multimodal-blip-2/SKILL.md) — Vision-language pre-training framework bridging frozen image encoders and LLMs. Use when you need image captioning, visu
+- [multimodal-clip](skills/multimodal-clip/SKILL.md) — OpenAI's model connecting vision and language. Enables zero-shot image classification, image-text matching, and cross-mo
+- [multimodal-llava](skills/multimodal-llava/SKILL.md) — Large Language and Vision Assistant. Enables visual instruction tuning and image-based conversations. Combines CLIP visi
+- [multimodal-segment-anything](skills/multimodal-segment-anything/SKILL.md) — Foundation model for image segmentation with zero-shot transfer. Use when you need to segment any object in images using
+- [multimodal-stable-diffusion](skills/multimodal-stable-diffusion/SKILL.md) — State-of-the-art text-to-image generation with Stable Diffusion models via HuggingFace Diffusers. Use when generating im
+- [multimodal-whisper](skills/multimodal-whisper/SKILL.md) — OpenAI's general-purpose speech recognition model. Supports 99 languages, transcription, translation to English, and lan
+- [multiple-sequence-alignment](skills/multiple-sequence-alignment/SKILL.md) — Multiple sequence alignment — tool choice, alignment QC, trimming, and downstream-ready alignments.
+- [muse-active-learning](skills/muse-active-learning/SKILL.md) — Muse 在任务卡住、结果不符，或准备降低标准、说做不到、请用户付费或补充信息时使用。先判断问题，技术问题先查记忆，缺少适用方法时按需搜索。新方案经用户确认后使用，验收满意后记录。
+- [muse-video](skills/muse-video/SKILL.md) — Make AI images and 10-second videos with sound using Meta's Muse agent (muse.ai) through the useapi.net Muse API, on the
+- [muse-video-prompt-skill](skills/muse-video-prompt-skill/SKILL.md) — Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generatio
+- [muse-video-skill](skills/muse-video-skill/SKILL.md) — When the user asks to 策划/构思/设计/写脚本/画分镜 for a video project — e.g. '帮我策划一个广告创意' '这个产品演示视频怎么拍' '帮我写科幻短片的分镜脚本' '给我这个品牌TVC的美
+- [muse-xkit](skills/muse-xkit/SKILL.md) — Read X (Twitter) without an API key or account cookies — read posts, read comments, scrape account timelines, search X i
+- [museai-apple-healthkit](skills/museai-apple-healthkit/SKILL.md) — The user's synced Apple Health (HealthKit) data: daily metrics (steps, distance, calories, heart rate, HRV, VO2max), sle
+- [museai-booking](skills/museai-booking/SKILL.md) — Primary entry point for direct flight, hotel, restaurant, or event-ticket transactions and for bounded live availability
+- [museai-calendly](skills/museai-calendly/SKILL.md) — View Calendly events and event types, and manage scheduling data using the Calendly CLI.
+- [museai-device-data](skills/museai-device-data/SKILL.md) — Read cached contacts and calendar events from Muse storage. Delete Muse's local copy of either source without modifying 
+- [museai-duffel](skills/museai-duffel/SKILL.md) — Use Duffel to search, book, pay for, or manage flights. Use Duffel to monitor an already booked flight's fare when the u
+- [museai-facebook](skills/museai-facebook/SKILL.md) — Use when the user provides a Facebook URL or asks to read personal posts, comments, reactions, friends, timelines, profi
+- [museai-facebook-cli](skills/museai-facebook-cli/SKILL.md) — Use when the user provides a Facebook URL or asks to read personal posts, comments, reactions, friends, timelines, profi
+- [museai-flightaware](skills/museai-flightaware/SKILL.md) — Use for questions about a specific flight’s departure or arrival time, including “when’s my flight?” and confirmation of
+- [museai-forget](skills/museai-forget/SKILL.md) — Remove a personal fact, preference, relationship detail, topic, or prior event from Muse's active memory and stop existi
+- [museai-function-health](skills/museai-function-health/SKILL.md) — Retrieve lab biomarker results and clinician notes from Function Health.
+- [museai-generate_podcast](skills/museai-generate_podcast/SKILL.md) — Compose and deliver audio content: a podcast episode, briefing, or narrated summary, with one or more voices, as an MP3.
+- [museai-gmail](skills/museai-gmail/SKILL.md) — Work with the user's Gmail: search, read threads, draft, send, reply, forward, unsubscribe from mailing lists, manage la
+- [museai-goals](skills/museai-goals/SKILL.md) — Guidance for helping users create and accomplish goals. Read it before you create a goal for the user when no goal-creat
+- [museai-google-calendar](skills/museai-google-calendar/SKILL.md) — Work with the user's Google Calendar: agenda views, event details, and scheduling changes.
+- [museai-google-contacts](skills/museai-google-contacts/SKILL.md) — Search, view, create, update, and delete the user's Google Contacts.
+- [museai-google-docs](skills/museai-google-docs/SKILL.md) — Read, create, and edit the user's Google Docs.
+- [museai-google-drive](skills/museai-google-drive/SKILL.md) — Work with the user's Google Drive: files, folders, uploads, downloads, and sharing.
+- [museai-google-forms](skills/museai-google-forms/SKILL.md) — Read, create, and update the user's Google Forms, and read responses.
+- [museai-google-health-connect](skills/museai-google-health-connect/SKILL.md) — The user's synced Google Health Connect data from their Android device: daily metrics (steps, distance, calories, heart 
+- [museai-google-sheets](skills/museai-google-sheets/SKILL.md) — Read, write, and manage the user's Google Sheets.
+- [museai-google-slides](skills/museai-google-slides/SKILL.md) — Read, create, and edit the user's Google Slides presentations.
+- [museai-google-tasks](skills/museai-google-tasks/SKILL.md) — Manage the user's Google Tasks: lists, task details, creation, updates, and completion.
+- [museai-granola](skills/museai-granola/SKILL.md) — Search and read Granola meeting notes and transcripts through Granola's OAuth-backed MCP server.
+- [museai-healthex](skills/museai-healthex/SKILL.md) — Use to connect HealthEx and ask questions about your medications, lab results, and other health records.
+- [museai-image-search](skills/museai-image-search/SKILL.md) — Search the web by text query for image URLs and source pages for feeds, artifacts, and visual references. Does not ident
+- [museai-instagram](skills/museai-instagram/SKILL.md) — Answer questions about Instagram posts and reels, including links the user shares, using post context, media description
+- [museai-instagram-messages](skills/museai-instagram-messages/SKILL.md) — Use this to interact with the user's Instagram messages. Read inboxes, threads, top recipients, filtered inbox views, DM
+- [museai-magic-moment](skills/museai-magic-moment/SKILL.md) — Make a "magic moment" video — turn a creator's talking-head recording into a vertical video preserving the source narrat
+- [museai-media-library](skills/museai-media-library/SKILL.md) — Search and inspect the user's photo library, including connected device galleries. Use for photo requests and whenever a
+- [museai-messenger](skills/museai-messenger/SKILL.md) — Work with the user's Messenger account: read call history; read and search contacts; read, search, and summarize convers
+- [museai-meta-threads](skills/museai-meta-threads/SKILL.md) — Read and manage the user's Threads account: profile, posts, feed, saved posts, activity, insights, social graph, search,
+- [museai-muse-early-access](skills/museai-muse-early-access/SKILL.md) — Use for questions about Muse's general early access program, requests to join it, checking or withdrawing a join request
+- [museai-muse-feedback](skills/museai-muse-feedback/SKILL.md) — Use for feedback and feature requests to the Muse team. Whenever your response tells the user you can't do a specific th
+- [museai-muse-mail](skills/museai-muse-mail/SKILL.md) — Manage Muse Mail. Use this skill for Muse Mail, mail forwarded to the mailbox, or the main agent's name plus mail. Route
+- [museai-muse_db](skills/museai-muse_db/SKILL.md) — Inspect database-backed Muse records for diagnosis and cross-table tracing when purpose-built product tools do not expos
+- [museai-notion](skills/museai-notion/SKILL.md) — Search, read, create, and update Notion pages via the Notion MCP.
+- [museai-opentable](skills/museai-opentable/SKILL.md) — Find restaurants on OpenTable, check availability, and make, change, or cancel reservations. Use for restaurant booking 
+- [museai-outlook-calendar](skills/museai-outlook-calendar/SKILL.md) — View, create, update, and delete events in the user's Outlook Calendar.
+- [museai-outlook-contacts](skills/museai-outlook-contacts/SKILL.md) — List, search, create, update, and delete contacts in the user's Outlook account.
+- [museai-outlook-mail](skills/museai-outlook-mail/SKILL.md) — Read, search, send, reply to, and delete messages in the user's Outlook Mail.
+- [museai-peloton](skills/museai-peloton/SKILL.md) — Connect to Peloton to browse fitness classes, check schedules, and book workouts.
+- [museai-philips-hue](skills/museai-philips-hue/SKILL.md) — Control Philips Hue smart lights, rooms, scenes, and devices via the Hue Remote API v2.
+- [museai-places-search](skills/museai-places-search/SKILL.md) — Find, compare, and share details on physical places near the user or in a specified area, including restaurants, cafes, 
+- [museai-plaid](skills/museai-plaid/SKILL.md) — Use to connect Plaid and read linked financial accounts: metadata, balances, transactions, recurring transactions, liabi
+- [museai-podcast](skills/museai-podcast/SKILL.md) — Compose and deliver audio content: a podcast episode, briefing, or narrated summary, with one or more voices, as an MP3.
+- [museai-printify](skills/museai-printify/SKILL.md) — Use Printify to browse catalog data, manage shops and products, and review or create orders.
+- [museai-self-awareness](skills/museai-self-awareness/SKILL.md) — Ground self-referential answers in the agent's actual filesystem. Use when the user asks who the agent is, what it can d
+- [museai-share-ideas](skills/museai-share-ideas/SKILL.md) — Publish a reusable native Muse Idea with idea.share when the user explicitly asks to share or publish an Idea or asks fo
+- [museai-shopping](skills/museai-shopping/SKILL.md) — Use for any product or shopping question: find, reverse image search, shopping Instagram/Marketplace links, buy, compare
+- [museai-skill-creator](skills/museai-skill-creator/SKILL.md) — Create or update a workspace skill: its description, structure, instructions, and supporting files.
+- [museai-spotify](skills/museai-spotify/SKILL.md) — Discover, search, and manage Spotify music, podcasts, and playlists, including deleting shows or episodes you created wi
+- [museai-subscription-status](skills/museai-subscription-status/SKILL.md) — Answer questions about the user's Muse subscription, account or plan, current tier, usage, credits, remaining balance, q
+- [museai-tailscale](skills/museai-tailscale/SKILL.md) — Set up Muse's built-in Tailscale connector, join a tailnet or Headscale network, check status, and reach private machine
+- [museai-tessie](skills/museai-tessie/SKILL.md) — Monitor a Tesla vehicle, inspect live state, and run explicit Tessie command endpoints.
+- [museai-threads](skills/museai-threads/SKILL.md) — Read and manage the user's Threads account: profile, posts, feed, saved posts, activity, insights, social graph, search,
+- [museai-threads-messages](skills/museai-threads-messages/SKILL.md) — Use this to interact with the user's Threads messages: read inboxes and message threads, and send messages through `thre
+- [museai-ticketmaster](skills/museai-ticketmaster/SKILL.md) — Search Ticketmaster events and seats with pricing. Returns Buy-now links to Ticketmaster checkout; it cannot complete a 
+- [museai-travel-planning](skills/museai-travel-planning/SKILL.md) — Use this skill when an active or proposed trip needs planning, logistics, feasibility, entry or transit checks, itinerar
+- [museai-tts](skills/museai-tts/SKILL.md) — Turn supplied text into spoken audio, single or multi-speaker. For composed audio content (a podcast, briefing, or narra
+- [museai-voice-calls](skills/museai-voice-calls/SKILL.md) — Provides the static system voice catalog used by Jarvis. It does not define a user-facing workflow.
+- [museai-voice-design](skills/museai-voice-design/SKILL.md) — Choose or design a new speaking voice when the user asks for a new, different, custom, invented, or generated voice.
+- [museai-voice-selector](skills/museai-voice-selector/SKILL.md) — Provides the static system voice catalog used by Jarvis. It does not define a user-facing workflow.
+- [museai-wearable-device-skills](skills/museai-wearable-device-skills/SKILL.md) — Use when the user asks to discover, inspect, or invoke an agentic capability dynamically published by a paired phone or 
+- [museai-wearables-comms](skills/museai-wearables-comms/SKILL.md) — >-
+- [museai-wide-research](skills/museai-wide-research/SKILL.md) — Use when the user needs broad parallel research across many independent inputs with a shared output schema.
+- [museai-withings](skills/museai-withings/SKILL.md) — Use when linking Withings or reading Withings body measurements, activity, sleep, workout, heart, and intraday data.
+- [mysql-pro](skills/mysql-pro/SKILL.md) — MySQL and MariaDB expertise — InnoDB tuning, replication, and query patterns — use when building on or fixing MySQL.
+- [n8n-code-javascript](skills/n8n-code-javascript/SKILL.md) — Write, review, or debug JavaScript in an n8n Code node. Use when a Code node is already in the workflow (editing it, fix
+- [n8n-code-python](skills/n8n-code-python/SKILL.md) — Write Python in n8n Code nodes (native Python, `language` pythonNative, n8n 2.x). Use when the user explicitly wants Pyt
+- [n8n-expression-syntax](skills/n8n-expression-syntax/SKILL.md) — Validate n8n expression syntax and fix common errors. Use when writing n8n expressions, using {{}} syntax, accessing $js
+- [n8n-mcp-tools-expert](skills/n8n-mcp-tools-expert/SKILL.md) — Expert guide for using n8n-mcp MCP tools effectively. Use when searching for nodes, validating configurations, accessing
+- [n8n-node-configuration](skills/n8n-node-configuration/SKILL.md) — Operation-aware node configuration guidance. Use when configuring nodes, understanding property dependencies, determinin
+- [n8n-skills-n8n-workflow-patterns](skills/n8n-skills-n8n-workflow-patterns/SKILL.md) — Proven workflow architectural patterns from real n8n workflows. Use when building new workflows, designing workflow stru
+- [n8n-validation-expert](skills/n8n-validation-expert/SKILL.md) — Interpret validation errors and guide fixing them. Use when encountering validation errors, validation warnings, false p
+- [n8n-workflow-patterns](skills/n8n-workflow-patterns/SKILL.md) — Build robust n8n workflows: trigger patterns, error handling, sub-workflows, credentials, and self-hosting. Use when aut
+- [naming-analyzer](skills/naming-analyzer/SKILL.md) — Suggest better variable, function, and class names based on context and conventions.
+- [naming-convention](skills/naming-convention/SKILL.md) — Establish naming rules for components, tokens, and layers with patterns and worked examples. Use when names are inconsis
+- [nanomaterials-synthesis](skills/nanomaterials-synthesis/SKILL.md) — Nanoparticle and nanostructure synthesis — nucleation control, size/shape tuning, surface chemistry, and scale-up.
+- [narrative-designer](skills/narrative-designer/SKILL.md) — Story systems and dialogue architect - Masters GDD-aligned narrative design, branching dialogue, lore architecture, and 
+- [nativewind-pro](skills/nativewind-pro/SKILL.md) — Style React Native apps with Tailwind CSS via NativeWind: setup, responsive design, dark mode, custom themes, and platfo
+- [nats-pro](skills/nats-pro/SKILL.md) — NATS guidance — subjects, JetStream persistence, consumer patterns, clustering, and lightweight messaging design.
+- [navigation-patterns](skills/navigation-patterns/SKILL.md) — Select and design a navigation pattern — tabs, drawer, hierarchy, or hub — matched to product structure and user tasks. 
+- [nemojs-skill](skills/nemojs-skill/SKILL.md) — >
+- [neo4j-pro](skills/neo4j-pro/SKILL.md) — Neo4j graph modeling and Cypher — use when relationships are the data: fraud, recommendations, knowledge graphs.
+- [neon-instagres](skills/neon-instagres/SKILL.md) — Instantly provision production-ready Postgres databases with Neon Instagres. Use when setting up databases, when users m
+- [neon-postgres](skills/neon-postgres/SKILL.md) — Expert patterns for Neon serverless Postgres, branching, connection pooling, and Prisma/Drizzle integration Use when: ne
+- [neovim-pro](skills/neovim-pro/SKILL.md) — Neovim guidance — Lua configuration, lazy.nvim plugin management, LSP setup, Telescope, and Treesitter.
+- [nested-container-clean-agency](skills/nested-container-clean-agency/SKILL.md) — Create a clean agency design system built from nested containers, with an outer editorial shell, inset dark feature bloc
+- [nested-container-frames](skills/nested-container-frames/SKILL.md) — Create a container-in-container layout system using nested frames. Use an outer centered container with visible vertical
+- [nestjs-expert](skills/nestjs-expert/SKILL.md) — Nest.js framework expert specializing in module architecture, dependency injection, middleware, guards, interceptors, te
+- [netlify-deploy](skills/netlify-deploy/SKILL.md) — Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, o
+- [netlify-pro](skills/netlify-pro/SKILL.md) — Netlify guidance — deployments, branch previews, serverless functions, edge, forms, and site performance.
+- [network-101](skills/network-101/SKILL.md) — This skill should be used when the user asks to "set up a web server", "configure HTTP or HTTPS", "perform SNMP enumerat
+- [networking-coach](skills/networking-coach/SKILL.md) — Build an authentic professional network with outreach scripts, follow-up systems, and event strategy.
+- [networkx](skills/networkx/SKILL.md) — Comprehensive toolkit for creating, analyzing, and visualizing complex networks and graphs in Python. Use when working w
+- [neural-decoding](skills/neural-decoding/SKILL.md) — Decoding mental states and stimuli from neural signals — classifiers, cross-validation, and leakage-free evaluation.
+- [neural-population-modeling](skills/neural-population-modeling/SKILL.md) — Population-level neural data modeling — dimensionality reduction, latent dynamics, and encoding/decoding models.
+- [neurokit2](skills/neurokit2/SKILL.md) — Comprehensive biosignal processing toolkit for analyzing physiological data including ECG, EEG, EDA, RSP, PPG, EMG, and 
+- [neuropixels-analysis](skills/neuropixels-analysis/SKILL.md) — Neuropixels neural recording analysis. Load SpikeGLX/OpenEphys data, preprocess, motion correction, Kilosort4 spike sort
+- [neuroscience-lab-assistant](skills/neuroscience-lab-assistant/SKILL.md) — Support neuroscience research workflows — experimental design, data analysis pipelines, literature tracking, and reprodu
+- [new](skills/new/SKILL.md) — Create Railway projects, services, and databases with proper configuration. Use when user says "setup", "deploy to railw
+- [new-term-radar](skills/new-term-radar/SKILL.md) — One run from signal to decision. Finds the names of new AI models, products and repositories seen in the last 24 hours (
+- [new-terraform-provider](skills/new-terraform-provider/SKILL.md) — >-
+- [news-search](skills/news-search/SKILL.md) — USE FOR news search. Returns news articles with title, URL, description, age, thumbnail, profile. Supports freshness and
+- [newsletter-pro](skills/newsletter-pro/SKILL.md) — Run professional newsletters — content strategy, writing, growth, deliverability, and monetization.
+- [next-best-practices](skills/next-best-practices/SKILL.md) — Next.js best practices - file conventions, RSC boundaries, data patterns, async APIs, metadata, error handling, route ha
+- [next-cache-components](skills/next-cache-components/SKILL.md) — Next.js 16 Cache Components - PPR, use cache directive, cacheLife, cacheTag, updateTag
+- [next-upgrade](skills/next-upgrade/SKILL.md) — Upgrade Next.js to the latest version following official migration guides and codemods
+- [nextflow-development](skills/nextflow-development/SKILL.md) — Run nf-core bioinformatics pipelines (rnaseq, sarek, atacseq) on sequencing data. Use when analyzing RNA-seq, WGS/WES, o
+- [nextjs-app-router-patterns](skills/nextjs-app-router-patterns/SKILL.md) — Comprehensive patterns for Next.js 14+ App Router architecture, Server Components, and modern full-stack React developme
+- [nextjs-best-practices](skills/nextjs-best-practices/SKILL.md) — Next.js App Router principles. Server Components, data fetching, routing patterns.
+- [nextjs-patterns](skills/nextjs-patterns/SKILL.md) — Build with Next.js App Router: routing, server/client components, data fetching, caching, metadata, and deployment. Use 
+- [nextjs-pro](skills/nextjs-pro/SKILL.md) — Idiomatic Next.js: App Router, Server Components, data fetching/caching, and production deployment. Use when writing, re
+- [nextjs-supabase-auth](skills/nextjs-supabase-auth/SKILL.md) — Expert integration of Supabase Auth with Next.js App Router Use when: supabase auth next, authentication next.js, login 
+- [nextjs-turbopack](skills/nextjs-turbopack/SKILL.md) — Next.js 16+ and Turbopack — incremental bundling, FS caching, dev speed, and when to use Turbopack vs webpack.
+- [nginx-pro](skills/nginx-pro/SKILL.md) — Nginx guidance — reverse proxy, load balancing, TLS, caching, rate limiting, and performance tuning.
+- [ngx-stripe](skills/ngx-stripe/SKILL.md) — >-
+- [nightshift](skills/nightshift/SKILL.md) — Work a punch list to completion autonomously, overnight, through a todo list or until a product is polished, parking dec
+- [nlp-cloud-guide](skills/nlp-cloud-guide/SKILL.md) — Deploy NLP models with NLP Cloud — managed endpoints for generation, classification, and specialized language tasks.
+- [no-ai-design-slop](skills/no-ai-design-slop/SKILL.md) — Prevent and remove generic AI-generated design defaults, incoherent visual choices, and established UI defects while cre
+- [noah-launch](skills/noah-launch/SKILL.md) — Launch and trade tokens on Noah Launchpad (launch.trynoah.ai) — Raydium LaunchLab bonding curves on Solana — from the us
+- [nodejs-backend-patterns](skills/nodejs-backend-patterns/SKILL.md) — Comprehensive guidance for building scalable, maintainable, and production-ready Node.js backend applications with moder
+- [nodejs-best-practices](skills/nodejs-best-practices/SKILL.md) — Node.js development principles and decision-making. Framework selection, async patterns, security, and architecture. Tea
+- [nodejs-pro](skills/nodejs-pro/SKILL.md) — Production-grade Node.js guidance — event loop, modules, tooling, debugging, and deployment best practices.
+- [nonprofit-marketer](skills/nonprofit-marketer/SKILL.md) — Market for nonprofits — donor acquisition, fundraising campaigns, volunteer recruitment, and mission-driven storytelling
+- [north-star-metric](skills/north-star-metric/SKILL.md) — Define a North Star Metric and 3-5 supporting input metrics that form a metrics constellation. Classify the business gam
+- [north-star-vision](skills/north-star-vision/SKILL.md) — Articulate a long-horizon product vision that aligns teams and anchors strategy. Use when direction is contested or abse
+- [nosql-expert](skills/nosql-expert/SKILL.md) — Expert guidance for distributed NoSQL databases (Cassandra, DynamoDB). Focuses on mental models, query-first modeling, s
+- [note-taker](skills/note-taker/SKILL.md) — Take notes that you'll actually use: methods for meetings, lectures, reading, and research, plus processing workflows. U
+- [notebooklm](skills/notebooklm/SKILL.md) — Use this skill to query your Google NotebookLM notebooks directly from Claude Code for source-grounded, citation-backed 
+- [notebooklm-py-notebooklm](skills/notebooklm-py-notebooklm/SKILL.md) — Install, authenticate, troubleshoot, and operate Gemini Notebook through the notebooklm-py CLI or typed async Python API
+- [notification-center](skills/notification-center/SKILL.md) — Build notification centers — aggregation, preferences, read states, and unifying multi-channel alerts in one place.
+- [notion-knowledge-capture](skills/notion-knowledge-capture/SKILL.md) — Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-to
+- [notion-meeting-intelligence](skills/notion-meeting-intelligence/SKILL.md) — Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads
+- [notion-pro](skills/notion-pro/SKILL.md) — Master advanced Notion: relational databases, formulas, rollups, templates, automations, and workspace architecture. Use
+- [notion-pro-dev](skills/notion-pro-dev/SKILL.md) — Use Notion as a developer knowledge system: docs, runbooks, specs, wikis, and API-driven automation. Use when organizing
+- [notion-research-documentation](skills/notion-research-documentation/SKILL.md) — Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion source
+- [notion-spec-to-implementation](skills/notion-spec-to-implementation/SKILL.md) — Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and 
+- [notion-template-business](skills/notion-template-business/SKILL.md) — Expert in building and selling Notion templates as a business - not just making templates, but building a sustainable di
+- [novel-writing](skills/novel-writing/SKILL.md) — Use when setting up a fiction project, planning, drafting, revising, or reviewing fiction where chapter versions, author
+- [novita-ai](skills/novita-ai/SKILL.md) — Cost-efficient inference on Novita AI — open models, serverless GPUs, and simple scaling for budget-conscious workloads.
+- [nowait](skills/nowait/SKILL.md) — Implements the NOWAIT technique for efficient reasoning in R1-style LLMs. Use when optimizing inference of reasoning mod
+- [npm-pro](skills/npm-pro/SKILL.md) — Master npm: workspaces, lockfiles, scripts, publishing, provenance, and security hygiene. Use when managing JS dependenc
+- [number-details](skills/number-details/SKILL.md) — Add decorative 01, 02, 03 numeric detail markers.
+- [numerical-optimization](skills/numerical-optimization/SKILL.md) — Practical optimization — choosing algorithms, handling constraints, tuning, and diagnosing convergence failures.
+- [numpy-pro](skills/numpy-pro/SKILL.md) — NumPy guidance — array operations, broadcasting, vectorization, indexing, linear algebra, and performance.
+- [nunit-skill](skills/nunit-skill/SKILL.md) — >
+- [nutrient-document-processing](skills/nutrient-document-processing/SKILL.md) — >-
+- [nx-pro](skills/nx-pro/SKILL.md) — Run JS monorepos with Nx: task graph, computation caching, affected commands, generators, and module boundaries. Use whe
+- [oauth](skills/oauth/SKILL.md) — Reference skill for Zoom authentication. Use after routing to an auth workflow when choosing app credentials, grant type
+- [oauth-oidc-pro](skills/oauth-oidc-pro/SKILL.md) — Implement OAuth 2.0 and OpenID Connect securely — flow selection, token hardening, and common vulnerability defenses.
+- [objection-crusher](skills/objection-crusher/SKILL.md) — Identify and neutralize buyer objections. Trigger on "why wouldn't someone buy", "objections", "hesitation", "conversion
+- [observability-and-instrumentation](skills/observability-and-instrumentation/SKILL.md) — Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerti
+- [observability-engineer](skills/observability-engineer/SKILL.md) — Build production-ready monitoring, logging, and tracing systems. Implements comprehensive observability strategies, SLI/
+- [observability-langsmith](skills/observability-langsmith/SKILL.md) — LLM observability platform for tracing, evaluation, and monitoring. Use when debugging LLM applications, evaluating mode
+- [observability-phoenix](skills/observability-phoenix/SKILL.md) — Open-source AI observability platform for LLM tracing, evaluation, and monitoring. Use when debugging LLM applications w
+- [observe-whatsapp](skills/observe-whatsapp/SKILL.md) — Observe and troubleshoot WhatsApp in Kapso: search Logs across API, Meta webhook, workflow, and webhook-delivery events;
+- [obsidian-bases](skills/obsidian-bases/SKILL.md) — Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base f
+- [obsidian-clipper-template-creator](skills/obsidian-clipper-template-creator/SKILL.md) — Guide for creating templates for the Obsidian Web Clipper. Use when you want to create a new clipping template, understa
+- [obsidian-markdown](skills/obsidian-markdown/SKILL.md) — Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syn
+- [obsidian-pro](skills/obsidian-pro/SKILL.md) — Power-user Obsidian: plugin stack, Dataview queries, Canvas, daily-note workflows, sync, and vault architecture. Use whe
+- [ocr-pro](skills/ocr-pro/SKILL.md) — Optical character recognition pipelines — engine choice, preprocessing, and accuracy — use when extracting text from ima
+- [octoai-guide](skills/octoai-guide/SKILL.md) — Efficient inference on OctoAI — optimized serving for open models with a focus on price-performance.
+- [odai](skills/odai/SKILL.md) — 以“成事而不妄为”为准则处理各类任务：对齐真实目标、核实项目证据、相称验证并守住权限与写域边界。明确简单的任务直接轻量完成；任务模糊、复杂、高风险、前提可疑、需固化规则或出现情绪与危机信号时按缺口加深保护。
+- [offer-comparison-analyzer](skills/offer-comparison-analyzer/SKILL.md) — Compare multiple job offers side-by-side with total compensation analysis. Use when the user has multiple offers and wan
+- [offer-extraction](skills/offer-extraction/SKILL.md) — Use when you need to turn a product or service into a compelling, high-converting offer. Trigger on "offer", "why would 
+- [oil-cover](skills/oil-cover/SKILL.md) — 生成小红书和 B 站 AI 工具实操视频封面，支持脚本模式与 Agent 自主模式、真实视频证据、三画幅输出和可选创作者头像。仅在用户明确提到 oil-cover、$oil-cover、使用 oil-cover 或指定本 Skill 时触发
+- [oil-ui](skills/oil-ui/SKILL.md) — UI/UX design skill for Claude Code, Cursor, Codex & AI coding agents: design, refine, and review frontend interfaces for
+- [ollama-local](skills/ollama-local/SKILL.md) — Run LLMs locally — model selection, setup, quantization choices, API usage, and practical local workflows. Use when you 
+- [ollama-pro](skills/ollama-pro/SKILL.md) — Ollama guidance — running local LLMs, model selection, Modelfiles, API usage, and RAG/agent integration.
+- [omero-integration](skills/omero-integration/SKILL.md) — Microscopy data management platform. Access images via Python, retrieve datasets, analyze pixels, manage ROIs/annotation
+- [on-call-guide](skills/on-call-guide/SKILL.md) — Sustainable on-call — rotations, alert hygiene, handoffs, and burnout prevention — use when setting up or fixing on-call
+- [on-call-handoff](skills/on-call-handoff/SKILL.md) — Run clean on-call handoffs — shift transitions, knowledge transfer, runbook currency, and sustainable rotations.
+- [on-demand-delivery](skills/on-demand-delivery/SKILL.md) — Design on-demand delivery operations — dispatch, courier management, ETAs, batching, and last-mile economics.
+- [onboarding](skills/onboarding/SKILL.md) — Generate an onboarding checklist and first-week plan for a new hire. Use when someone has a start date coming up, buildi
+- [onboarding-buddy](skills/onboarding-buddy/SKILL.md) — Ramp up fast in a new role with a 30/60/90 plan, stakeholder mapping, and quick-win strategy.
+- [onboarding-cro](skills/onboarding-cro/SKILL.md) — When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also us
+- [onboarding-design](skills/onboarding-design/SKILL.md) — Design the first-run experience — activation path, progressive disclosure, and time to first value. Use for a user's ver
+- [onboarding-playbook](skills/onboarding-playbook/SKILL.md) — Design SaaS user onboarding — activation flows, checklists, empty states, and time-to-value optimization.
+- [open-banking](skills/open-banking/SKILL.md) — Understand open banking — AIS/PIS flows, consent management, PSD2 concepts, and secure bank-data integration.
+- [openaccountants-onboarding](skills/openaccountants-onboarding/SKILL.md) — Use the OpenAccountants MCP server for any tax, accounting, VAT/GST, payroll, formation, or cross-border tax question. T
+- [openai-agents-sdk](skills/openai-agents-sdk/SKILL.md) — Build production agents with a code-first agents SDK — agent definitions, handoffs between specialists, guardrails, sess
+- [openai-api-pro](skills/openai-api-pro/SKILL.md) — OpenAI API guidance — chat/completions, function calling, structured outputs, embeddings, assistants, and cost control.
+- [openai-docs](skills/openai-docs/SKILL.md) — Use when the user asks how to build with OpenAI products or APIs, asks about Codex itself or choosing Codex surfaces, ne
+- [openai-skills-pdf](skills/openai-skills-pdf/SKILL.md) — Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks
+- [openalex-database](skills/openalex-database/SKILL.md) — Query and analyze scholarly literature using the OpenAlex database. This skill should be used when searching for academi
+- [openapi-to-typescript](skills/openapi-to-typescript/SKILL.md) — Converts OpenAPI 3.0 JSON/YAML to TypeScript interfaces and type guards. This skill should be used when the user asks to
+- [openrouter-guide](skills/openrouter-guide/SKILL.md) — Access hundreds of models through one API with OpenRouter — routing, fallbacks, and unified billing for LLM apps.
+- [opentargets-database](skills/opentargets-database/SKILL.md) — Query Open Targets Platform for target-disease associations, drug target discovery, tractability/safety data, genetics/o
+- [opentrons-integration](skills/opentrons-integration/SKILL.md) — Lab automation platform for Flex/OT-2 robots. Write Protocol API v2 protocols, liquid handling, hardware modules (heater
+- [operational-enterprise-ai](skills/operational-enterprise-ai/SKILL.md) — Create or redesign enterprise AI, automation, security, and operations product pages that explain system boundaries, app
+- [opportunity-framework](skills/opportunity-framework/SKILL.md) — Identify, score, and prioritise design opportunities against impact and effort. Use when there are more ideas than capac
+- [opportunity-solution-tree](skills/opportunity-solution-tree/SKILL.md) — Build an Opportunity Solution Tree from outcomes to opportunities, solutions, and tests. Use when a stakeholder request 
+- [opsgenie-pro](skills/opsgenie-pro/SKILL.md) — Run Opsgenie for alerting and on-call — integrations, routing rules, schedules, and incident collaboration.
+- [optim-agent](skills/optim-agent/SKILL.md) — Use when the user wants to optimize configurable system parameters against a measurable scalar objective, especially for
+- [optimization-awq](skills/optimization-awq/SKILL.md) — Activation-aware weight quantization for 4-bit LLM compression with 3x speedup and minimal accuracy loss. Use when deplo
+- [optimization-bitsandbytes](skills/optimization-bitsandbytes/SKILL.md) — Quantizes LLMs to 8-bit or 4-bit for 50-75% memory reduction with minimal accuracy loss. Use when GPU memory is limited,
+- [optimization-flash-attention](skills/optimization-flash-attention/SKILL.md) — Optimizes transformer attention with Flash Attention for 2-4x speedup and 10-20x memory reduction. Use when training/run
+- [optimization-gguf](skills/optimization-gguf/SKILL.md) — GGUF format and llama.cpp quantization for efficient CPU/GPU inference. Use when deploying models on consumer hardware, 
+- [optimization-gptq](skills/optimization-gptq/SKILL.md) — Post-training 4-bit quantization for LLMs with minimal accuracy loss. Use for deploying large models (70B, 405B) on cons
+- [optimization-hqq](skills/optimization-hqq/SKILL.md) — Half-Quadratic Quantization for LLMs without calibration data. Use when quantizing models to 4/3/2-bit precision without
+- [orange-clean-paper-saas](skills/orange-clean-paper-saas/SKILL.md) — Create a clean paper-toned SaaS design system with warm neutrals, orange accent signals, rounded premium forms, and poli
+- [orbital-mechanics](skills/orbital-mechanics/SKILL.md) — Orbits from Kepler to perturbations — elements, transfers, propagation, and rendezvous math that actually works.
+- [orca-replay](skills/orca-replay/SKILL.md) — Answers questions about a past agent run from its recording rather than from memory, and replays or forks that run. Use 
+- [org-planning](skills/org-planning/SKILL.md) — Headcount planning, org design, and team structure optimization. Trigger with "org planning", "headcount plan", "team st
+- [organization-best-practices](skills/organization-best-practices/SKILL.md) — Configure multi-tenant organizations, manage members and invitations, define custom roles and permissions, set up teams,
+- [osint-investigator](skills/osint-investigator/SKILL.md) — Conduct ethical open-source intelligence investigations using public data — for due diligence, incident enrichment, and 
+- [otif-analysis](skills/otif-analysis/SKILL.md) — Audit delivery performance from order-level data - compute the OTIF metric ladder (tolerant to strict), find where laten
+- [outbreak-investigation](skills/outbreak-investigation/SKILL.md) — Field epidemiology outbreak response — case definitions, epidemic curves, analytic studies, and control measures.
+- [outcome-roadmap](skills/outcome-roadmap/SKILL.md) — Transform an output-focused roadmap into an outcome-focused one that communicates strategic intent. Rewrites initiatives
+- [outlines-library](skills/outlines-library/SKILL.md) — Constrain LLM generation to exact structures with Outlines — regex, JSON schema, and grammar-guided decoding.
+- [outreach-composer](skills/outreach-composer/SKILL.md) — >
+- [owasp-security](skills/owasp-security/SKILL.md) — Apply OWASP frameworks (Top 10, ASVS, SAMM, MASVS, Cheat Sheets) to design, test, and harden web and mobile applications
+- [owb](skills/owb/SKILL.md) — Open Web Bridge (OWB) — drive the user's own real browser with the `owb` command. Read pages behind their existing login
+- [oya-browser](skills/oya-browser/SKILL.md) — Use Oya Browser when the user asks to open, read, compare, fill in, test or screenshot a website. It gives you a real Ch
+- [paas-cli](skills/paas-cli/SKILL.md) — Command-line workflows for PaaS platforms — project management, deploys, logs, and automation — vendor-neutral patterns.
+- [paas-deploy](skills/paas-deploy/SKILL.md) — Deploying applications on Platform-as-a-Service — build, config, and release patterns that work on any PaaS.
+- [paas-networking](skills/paas-networking/SKILL.md) — Networking on PaaS platforms — private networks, custom domains, TLS, and egress — vendor-neutral patterns.
+- [paas-observability](skills/paas-observability/SKILL.md) — Observability on PaaS platforms — logs, metrics, traces, and alerts without managing the plumbing — vendor-neutral patte
+- [packaging-designer](skills/packaging-designer/SKILL.md) — Design product packaging with shelf impact, structural basics, regulatory requirements, and dielines.
+- [page-audit](skills/page-audit/SKILL.md) — Use when auditing a specific page's SEO performance, content quality, and competitive position. The agent fetches the UR
+- [page-cro](skills/page-cro/SKILL.md) — When the user wants to optimize, improve, or increase conversions on any marketing page — including homepage, landing pa
+- [pagerduty-pro](skills/pagerduty-pro/SKILL.md) — Operate PagerDuty effectively — on-call schedules, escalation policies, incident workflows, and alert hygiene.
+- [paid-ads](skills/paid-ads/SKILL.md) — When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, 
+- [paid-ads-specialist](skills/paid-ads-specialist/SKILL.md) — Plan and optimize paid advertising — Google, Meta, and multi-channel campaigns, budgets, creative testing, and ROAS.
+- [paleoclimate-proxies](skills/paleoclimate-proxies/SKILL.md) — Reconstructing past climates from proxies — ice cores, tree rings, sediments, corals — with dating and calibration disci
+- [pandas-pro](skills/pandas-pro/SKILL.md) — pandas guidance — data wrangling, groupby, merging, time series, performance optimization, and memory management.
+- [paper-2-web](skills/paper-2-web/SKILL.md) — This skill should be used when converting academic papers into promotional and presentation formats including interactiv
+- [paper-structure](skills/paper-structure/SKILL.md) — Architecting a scientific paper — IMRaD logic, storyline design, and paragraph-level structure that reviewers follow.
+- [papercut-build](skills/papercut-build/SKILL.md) — Build and render a papercut episode from a storyboard with the library. Scaffolds the project, builds scenes with parall
+- [papercut-explainer](skills/papercut-explainer/SKILL.md) — Make a papercut reel, video or explainer end to end. Short vertical (9:16) cut-paper explainers from a link (repo, produ
+- [papercut-hook](skills/papercut-hook/SKILL.md) — Write or fix the hook of a papercut reel. Produces the SAY / WRITE / SHOW / ALIGN block, five variants scored with the h
+- [papercut-qa](skills/papercut-qa/SKILL.md) — Check a papercut reel's stills against the style DNA and the storyboard. Renders contact sheets at a few timestamps, run
+- [papercut-script](skills/papercut-script/SKILL.md) — Turn a link into a papercut reel script. Researches a sourced facts list, writes the 75-95 word script on the 10-beat sp
+- [papercut-setup](skills/papercut-setup/SKILL.md) — Install, check or upgrade the papercut toolchain. Runs the doctor, asks how much to set up (Minimal, Standard, Full), th
+- [papercut-storyboard](skills/papercut-storyboard/SKILL.md) — Storyboard a papercut script before any code. Writes the Camera / Cut table, one block per scene with frame-level events
+- [papercut-strategy](skills/papercut-strategy/SKILL.md) — Decide what a papercut reel should be. Picks the topic, one familiar format, the audience level, the comment-keyword fun
+- [papercut-voice](skills/papercut-voice/SKILL.md) — Voice a papercut reel and time it to the picture. Three paths, local Qwen3-TTS, your own recording or another TTS, or a 
+- [para-method](skills/para-method/SKILL.md) — Organize everything with PARA: Projects, Areas, Resources, Archives across any tool. Use when information is scattered a
+- [parallel-agents](skills/parallel-agents/SKILL.md) — Multi-agent orchestration patterns. Use when multiple independent tasks can run with different domain expertise or when 
+- [parallel-concepts](skills/parallel-concepts/SKILL.md) — Build several genuinely different solutions to the same problem at once, spread across what the user does rather than ho
+- [paranoid](skills/paranoid/SKILL.md) — >-
+- [parent-recap](skills/parent-recap/SKILL.md) — Help a parent in Finland keep up with school, daycare and club messages (Wilma, school email, class WhatsApp groups, MyC
+- [partnership-manager](skills/partnership-manager/SKILL.md) — Build strategic partnerships — sourcing, structuring deals, co-marketing, and managing partner relationships.
+- [password-auditor](skills/password-auditor/SKILL.md) — Audit password hygiene and authentication controls — policy design, credential exposure checks, and migration to modern 
+- [password-manager](skills/password-manager/SKILL.md) — Use a password manager correctly: setup, strong unique passwords, 2FA, passkeys, sharing, and emergency access. Use when
+- [patentfig](skills/patentfig/SKILL.md) — Generate patent-office-compliant figures via the PatentFig AI API — patent line art from text (PNG or SVG), vectorize dr
+- [pathml](skills/pathml/SKILL.md) — Computational pathology toolkit for analyzing whole-slide images (WSI) and multiparametric imaging data. Use this skill 
+- [pathway-enrichment](skills/pathway-enrichment/SKILL.md) — Pathway and gene-set enrichment analysis — ORA, GSEA, background sets, and honest interpretation.
+- [pattern-library](skills/pattern-library/SKILL.md) — Structure a pattern entry — problem context, solution, usage examples, and related patterns. Use when documenting a recu
+- [patterns-of-enterprise-application-architecture](skills/patterns-of-enterprise-application-architecture/SKILL.md) — Apply Martin Fowler-inspired enterprise architecture rules when choosing layers, service layers, transaction scripts, do
+- [pay-the-bills](skills/pay-the-bills/SKILL.md) — Works the bill pile from the AP inbox all the way to a staged payment run — reads and codes every bill, then checks the 
+- [payload-markdown-docs](skills/payload-markdown-docs/SKILL.md) — Use this skill when maintaining Git-backed documentation for a project that uses `@valkyrianlabs/payload-markdown-docs`.
+- [payload-overrides](skills/payload-overrides/SKILL.md) — >-
+- [payroll-prep](skills/payroll-prep/SKILL.md) — >
+- [paywall-upgrade-cro](skills/paywall-upgrade-cro/SKILL.md) — When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. Also use wh
+- [paywalls](skills/paywalls/SKILL.md) — When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users
+- [pb-api-rules](skills/pb-api-rules/SKILL.md) — API rules and filter expressions for PocketBase access control. Use when setting permissions, writing filter expressions
+- [pb-collections](skills/pb-collections/SKILL.md) — Collection and schema design for PocketBase. Use when creating collections, designing schemas, adding fields, setting up
+- [pb-deploy](skills/pb-deploy/SKILL.md) — Production deployment for PocketBase. Use when deploying PocketBase to a server, setting up Docker, configuring systemd,
+- [pb-hooks](skills/pb-hooks/SKILL.md) — Server-side JavaScript hooks for PocketBase (pb_hooks). Use when writing custom routes, event hooks, cron jobs, sending 
+- [pb-migrations](skills/pb-migrations/SKILL.md) — Schema migrations and versioning for PocketBase. Use when creating migrations, managing schema versions, syncing collect
+- [pb-sdk](skills/pb-sdk/SKILL.md) — JavaScript SDK usage for PocketBase client applications. Use when calling PocketBase from frontend or Node.js, authentic
+- [pcr-optimization](skills/pcr-optimization/SKILL.md) — PCR assay optimization and troubleshooting — primer design, cycling conditions, and fixing failed reactions.
+- [pdb-database](skills/pdb-database/SKILL.md) — Access RCSB PDB for 3D protein/nucleic acid structures. Search by text/sequence/structure, download coordinates (PDB/mmC
+- [pde-solvers](skills/pde-solvers/SKILL.md) — Solving partial differential equations numerically — finite differences, stability, boundary conditions, and verificatio
+- [pdf](skills/pdf/SKILL.md) — Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables fr
+- [pdf-annotate](skills/pdf-annotate/SKILL.md) — Collaboratively annotate a PDF — propose markup, review together, iterate
+- [pdf-anthropic](skills/pdf-anthropic/SKILL.md) — Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables fr
+- [pdf-fill-form](skills/pdf-fill-form/SKILL.md) — Fill PDF form fields interactively with live visual feedback
+- [pdf-fill-studio](skills/pdf-fill-studio/SKILL.md) — Fill any PDF locally and place each value precisely in a visual editor. Use when the user wants to fill out a PDF form, 
+- [pdf-official](skills/pdf-official/SKILL.md) — Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables fr
+- [pdf-open](skills/pdf-open/SKILL.md) — Open a PDF in the interactive viewer
+- [pdf-processing](skills/pdf-processing/SKILL.md) — Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables fr
+- [pdf-sign](skills/pdf-sign/SKILL.md) — Place a signature or initials image on a PDF
+- [pdf-to-markdown](skills/pdf-to-markdown/SKILL.md) — Converting PDFs to clean Markdown — layout-aware extraction for docs and RAG pipelines.
+- [peak-end-rule](skills/peak-end-rule/SKILL.md) — Apply the Peak-End Rule — a flow is remembered by its most intense moment and its last. Use when designing completion, c
+- [peer-review](skills/peer-review/SKILL.md) — Systematic peer review toolkit. Evaluate methodology, statistics, design, reproducibility, ethics, figure integrity, rep
+- [peer-review-checklist](skills/peer-review-checklist/SKILL.md) — Conducting rigorous peer review — structured evaluation, major vs minor issues, and writing reviews authors can act on.
+- [penetration-tester](skills/penetration-tester/SKILL.md) — Run authorized penetration tests with a defined scope and rules of engagement, and convert findings into prioritized, re
+- [pennylane](skills/pennylane/SKILL.md) — Cross-platform Python library for quantum computing, quantum machine learning, and quantum chemistry. Enables building a
+- [pentest-checklist](skills/pentest-checklist/SKILL.md) — This skill should be used when the user asks to "plan a penetration test", "create a security assessment checklist", "pr
+- [pentest-commands](skills/pentest-commands/SKILL.md) — This skill should be used when the user asks to "run pentest commands", "scan with nmap", "use metasploit exploits", "cr
+- [people-report](skills/people-report/SKILL.md) — Generate headcount, attrition, diversity, or org health reports. Use when pulling a headcount snapshot for leadership, a
+- [performance](skills/performance/SKILL.md) — Optimize UI performance against Core Web Vitals — LCP, INP, CLS — with loading/code-split strategy, layout-shift prevent
+- [performance-diagnosis](skills/performance-diagnosis/SKILL.md) — Diagnose why campaigns are underperforming. Trigger on "low performance", "high CPL", "bad ads".
+- [performance-optimization](skills/performance-optimization/SKILL.md) — Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements ex
+- [performance-optimizer](skills/performance-optimizer/SKILL.md) — Identifies and fixes performance bottlenecks in code, databases, and APIs. Measures before and after to prove improvemen
+- [performance-profiling](skills/performance-profiling/SKILL.md) — Performance profiling principles. Measurement, analysis, and optimization techniques.
+- [performance-report](skills/performance-report/SKILL.md) — Build a marketing performance report with key metrics, trend analysis, wins and misses, and prioritized optimization rec
+- [performance-review](skills/performance-review/SKILL.md) — Structure a performance review with self-assessment, manager template, and calibration prep. Use when review season kick
+- [performance-review-writer](skills/performance-review-writer/SKILL.md) — Write compelling self-assessments and peer reviews with evidence-backed impact narratives.
+- [perl-pro](skills/perl-pro/SKILL.md) — Idiomatic modern Perl: strict/warnings, CPAN, references, regex mastery, and maintainable scripting. Use when writing, r
+- [perplexity](skills/perplexity/SKILL.md) — Web search and research using Perplexity AI. Use when user says "search", "find", "look up", "ask", "research", or "what
+- [perplexity-search](skills/perplexity-search/SKILL.md) — Perform AI-powered web searches with real-time information using Perplexity models via LiteLLM and OpenRouter. This skil
+- [personal-branding](skills/personal-branding/SKILL.md) — Define and grow a professional personal brand with positioning, content pillars, and platform strategy.
+- [personal-research-assistant](skills/personal-research-assistant/SKILL.md) — Research anything well with an AI assistant: frame balanced questions, compare options in tables, demand sources with da
+- [personal-tool-builder](skills/personal-tool-builder/SKILL.md) — Expert in building custom tools that solve your own problems first. The best products often start as personal tools - sc
+- [perspective-illusion](skills/perspective-illusion/SKILL.md) — Make a looping illustrated 3D video in the Japanese perspective-illusion style (e.g. @garments__) of any place, such as 
+- [pestel-analysis](skills/pestel-analysis/SKILL.md) — Analyze political, economic, social, technological, environmental, and legal forces. Use when external market shifts cou
+- [pestle-analysis](skills/pestle-analysis/SKILL.md) — Perform a PESTLE analysis covering Political, Economic, Social, Technological, Legal, and Environmental factors. Use whe
+- [pharmacogenomics-basics](skills/pharmacogenomics-basics/SKILL.md) — Pharmacogenomics in practice — key gene-drug pairs, phenotype translation, and clinical implementation.
+- [pharmacovigilance-signals](skills/pharmacovigilance-signals/SKILL.md) — Drug safety signal detection — disproportionality analysis, case-series evaluation, and signal validation.
+- [phase-diagram-analysis](skills/phase-diagram-analysis/SKILL.md) — Reading and constructing phase diagrams — Gibbs phase rule, lever rule, invariant reactions, and CALPHAD basics.
+- [phi-guide](skills/phi-guide/SKILL.md) — Build with Microsoft's Phi small language models — compact reasoning models for edge and cost-efficient apps.
+- [phishing-tester](skills/phishing-tester/SKILL.md) — Run authorized phishing simulations to measure susceptibility, train staff, and strengthen reporting culture — safely an
+- [phone](skills/phone/SKILL.md) — Reference skill for Zoom Phone. Use after routing to a phone workflow when implementing OAuth, Phone APIs, webhooks, Sma
+- [photo-editor](skills/photo-editor/SKILL.md) — Edit photos professionally with exposure, color grading, retouching workflow, and export best practices.
+- [photometry-pipelines](skills/photometry-pipelines/SKILL.md) — Measuring brightness from images — aperture and PSF photometry, calibration to standard systems, and light curves.
+- [php-pro](skills/php-pro/SKILL.md) — Idiomatic modern PHP: Composer autoloading, strict types, OOP/domain modeling, Laravel/Symfony patterns, and testing. Us
+- [phpunit-skill](skills/phpunit-skill/SKILL.md) — >
+- [phylogenetics](skills/phylogenetics/SKILL.md) — Molecular phylogenetics — alignment, model selection, tree inference, and interpreting evolutionary trees.
+- [physics-pro](skills/physics-pro/SKILL.md) — Applied physics problem-solving — mechanics, E&M, statistical mechanics, and data analysis with real unit and error disc
+- [pick-ui-library](skills/pick-ui-library/SKILL.md) — Pick the right library for a given frontend task from a curated, opinionated list — numbers, OTP inputs, charts, command
+- [pict-test-designer](skills/pict-test-designer/SKILL.md) — Design comprehensive test cases using PICT (Pairwise Independent Combinatorial Testing) for any piece of requirements or
+- [pillow-pro](skills/pillow-pro/SKILL.md) — Automate image processing in Python with Pillow for resizing, watermarking, thumbnails, and batch pipelines.
+- [pipecat](skills/pipecat/SKILL.md) — Pipecat (pipecat-ai/pipecat) — framework agent suara/video real-time Python. Terinstall 2026-12-16 di VM ini.
+- [pipecat-deploy](skills/pipecat-deploy/SKILL.md) — Deploy an agent to Pipecat Cloud
+- [pipecat-init](skills/pipecat-init/SKILL.md) — Scaffold a new Pipecat project with guided setup
+- [pipecat-talk](skills/pipecat-talk/SKILL.md) — Start a voice conversation using the Pipecat MCP server
+- [pipeline-review](skills/pipeline-review/SKILL.md) — Stage-by-stage pipeline health check - coverage, aging, conversion, and at-risk deals - from CRM opportunity data. Use w
+- [pitch-deck-creator](skills/pitch-deck-creator/SKILL.md) — Build compelling pitch decks — narrative arc, slide-by-slide structure, and investor-focused storytelling.
+- [pixel2motion](skills/pixel2motion/SKILL.md) — Turn a raster logo (PNG/JPG/WebP/screenshot) into a clean minimal SVG with edge smoothness as the primary hard gate and 
+- [pkpd-modeling](skills/pkpd-modeling/SKILL.md) — Pharmacokinetic/pharmacodynamic modeling — compartmental models, nonlinear mixed effects, and dose selection.
+- [placecall](skills/placecall/SKILL.md) — Find US businesses and place real phone calls through the PlaceCall MCP server, then report the verified result and tran
+- [plaid-fintech](skills/plaid-fintech/SKILL.md) — Expert patterns for Plaid API integration including Link token flows, transactions sync, identity verification, Auth for
+- [plan-canvas](skills/plan-canvas/SKILL.md) — Open plans and HTML artifacts in a local browser canvas where the human annotates elements, chats, and approves or reque
+- [plan-execute](skills/plan-execute/SKILL.md) — Split agents into a planner that strategizes and an executor that acts — with replanning when reality diverges.
+- [plan-orchestrate](skills/plan-orchestrate/SKILL.md) — Read a plan document, decompose it into steps, design a per-step agent chain from the ECC catalogue, and emit ready-to-p
+- [plan-payroll](skills/plan-payroll/SKILL.md) — Runs the payroll-confidence chain end to end — forecasts cash across the payroll window with cash-flow-snapshot, ranks a
+- [plan-user-flows](skills/plan-user-flows/SKILL.md) — Plan user flows and screen states for a Figma design before any designing starts. Use when asked to plan a user flow, ma
+- [plan-writing](skills/plan-writing/SKILL.md) — Structured task planning with clear breakdowns, dependencies, and verification criteria. Use when implementing features,
+- [plan-zoom-integration](skills/plan-zoom-integration/SKILL.md) — Turn a Zoom integration idea into an implementation plan with architecture, auth, and delivery milestones. Use when you 
+- [plan-zoom-product](skills/plan-zoom-product/SKILL.md) — Choose the right Zoom building surface for a use case and explain the tradeoffs clearly. Use when deciding between REST 
+- [planning](skills/planning/SKILL.md) — Plan multi-step AI agent work: decompose goals, sequence agents, define handoffs, and handle failure. Use when orchestra
+- [planning-and-task-breakdown](skills/planning-and-task-breakdown/SKILL.md) — Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable
+- [planning-with-files](skills/planning-with-files/SKILL.md) — Plan complex work with files: write plans as documents before executing, for agents and humans. Use when coordinating mu
+- [planning-with-files-aitmpl](skills/planning-with-files-aitmpl/SKILL.md) — Transforms workflow to use Manus-style persistent markdown files for planning, progress tracking, and knowledge storage.
+- [plate-tectonics-basics](skills/plate-tectonics-basics/SKILL.md) — Plate tectonic framework — boundaries, kinematics, reconstructions, and linking tectonics to geology.
+- [platform-api-integration](skills/platform-api-integration/SKILL.md) — Integrate with SaaS platform APIs — authentication, rate limits, webhooks, SDK patterns, and robust client design.
+- [platform-conventions](skills/platform-conventions/SKILL.md) — Design to iOS and Android conventions — what each OS mandates, where they diverge, and when to unify. Use when shipping 
+- [platform-migration](skills/platform-migration/SKILL.md) — Migrating applications between platforms — planning, data movement, and cutover — vendor-neutral methodology.
+- [playwright](skills/playwright/SKILL.md) — Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots
+- [playwright-e2e-builder](skills/playwright-e2e-builder/SKILL.md) — Plan and build comprehensive Playwright E2E test suites with Page Object Model, authentication state persistence, custom
+- [playwright-interactive](skills/playwright-interactive/SKILL.md) — Persistent browser and Electron interaction through `js_repl` for fast iterative UI debugging.
+- [playwright-java](skills/playwright-java/SKILL.md) — Scaffold, write, debug, and enhance enterprise-grade Playwright E2E tests in Java using Page Object Model, JUnit 5, Allu
+- [playwright-skill](skills/playwright-skill/SKILL.md) — Complete browser automation with Playwright. Auto-detects dev servers, writes clean test scripts to /tmp. Test pages, fi
+- [playwright-skill-playwright-skill](skills/playwright-skill-playwright-skill/SKILL.md) — Current Playwright (1.65) patterns for writing, debugging, and scaling reliable test suites. Use for any Playwright task
+- [plotly](skills/plotly/SKILL.md) — Interactive scientific and statistical data visualization library for Python. Use when creating charts, plots, or visual
+- [plugin-creator](skills/plugin-creator/SKILL.md) — Create and scaffold plugin directories for Codex with a required `.codex-plugin/plugin.json`, optional plugin folders/fi
+- [plugin-forge](skills/plugin-forge/SKILL.md) — Create and manage Claude Code plugins with proper structure, manifests, and marketplace integration. Use when creating p
+- [plugin-settings](skills/plugin-settings/SKILL.md) — This skill should be used when the user asks about "plugin settings", "store plugin configuration", "user-configurable p
+- [pm-skills-customer-journey-map](skills/pm-skills-customer-journey-map/SKILL.md) — Create an end-to-end customer journey map with stages, touchpoints, emotions, pain points, and opportunities. Use when m
+- [pm-skills-interview-script](skills/pm-skills-interview-script/SKILL.md) — Create a structured customer interview script with JTBD probing questions, warm-up, core exploration, and wrap-up sectio
+- [pm-skills-marketing-ideas](skills/pm-skills-marketing-ideas/SKILL.md) — Generate 5 creative, cost-effective marketing ideas with channels, messaging, and engagement rationale. Use when brainst
+- [pm-skills-opportunity-solution-tree](skills/pm-skills-opportunity-solution-tree/SKILL.md) — Build an Opportunity Solution Tree (OST) to structure product discovery — map a desired outcome to opportunities, soluti
+- [pm-skills-pricing-strategy](skills/pm-skills-pricing-strategy/SKILL.md) — Analyze and design pricing strategies including pricing models, competitive pricing analysis, willingness-to-pay estimat
+- [pm-skills-retro](skills/pm-skills-retro/SKILL.md) — Facilitate a structured sprint retrospective — what went well, what didn't, and prioritized action items with owners and
+- [pm-skills-sql-queries](skills/pm-skills-sql-queries/SKILL.md) — Generate SQL queries from natural language descriptions. Supports BigQuery, PostgreSQL, MySQL, and other dialects. Reads
+- [pm-skills-stakeholder-map](skills/pm-skills-stakeholder-map/SKILL.md) — Build a stakeholder map using a power/interest grid, identify communication strategies per quadrant, and generate a comm
+- [pm-skills-summarize-interview](skills/pm-skills-summarize-interview/SKILL.md) — Summarize a customer interview transcript into a structured template with JTBD, satisfaction signals, and action items. 
+- [pnpm-pro](skills/pnpm-pro/SKILL.md) — Master pnpm: workspaces, content-addressable store, strict node_modules, catalogs, and monorepo workflows. Use when mana
+- [pocketbase-auth](skills/pocketbase-auth/SKILL.md) — Authentication with PocketBase — email/password, OAuth2, and token management — use when implementing login and user ses
+- [pocketbase-deploy](skills/pocketbase-deploy/SKILL.md) — Deploying PocketBase to production — hosting, TLS, backups, and updates — use when shipping a PocketBase app.
+- [pocketbase-hooks](skills/pocketbase-hooks/SKILL.md) — Extending PocketBase with hooks — validation, side effects, and custom routes in Go/JavaScript.
+- [pocketbase-migrations](skills/pocketbase-migrations/SKILL.md) — Schema migrations in PocketBase — generating, reviewing, and applying them safely across environments.
+- [pocketbase-pro](skills/pocketbase-pro/SKILL.md) — PocketBase backend mastery — collections, APIs, and self-hosted operations — use when building on PocketBase.
+- [pocketbase-realtime](skills/pocketbase-realtime/SKILL.md) — Realtime subscriptions with PocketBase — live updates, presence patterns, and scaling — use for collaborative or live UI
+- [podcast-distribution](skills/podcast-distribution/SKILL.md) — Distribute podcasts effectively — directories, RSS feeds, show notes SEO, clips, and cross-promotion.
+- [podcast-generation](skills/podcast-generation/SKILL.md) — Generate AI-powered podcast-style audio narratives using Azure OpenAI's GPT Realtime Mini model via WebSocket. Use when 
+- [podcast-marketer](skills/podcast-marketer/SKILL.md) — Market through podcasts — launching shows, guest booking, promotion, and measuring podcast ROI.
+- [pointer-trail-emitter](skills/pointer-trail-emitter/SKILL.md) — Build a cursor trail whose spacing stays constant at any hand speed, by emitting motes per unit of distance travelled ra
+- [poka-yoke](skills/poka-yoke/SKILL.md) — >-
+- [pol-probe](skills/pol-probe/SKILL.md) — Define a Proof of Life probe to test a risky hypothesis cheaply. Use when you need harsh truth before building real prod
+- [pol-probe-advisor](skills/pol-probe-advisor/SKILL.md) — Select the right Proof of Life (PoL) probe based on hypothesis, risk, and resources. Use this to match the validation me
+- [polars](skills/polars/SKILL.md) — Fast DataFrame library (Apache Arrow). Select, filter, group_by, joins, lazy evaluation, CSV/Parquet I/O, expression API
+- [policy-lookup](skills/policy-lookup/SKILL.md) — Find and explain company policies in plain language. Trigger with "what's our PTO policy", "can I work remotely from ano
+- [pollinations-guide](skills/pollinations-guide/SKILL.md) — Free, open AI APIs via Pollinations — text, image, and audio generation with minimal setup.
+- [polymer-science-basics](skills/polymer-science-basics/SKILL.md) — Polymer fundamentals — molecular weight, polymerization methods, thermal transitions, and mechanical behavior of plastic
+- [pomodoro-coach](skills/pomodoro-coach/SKILL.md) — Coach the Pomodoro Technique properly: interval design, task sizing, interruption handling, and adapting cycles to real 
+- [ponytail](skills/ponytail/SKILL.md) — >
+- [ponytail-audit](skills/ponytail-audit/SKILL.md) — >
+- [ponytail-debt](skills/ponytail-debt/SKILL.md) — >
+- [ponytail-gain](skills/ponytail-gain/SKILL.md) — >
+- [ponytail-help](skills/ponytail-help/SKILL.md) — >
+- [ponytail-review](skills/ponytail-review/SKILL.md) — >
+- [popup-cro](skills/popup-cro/SKILL.md) — When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. Also 
+- [popups](skills/popups/SKILL.md) — When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether one will h
+- [porters-five-forces](skills/porters-five-forces/SKILL.md) — Perform Porter's Five Forces analysis — competitive rivalry, supplier power, buyer power, threat of substitutes, and thr
+- [portfolio-builder](skills/portfolio-builder/SKILL.md) — Design and build a standout professional portfolio with case studies, project curation, and presentation.
+- [portfolio-case-study-writer](skills/portfolio-case-study-writer/SKILL.md) — Transform resume bullets into detailed portfolio case studies with context, action, and outcome. Use when the user menti
+- [positioning-ideas](skills/positioning-ideas/SKILL.md) — Brainstorm product positioning ideas differentiated from competitors. Identifies top competitors and generates positioni
+- [positioning-statement](skills/positioning-statement/SKILL.md) — Create a Geoffrey Moore-style positioning statement. Use when clarifying who you serve, what problem you solve, your cat
+- [positioning-workshop](skills/positioning-workshop/SKILL.md) — Run a positioning workshop that surfaces target customer, unmet need, category, benefits, and differentiation. Use when 
+- [post-training-grpo-rl-training](skills/post-training-grpo-rl-training/SKILL.md) — Expert guidance for GRPO/RL fine-tuning with TRL for reasoning and task-specific model training
+- [post-training-miles](skills/post-training-miles/SKILL.md) — Provides guidance for enterprise-grade RL training using miles, a production-ready fork of slime. Use when training larg
+- [post-training-openrlhf](skills/post-training-openrlhf/SKILL.md) — High-performance RLHF framework with Ray+vLLM acceleration. Use for PPO, GRPO, RLOO, DPO training of large models (7B-70
+- [post-training-simpo](skills/post-training-simpo/SKILL.md) — Simple Preference Optimization for LLM alignment. Reference-free alternative to DPO with better performance (+6.4 points
+- [post-training-slime](skills/post-training-slime/SKILL.md) — Provides guidance for LLM post-training with RL using slime, a Megatron+SGLang framework. Use when training GLM models, 
+- [post-training-torchforge](skills/post-training-torchforge/SKILL.md) — Provides guidance for PyTorch-native agentic RL using torchforge, Meta's library separating infra from algorithms. Use w
+- [post-training-trl-fine-tuning](skills/post-training-trl-fine-tuning/SKILL.md) — Fine-tune LLMs using reinforcement learning with TRL - SFT for instruction tuning, DPO for preference alignment, PPO/GRP
+- [post-training-verl](skills/post-training-verl/SKILL.md) — Provides guidance for training LLMs with reinforcement learning using verl (Volcano Engine RL). Use when implementing RL
+- [postcss-pro](skills/postcss-pro/SKILL.md) — Build CSS pipelines with PostCSS: autoprefixer, nesting, custom plugins, and integration with bundlers. Use when process
+- [postey](skills/postey/SKILL.md) — >
+- [postgres](skills/postgres/SKILL.md) — Execute read-only SQL queries against multiple PostgreSQL databases. Use when: (1) querying PostgreSQL databases, (2) ex
+- [postgres-best-practices](skills/postgres-best-practices/SKILL.md) — Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizin
+- [postgres-schema-design](skills/postgres-schema-design/SKILL.md) — Comprehensive PostgreSQL-specific table design reference covering data types, indexing, constraints, performance pattern
+- [postgresql](skills/postgresql/SKILL.md) — Design a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and
+- [postgresql-optimization](skills/postgresql-optimization/SKILL.md) — PostgreSQL database optimization workflow for query tuning, indexing strategies, performance analysis, and production da
+- [postmortem](skills/postmortem/SKILL.md) — /em:postmortem — Honest analysis of what went wrong. Use after a failed
+- [powershell-pro](skills/powershell-pro/SKILL.md) — Professional PowerShell: cmdlets, pipeline patterns, modules, remoting, and Windows automation. Use when writing, review
+- [powershell-windows](skills/powershell-windows/SKILL.md) — PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling.
+- [pptx](skills/pptx/SKILL.md) — Use this skill any time a .pptx file is involved in any way — as input, output, or both. This includes: creating slide d
+- [pptx-official](skills/pptx-official/SKILL.md) — Use this skill any time a .pptx file is involved in any way — as input, output, or both. This includes: creating slide d
+- [pptx-posters](skills/pptx-posters/SKILL.md) — Create professional research posters in LaTeX using beamerposter, tikzposter, or baposter. Support for conference presen
+- [pr](skills/pr/SKILL.md) — Use when writing a PR body.
+- [pr-specialist](skills/pr-specialist/SKILL.md) — Run public relations — media outreach, press releases, thought leadership, and crisis communications.
+- [prd-development](skills/prd-development/SKILL.md) — Build a structured PRD that connects problem, users, solution, and success criteria. Use when turning discovery notes in
+- [pre-mortem](skills/pre-mortem/SKILL.md) — Run a pre-mortem risk analysis on a PRD or launch plan. Categorizes risks as Tigers (real problems), Paper Tigers (overb
+- [premiere-pro-mcp](skills/premiere-pro-mcp/SKILL.md) — Install, verify, troubleshoot, and operate the Adobe Premiere Pro MCP server. Use when a user wants an agent to set up P
+- [premium-web-design](skills/premium-web-design/SKILL.md) — >
+- [presentation-deck](skills/presentation-deck/SKILL.md) — Structure a design presentation for a specific audience and decision. Use when presenting internally. For a portfolio na
+- [presentation-designer](skills/presentation-designer/SKILL.md) — Design compelling slide decks with narrative structure, visual clarity, and delivery-ready polish.
+- [presentation-skill](skills/presentation-skill/SKILL.md) — Build, edit, redesign, render, and verify content-led, structurally diverse, clean, editable, reproducible PowerPoint `.
+- [press-release](skills/press-release/SKILL.md) — Write an Amazon-style press release that defines customer value before building. Use when aligning stakeholders on a new
+- [pricing](skills/pricing/SKILL.md) — When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existi
+- [pricing-page](skills/pricing-page/SKILL.md) — Use when designing or rewriting a high-converting SaaS pricing page (structure, plan design, copywriting, SEO/AEO, FAQs,
+- [pricing-strategist](skills/pricing-strategist/SKILL.md) — Develop pricing strategy — research, models, packaging, testing, and communicating price changes.
+- [pricing-strategy](skills/pricing-strategy/SKILL.md) — When the user wants help with pricing decisions, packaging, or monetization strategy. Also use when the user mentions 'p
+- [print-designer](skills/print-designer/SKILL.md) — Design for print with color management, bleeds, paper selection, prepress, and production specs.
+- [printed-curtain-render](skills/printed-curtain-render/SKILL.md) — Generate a browser-based p5.js curtain simulation that weaves user-supplied PNG, JPEG, or WebP artwork and optional text
+- [prioritization-advisor](skills/prioritization-advisor/SKILL.md) — Choose a prioritization framework based on stage, team context, and stakeholder needs. Use when deciding between RICE, I
+- [prioritization-frameworks](skills/prioritization-frameworks/SKILL.md) — Reference guide to 9 prioritization frameworks with formulas, when-to-use guidance, and templates — RICE, ICE, Kano, MoS
+- [prioritize-assumptions](skills/prioritize-assumptions/SKILL.md) — Prioritize assumptions using an Impact × Risk matrix and suggest experiments for each. Use when triaging a list of assum
+- [prioritize-features](skills/prioritize-features/SKILL.md) — Prioritize a backlog of feature ideas based on impact, effort, risk, and strategic alignment with top 5 recommendations.
+- [prisma-expert](skills/prisma-expert/SKILL.md) — Prisma ORM expert for schema design, migrations, query optimization, relations modeling, and database operations. Use PR
+- [prisma-pro](skills/prisma-pro/SKILL.md) — Prisma ORM mastery — schema design, migrations, and query optimization — use when building with Prisma.
+- [prisma-pro-dev](skills/prisma-pro-dev/SKILL.md) — Prisma ORM guidance — schema design, migrations, query optimization, relations, and production operations.
+- [privacy-policy](skills/privacy-policy/SKILL.md) — Draft a detailed privacy policy covering data types, jurisdiction, GDPR and compliance considerations, and clauses needi
+- [privilege-escalation-methods](skills/privilege-escalation-methods/SKILL.md) — This skill should be used when the user asks to "escalate privileges", "get root access", "become administrator", "prive
+- [probe-sdk](skills/probe-sdk/SKILL.md) — Reference skill for Zoom Probe SDK. Use after routing to a preflight workflow when testing browser compatibility, media 
+- [problem-framing-canvas](skills/problem-framing-canvas/SKILL.md) — Guide teams through MITRE's Problem Framing Canvas. Use when you need a clearer problem statement before jumping to solu
+- [problem-statement](skills/problem-statement/SKILL.md) — Write a user-centered problem statement with who is blocked, what they are trying to do, why it matters, and how it feel
+- [procedural-fish-render](skills/procedural-fish-render/SKILL.md) — Clone or update https://github.com/vibe-motion/procedural-fish and render procedural-fish animation to a video using the
+- [process-doc](skills/process-doc/SKILL.md) — Document a business process — flowcharts, RACI, and SOPs. Use when formalizing a process that lives in someone's head, b
+- [process-optimization](skills/process-optimization/SKILL.md) — Analyze and improve business processes. Trigger with "this process is slow", "how can we improve", "streamline this work
+- [product-analytics-guide](skills/product-analytics-guide/SKILL.md) — Implement product analytics — event tracking, funnels, retention, experimentation, and data-informed decisions.
+- [product-board](skills/product-board/SKILL.md) — >-
+- [product-brainstorm](skills/product-brainstorm/SKILL.md) — Brainstorm a product idea, problem space, or strategic question with a sharp thinking partner
+- [product-brainstorming](skills/product-brainstorming/SKILL.md) — Brainstorm product ideas, explore problem spaces, and challenge assumptions as a thinking partner. Use when exploring a 
+- [product-capability](skills/product-capability/SKILL.md) — Translate PRD intent, roadmap asks, or product discussions into an implementation-ready capability plan that exposes con
+- [product-decision-agent](skills/product-decision-agent/SKILL.md) — 中文产品决策 Agent。用于中国大陆互联网产品、运营、增长、商业化、数据、项目推进和组织协作场景：产品规划、需求分析、PRD、需求优先级、排期、版本规划、Roadmap、MVP、灰度、上线、迭代、增长停滞、拉新、投放、渠道、裂变、CAC、
+- [product-launch-motion](skills/product-launch-motion/SKILL.md) — Use when asked to make a launch video, product film, motion design piece, UI motion reel, Dribbble-style UI animation or
+- [product-lens](skills/product-lens/SKILL.md) — Use this skill to validate the "why" before building, run product diagnostics, and pressure-test product direction befor
+- [product-management-competitive-brief](skills/product-management-competitive-brief/SKILL.md) — Create a competitive analysis brief for one or more competitors or a feature area. Use when informing product strategy o
+- [product-manager-skills](skills/product-manager-skills/SKILL.md) — PM skill for Claude Code, Codex, Cursor, and Windsurf. Diagnoses SaaS metrics, critiques PRDs, plans roadmaps, runs disc
+- [product-manager-skills-jobs-to-be-done](skills/product-manager-skills-jobs-to-be-done/SKILL.md) — Uncover customer jobs, pains, and gains in a structured JTBD format. Use when clarifying unmet needs, repositioning a pr
+- [product-manager-toolkit](skills/product-manager-toolkit/SKILL.md) — Comprehensive toolkit for product managers including RICE prioritization, customer interview analysis, PRD templates, di
+- [product-marketer](skills/product-marketer/SKILL.md) — Do product marketing — positioning, messaging, launches, sales enablement, and competitive intelligence.
+- [product-marketing](skills/product-marketing/SKILL.md) — When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what b
+- [product-name](skills/product-name/SKILL.md) — Brainstorm 5 unique, memorable product names with rationale aligned to brand values and target audience. Use when naming
+- [product-proof-saas](skills/product-proof-saas/SKILL.md) — Create or redesign SaaS and AI product landing pages where a real workflow, interface, or deterministic demo is the cent
+- [product-strategist](skills/product-strategist/SKILL.md) — Strategic product leadership toolkit for Head of Product including OKR cascade generation, market analysis, vision setti
+- [product-strategy](skills/product-strategy/SKILL.md) — Create a comprehensive product strategy using the 9-section Product Strategy Canvas — vision, segments, costs, value pro
+- [product-strategy-session](skills/product-strategy-session/SKILL.md) — Run an end-to-end product strategy session across positioning, discovery, and roadmap planning. Use when a team needs va
+- [product-vision](skills/product-vision/SKILL.md) — Brainstorm an inspiring, achievable, and emotional product vision that motivates teams and aligns stakeholders. Use when
+- [production-audit](skills/production-audit/SKILL.md) — Local-evidence production readiness audit for shipped apps, pre-launch reviews, post-merge checks, and "what breaks in p
+- [production-code-audit](skills/production-code-audit/SKILL.md) — Autonomously deep-scan entire codebase line-by-line, understand architecture and patterns, then systematically transform
+- [productivity-start](skills/productivity-start/SKILL.md) — Initialize the productivity system and open the dashboard. Use when setting up the plugin for the first time, bootstrapp
+- [professional-communication](skills/professional-communication/SKILL.md) — Guide technical communication for software developers. Covers email structure, team messaging etiquette, meeting agendas
+- [programmatic-seo](skills/programmatic-seo/SKILL.md) — When the user wants to create SEO-driven pages at scale using templates and data. Also use when the user mentions "progr
+- [progressive-blur](skills/progressive-blur/SKILL.md) — Create a layered CSS progressive blur (top or bottom) using multiple backdrop-filter masks for depth and softness. Use w
+- [progressive-hint-ladder](skills/progressive-hint-ladder/SKILL.md) — Provide graduated assistance from abstract conceptual nudge to concrete procedural step, with reflection required before
+- [progressive-web-app](skills/progressive-web-app/SKILL.md) — Build Progressive Web Apps (PWAs) with offline support, installability, and caching strategies. Trigger whenever the use
+- [projects](skills/projects/SKILL.md) — List, switch, and configure Railway projects. Use when user wants to list all projects, switch projects, rename a projec
+- [prometheus-configuration](skills/prometheus-configuration/SKILL.md) — Complete guide to Prometheus setup, metric collection, scrape configuration, and recording rules.
+- [prometheus-pro](skills/prometheus-pro/SKILL.md) — Prometheus guidance — metrics design, PromQL, alerting rules, exporters, recording rules, and operations.
+- [promo-storyboard](skills/promo-storyboard/SKILL.md) — 宣传片逐镜头分镜脚本。根据创意简报生成每个 Shot 的 7 维画面描述和详细 HyperFrames 提示词，是整条视频质量的关键。当用户确认 brief 后自动进入。
+- [promotion-case-builder](skills/promotion-case-builder/SKILL.md) — Assemble a promotion packet with scope evidence, stakeholder support, and level-criteria mapping.
+- [prompt-caching](skills/prompt-caching/SKILL.md) — Caching strategies for LLM prompts including Anthropic prompt caching, response caching, and CAG (Cache Augmented Genera
+- [prompt-engineer](skills/prompt-engineer/SKILL.md) — Act as a dedicated prompt engineer — audit existing prompts, diagnose failure modes, rewrite for reliability, and build 
+- [prompt-engineering](skills/prompt-engineering/SKILL.md) — Craft effective prompts — instruction design, few-shot examples, structured outputs, chain-of-thought, and iterative pro
+- [prompt-engineering-dspy](skills/prompt-engineering-dspy/SKILL.md) — Build complex AI systems with declarative programming, optimize prompts automatically, create modular RAG systems and ag
+- [prompt-engineering-guidance](skills/prompt-engineering-guidance/SKILL.md) — Team-level guidance for prompt engineering — standards, review processes, prompt libraries, versioning, and rollout prac
+- [prompt-engineering-instructor](skills/prompt-engineering-instructor/SKILL.md) — Extract structured data from LLM responses with Pydantic validation, retry failed extractions automatically, parse compl
+- [prompt-engineering-outlines](skills/prompt-engineering-outlines/SKILL.md) — Guarantee valid JSON/XML/code structure during generation, use Pydantic models for type-safe outputs, support local mode
+- [prompt-engineering-patterns](skills/prompt-engineering-patterns/SKILL.md) — Master advanced prompt engineering techniques to maximize LLM performance, reliability, and controllability.
+- [prompt-injection-defense](skills/prompt-injection-defense/SKILL.md) — Defend LLM systems against prompt injection — attack taxonomy, input handling, output validation, and layered mitigation
+- [prompt-library](skills/prompt-library/SKILL.md) — Curated collection of high-quality prompts for various use cases. Includes role-based prompts, task-specific templates, 
+- [prompt-optimizer](skills/prompt-optimizer/SKILL.md) — >-
+- [prompt-to-design](skills/prompt-to-design/SKILL.md) — Convert text briefs and ideas into structured design concepts with direction, specs, and production plans.
+- [prompt-to-ui-workflows](skills/prompt-to-ui-workflows/SKILL.md) — Take AI-generated UI into production: code review, hardening, accessibility, performance, and design-system integration.
+- [property-based-testing](skills/property-based-testing/SKILL.md) — Writes, reviews, and debugs property-based tests — Hypothesis, fast-check, proptest, jqwik, rapid, and Echidna or Medusa
+- [proposal-builder](skills/proposal-builder/SKILL.md) — >
+- [proposal-figures](skills/proposal-figures/SKILL.md) — Designing grant proposal figures — conceptual models, preliminary-data displays, and schematics that sell the science.
+- [protein-structure-prediction](skills/protein-structure-prediction/SKILL.md) — Predicting protein structures with AlphaFold/ESMFold — setup, confidence assessment, and honest interpretation.
+- [proteomics-pro](skills/proteomics-pro/SKILL.md) — Mass-spectrometry proteomics — experimental design, data processing, quantification, and functional interpretation.
+- [proto-persona](skills/proto-persona/SKILL.md) — Create a proto-persona from current research, market signals, and team knowledge. Use when you need a working customer p
+- [protocol-versioning](skills/protocol-versioning/SKILL.md) — Version-controlled lab protocols — writing, reviewing, versioning, and change control for SOPs.
+- [protocolsio-integration](skills/protocolsio-integration/SKILL.md) — Integration with protocols.io API for managing scientific protocols. This skill should be used when working with protoco
+- [prototype](skills/prototype/SKILL.md) — Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip 
+- [prototype-strategy](skills/prototype-strategy/SKILL.md) — Choose prototype fidelity and method to match the design question and the decision at stake. Use before building a proto
+- [prototype-uxui](skills/prototype-uxui/SKILL.md) — Move an idea up the fidelity ladder (content-first → wireframe → low-fi → high-fi → code) with a validation plan at each
+- [provider-actions](skills/provider-actions/SKILL.md) — Implement Terraform Provider actions using the Plugin Framework. Use when developing imperative operations that execute 
+- [provider-resources](skills/provider-resources/SKILL.md) — >-
+- [provider-test-patterns](skills/provider-test-patterns/SKILL.md) — >-
+- [psychometrics](skills/psychometrics/SKILL.md) — Psychological measurement — scale construction, factor analysis, IRT, and evaluating reliability and validity.
+- [psychotherapy-outcomes](skills/psychotherapy-outcomes/SKILL.md) — Measuring psychotherapy effectiveness — outcome instruments, reliable change, and benchmarking clinical significance.
+- [pubchem-database](skills/pubchem-database/SKILL.md) — Query PubChem via PUG-REST API/PubChemPy (110M+ compounds). Search by name/CID/SMILES, retrieve properties, similarity/s
+- [publication-figures](skills/publication-figures/SKILL.md) — Designing publication-quality scientific figures — layout, typography, data-ink, and journal-ready export.
+- [pubmed-database](skills/pubmed-database/SKILL.md) — Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, citation management.
+- [pudu-task-telemetry](skills/pudu-task-telemetry/SKILL.md) — Measure local AI task latency, token usage, errors and verified outcomes using Pudu AI hardware evidence and installed O
+- [pufferlib](skills/pufferlib/SKILL.md) — This skill should be used when working with reinforcement learning tasks including high-performance RL training, custom 
+- [pulse](skills/pulse/SKILL.md) — Multi-source recency research skill that takes the pulse of any topic
+- [puppeteer-pro](skills/puppeteer-pro/SKILL.md) — Browser automation with Puppeteer — Chrome DevTools Protocol control, scraping, and PDF generation — use for scripted Ch
+- [purple-team](skills/purple-team/SKILL.md) — Run collaborative purple-team exercises where offense and defense work together to validate and improve detection covera
+- [push-notification-strategist](skills/push-notification-strategist/SKILL.md) — Design push notification strategy — opt-in flows, segmentation, timing, personalization, and retention-driving messaging
+- [push-notifications-pro](skills/push-notifications-pro/SKILL.md) — Engineer push notification systems — architecture, delivery, personalization, and cross-platform best practices.
+- [pwa-craftsman](skills/pwa-craftsman/SKILL.md) — Build excellent Progressive Web Apps: manifests, service workers, offline strategy, installability, and app-like UX. Use
+- [pwa-patterns](skills/pwa-patterns/SKILL.md) — Build Progressive Web Apps: manifests, service workers, offline strategies, installability, and push. Use for app-like w
+- [pydantic-ai](skills/pydantic-ai/SKILL.md) — Build type-safe AI agents with typed agent frameworks — structured outputs via data models, dependency injection, tool v
+- [pydantic-models-py](skills/pydantic-models-py/SKILL.md) — Create Pydantic models following the multi-model pattern with Base, Create, Update, Response, and InDB variants. Use whe
+- [pydeseq2](skills/pydeseq2/SKILL.md) — Differential gene expression analysis (Python DESeq2). Identify DE genes from bulk RNA-seq counts, Wald tests, FDR corre
+- [pydicom](skills/pydicom/SKILL.md) — Python library for working with DICOM (Digital Imaging and Communications in Medicine) files. Use this skill when readin
+- [pyhealth](skills/pyhealth/SKILL.md) — Comprehensive healthcare AI toolkit for developing, testing, and deploying machine learning models with clinical data. T
+- [pylabrobot](skills/pylabrobot/SKILL.md) — Laboratory automation toolkit for controlling liquid handlers, plate readers, pumps, heater shakers, incubators, centrif
+- [pymatgen](skills/pymatgen/SKILL.md) — Materials science toolkit. Crystal structures (CIF, POSCAR), phase diagrams, band structure, DOS, Materials Project inte
+- [pymc](skills/pymc/SKILL.md) — Bayesian modeling with PyMC. Build hierarchical models, MCMC (NUTS), variational inference, LOO/WAIC comparison, posteri
+- [pymoo](skills/pymoo/SKILL.md) — Multi-objective optimization framework. NSGA-II, NSGA-III, MOEA/D, Pareto fronts, constraint handling, benchmarks (ZDT, 
+- [pyopenms](skills/pyopenms/SKILL.md) — Python interface to OpenMS for mass spectrometry data analysis. Use for LC-MS/MS proteomics and metabolomics workflows i
+- [pysam](skills/pysam/SKILL.md) — Genomic file toolkit. Read/write SAM/BAM/CRAM alignments, VCF/BCF variants, FASTA/FASTQ sequences, extract regions, calc
+- [pytdc](skills/pytdc/SKILL.md) — Therapeutics Data Commons. AI-ready drug discovery datasets (ADME, toxicity, DTI), benchmarks, scaffold splits, molecula
+- [pytest-skill](skills/pytest-skill/SKILL.md) — >
+- [python-patterns](skills/python-patterns/SKILL.md) — Python development principles and decision-making. Framework selection, async patterns, type hints, project structure. T
+- [python-pro](skills/python-pro/SKILL.md) — Idiomatic Python: project layout, packaging, type hints, testing, async, and performance. Use when writing, reviewing, o
+- [python-testing-patterns](skills/python-testing-patterns/SKILL.md) — Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing
+- [pytorch-lightning](skills/pytorch-lightning/SKILL.md) — Deep learning framework (PyTorch Lightning). Organize PyTorch code into LightningModules, configure Trainers for multi-G
+- [pytorch-pro](skills/pytorch-pro/SKILL.md) — PyTorch guidance — tensors, autograd, training loops, DataLoader, distributed training, and production inference.
+- [qa](skills/qa/SKILL.md) — End-to-end QA entry: \"test this feature fully\" orchestrates requirements, strategy, cases, review, execution, bugs, re
+- [qa-test-planner](skills/qa-test-planner/SKILL.md) — Plan software testing systematically — test strategy, risk-based prioritization, test case design, automation decisions,
+- [qikly](skills/qikly/SKILL.md) — Write tests that can actually fail, by withholding the acceptance criteria from the agent that writes the code. Use when
+- [qiskit](skills/qiskit/SKILL.md) — Comprehensive quantum computing toolkit for building, optimizing, and executing quantum circuits. Use when working with 
+- [qms-audit-expert](skills/qms-audit-expert/SKILL.md) — Senior QMS Audit Expert for internal and external quality management system auditing. Provides ISO 13485 audit expertise
+- [qr-code-pro](skills/qr-code-pro/SKILL.md) — Generate and customize QR codes with error correction, styling, and scan-reliability best practices.
+- [qual-quant-triangulation](skills/qual-quant-triangulation/SKILL.md) — Reconcile what the numbers say with what users say, and design the study that settles it rather than restates it. Use wh
+- [qualitative-analysis](skills/qualitative-analysis/SKILL.md) — Analyze qualitative data rigorously — coding, thematic analysis, grounded theory, and trustworthy interpretation. Use wh
+- [quality-documentation-manager](skills/quality-documentation-manager/SKILL.md) — Senior Quality Documentation Manager for comprehensive documentation control and regulatory document review. Provides do
+- [quality-manager-qmr](skills/quality-manager-qmr/SKILL.md) — Senior Quality Manager Responsible Person (QMR) for HealthTech and MedTech companies. Provides overall quality system re
+- [quality-manager-qms-iso13485](skills/quality-manager-qms-iso13485/SKILL.md) — ISO 13485 Quality Management System specialist for medical device companies. Provides QMS implementation, maintenance, p
+- [quantization](skills/quantization/SKILL.md) — Quantize models for efficient inference — precision formats, calibration, accuracy validation, and hardware consideratio
+- [query](skills/query/SKILL.md) — >
+- [qutip](skills/qutip/SKILL.md) — Quantum mechanics simulations and analysis using QuTiP (Quantum Toolbox in Python). Use when working with quantum system
+- [qwen-coder](skills/qwen-coder/SKILL.md) — Build with Qwen's code models — strong open code generation, completion, and agentic coding capabilities.
+- [qwen-guide](skills/qwen-guide/SKILL.md) — Build with Alibaba's Qwen models — strong open-weight multilingual models from small to frontier scale.
+- [r-pro](skills/r-pro/SKILL.md) — Professional R: tidyverse workflows, vectorization, packaging, R Markdown reporting, and Shiny apps. Use when writing, r
+- [rabbitmq-pro](skills/rabbitmq-pro/SKILL.md) — RabbitMQ guidance — exchanges, queues, routing, acknowledgments, dead-lettering, clustering, and operations.
+- [radio-astronomy-basics](skills/radio-astronomy-basics/SKILL.md) — Radio astronomy fundamentals — interferometry concepts, spectral lines (HI, CO), calibration, and imaging basics.
+- [raffle-winner-picker](skills/raffle-winner-picker/SKILL.md) — Picks random winners from lists, spreadsheets, or Google Sheets for giveaways, raffles, and contests. Ensures fair, unbi
+- [rag-chroma](skills/rag-chroma/SKILL.md) — Open-source embedding database for AI applications. Store embeddings and metadata, perform vector and full-text search, 
+- [rag-engineer](skills/rag-engineer/SKILL.md) — Engineer retrieval-augmented generation systems — chunking, embeddings, hybrid retrieval, reranking, and grounded genera
+- [rag-faiss](skills/rag-faiss/SKILL.md) — Facebook's library for efficient similarity search and clustering of dense vectors. Supports billions of vectors, GPU ac
+- [rag-implementation](skills/rag-implementation/SKILL.md) — Retrieval-Augmented Generation patterns including chunking, embeddings, vector stores, and retrieval optimization Use wh
+- [rag-pinecone](skills/rag-pinecone/SKILL.md) — Managed vector database for production AI applications. Fully managed, auto-scaling, with hybrid search (dense + sparse)
+- [rag-pro](skills/rag-pro/SKILL.md) — RAG guidance — chunking, retrieval tuning, hybrid search, reranking, citations, evaluation, and production RAG.
+- [rag-qdrant](skills/rag-qdrant/SKILL.md) — High-performance vector similarity search engine for RAG and semantic search. Use when building production RAG systems r
+- [rag-sentence-transformers](skills/rag-sentence-transformers/SKILL.md) — Framework for state-of-the-art sentence, text, and image embeddings. Provides 5000+ pre-trained models for semantic simi
+- [rails-conventions](skills/rails-conventions/SKILL.md) — Build, debug, and review Rails applications using version-matched framework APIs and local conventions. Use for Rails 8,
+- [rails-pro](skills/rails-pro/SKILL.md) — Ruby on Rails guidance — MVC conventions, ActiveRecord mastery, Hotwire, background jobs, and production ops.
+- [rails-upgrade](skills/rails-upgrade/SKILL.md) — Analyze Rails application upgrade path. Checks current version, finds latest release, fetches upgrade notes and diffs, t
+- [railway-docs](skills/railway-docs/SKILL.md) — Fetch up-to-date Railway documentation to answer questions accurately. Use when user asks about Railway features, how Ra
+- [raycast-pro](skills/raycast-pro/SKILL.md) — Master Raycast on macOS: commands, extensions, AI, clipboard history, window management, and custom scripts. Use when tu
+- [rbac-designer](skills/rbac-designer/SKILL.md) — Design role-based access control — role engineering, permission modeling, hierarchies, and governance.
+- [rdkit](skills/rdkit/SKILL.md) — Cheminformatics toolkit for fine-grained molecular control. SMILES/SDF parsing, descriptors (MW, LogP, TPSA), fingerprin
+- [reach](skills/reach/SKILL.md) — Hostinger Reach (Email Marketing) API for contact management, segmentation, contact groups, and profile management. Use 
+- [react-best-practices](skills/react-best-practices/SKILL.md) — Idiomatic React: component design, hooks discipline, state placement, rendering performance, and modern patterns. Use wh
+- [react-component-performance](skills/react-component-performance/SKILL.md) — Diagnose slow React components and suggest targeted performance fixes.
+- [react-dev](skills/react-dev/SKILL.md) — This skill should be used when building React components with TypeScript, typing hooks, handling events, or when React T
+- [react-flow-node-ts](skills/react-flow-node-ts/SKILL.md) — Create React Flow node components with TypeScript types, handles, and Zustand integration. Use when building custom node
+- [react-hook-form-pro](skills/react-hook-form-pro/SKILL.md) — Build performant React forms with React Hook Form: validation, controlled inputs, dynamic fields, and error UX. Use when
+- [react-native](skills/react-native/SKILL.md) — Zoom Meeting SDK for React Native. Use when embedding Zoom meetings in React Native iOS/Android apps with @zoom/meetings
+- [react-native-architecture](skills/react-native-architecture/SKILL.md) — Production-ready patterns for React Native development with Expo, including navigation, state management, native modules
+- [react-native-best-practices](skills/react-native-best-practices/SKILL.md) — Provides React Native performance optimization guidelines for FPS, TTI, bundle size, memory leaks, re-renders, and anima
+- [react-pattern](skills/react-pattern/SKILL.md) — Build agents that interleave reasoning and acting — the ReAct loop of thought, action, and observation.
+- [react-performance](skills/react-performance/SKILL.md) — React and Next.js performance optimization patterns adapted from Vercel Engineering's React Best Practices (https://gith
+- [react-pro](skills/react-pro/SKILL.md) — Write professional React: hooks discipline, composition, performance, error boundaries, and modern patterns. Use for any
+- [react-query-pro](skills/react-query-pro/SKILL.md) — Manage server state with TanStack Query: queries, mutations, caching, invalidation, optimistic updates, and pagination. 
+- [react-state-management](skills/react-state-management/SKILL.md) — Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global sta
+- [react-ui-patterns](skills/react-ui-patterns/SKILL.md) — Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, handlin
+- [react-useeffect](skills/react-useeffect/SKILL.md) — React useEffect best practices from official docs. Use when writing/reviewing useEffect, useState for derived values, da
+- [reactivate](skills/reactivate/SKILL.md) — Wins back customers who have quietly stopped buying — finds the ones whose gap has stretched past their own normal rhyth
+- [reactome-database](skills/reactome-database/SKILL.md) — Query Reactome REST API for pathway analysis, enrichment, gene-pathway mapping, disease pathways, molecular interactions
+- [read-file](skills/read-file/SKILL.md) — >
+- [read-memories](skills/read-memories/SKILL.md) — >
+- [readable-measure](skills/readable-measure/SKILL.md) — Set line length and measure for comfortable reading across type sizes and breakpoints. Use when tuning body text. Covers
+- [readwise-pro](skills/readwise-pro/SKILL.md) — Master Readwise: highlight capture, spaced-repetition review, and exporting knowledge into your notes. Use when you read
+- [rebuttal-writing](skills/rebuttal-writing/SKILL.md) — Writing effective rebuttals to peer review — point-by-point responses, tone, new analyses, and knowing when to concede.
+- [receiving-code-review](skills/receiving-code-review/SKILL.md) — Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or techni
+- [recoil-pro](skills/recoil-pro/SKILL.md) — Manage React state with Recoil: atoms, selectors, async selectors, and atom families/effects. Use when maintaining Recoi
+- [recommendation-canvas](skills/recommendation-canvas/SKILL.md) — Evaluate an AI product idea across outcomes, hypotheses, risks, and positioning. Use when deciding whether an AI solutio
+- [reconciliation](skills/reconciliation/SKILL.md) — Reconcile accounts by comparing GL balances to subledgers, bank statements, or third-party data. Use when performing ban
+- [recruiting-pipeline](skills/recruiting-pipeline/SKILL.md) — Track and manage recruiting pipeline stages. Trigger with "recruiting update", "candidate pipeline", "how many candidate
+- [recursive-decomposition](skills/recursive-decomposition/SKILL.md) — Decompose dense codebase-wide, multi-document, PDF, and aggregation work even when the input fits the context window, fo
+- [red-team-tactics](skills/red-team-tactics/SKILL.md) — Red team tactics principles based on MITRE ATT&CK. Attack phases, detection evasion, reporting.
+- [red-team-tools](skills/red-team-tools/SKILL.md) — This skill should be used when the user asks to "follow red team methodology", "perform bug bounty hunting", "automate r
+- [red-teamer](skills/red-teamer/SKILL.md) — Plan and execute authorized red-team operations that emulate real adversaries to test detection and response, with stric
+- [red-teaming-llms](skills/red-teaming-llms/SKILL.md) — Red-team LLM systems methodically — scoping, adversarial test design, vulnerability classification, and remediation trac
+- [rederive](skills/rederive/SKILL.md) — Teaches a codebase by making the user re-derive its design decisions from first principles through Socratic questions, i
+- [redesign](skills/redesign/SKILL.md) — Upgrade an existing website or app to premium quality without breaking functionality — audit the current design, identif
+- [redesign-screen](skills/redesign-screen/SKILL.md) — Redesign any screen from patterns real apps ship. Share a screenshot, your code or a design file, and the skill finds ho
+- [redis-core](skills/redis-core/SKILL.md) — Core Redis modeling guidance — choose the right data structure (String, Hash, List, Set, Sorted Set, JSON, Stream, Vecto
+- [redis-pro](skills/redis-pro/SKILL.md) — Redis data structures, caching strategies, and production operations — use when adding caching, queues, or rate limiting
+- [redis-pro-dev](skills/redis-pro-dev/SKILL.md) — Redis guidance — data structures, caching patterns, pub/sub, streams, transactions, and production operations.
+- [reducing-entropy](skills/reducing-entropy/SKILL.md) — Manual-only skill for minimizing total codebase size. Only activate when explicitly requested by user. Measures success 
+- [redux-pro](skills/redux-pro/SKILL.md) — Manage complex state with Redux Toolkit: slices, thunks, RTK Query, selectors, and DevTools. Use for large apps needing 
+- [reel-skills-ascii-art](skills/reel-skills-ascii-art/SKILL.md) — ASCII art look for vertical (9:16) video. The frame converted to characters by brightness, one glyph per cell, light on 
+- [reel-skills-audio-viz](skills/reel-skills-audio-viz/SKILL.md) — Audio visualiser look for vertical (9:16) video. Radial spectrum bars around a centre disc, a mirrored waveform and a be
+- [reel-skills-aurora-glass](skills/reel-skills-aurora-glass/SKILL.md) — Aurora & glass look for vertical (9:16) video. Huge blurred colour fields with frosted cards that blur what is behind th
+- [reel-skills-bar-race](skills/reel-skills-bar-race/SKILL.md) — Bar chart race look for vertical (9:16) video. Bars overtake each other step by step while the year ticks as a huge ghos
+- [reel-skills-bauhaus-beat](skills/reel-skills-bauhaus-beat/SKILL.md) — Bauhaus beat look for vertical (9:16) video. Circle, triangle and square in primaries on a strict grid; the beat counter
+- [reel-skills-billboard-2-5d](skills/reel-skills-billboard-2-5d/SKILL.md) — 2.5D billboards look for vertical (9:16) video. Flat 2D sprites standing in a real 3D world; the camera moves and layers
+- [reel-skills-blueprint](skills/reel-skills-blueprint/SKILL.md) — Blueprint look for vertical (9:16) video. Cyanotype blue, white drafting lines, dimension arrows, centre lines and a tit
+- [reel-skills-boil-line](skills/reel-skills-boil-line/SKILL.md) — Boiling line look for vertical (9:16) video. Hand-drawn outlines that wobble every frame over flat colour that sits slig
+- [reel-skills-cartoon-3d](skills/reel-skills-cartoon-3d/SKILL.md) — Toon 3D look for vertical (9:16) video. Cel-shaded 3D with a hard terminator, ink outline, rim light and chibi proportio
+- [reel-skills-cartoon-explainer](skills/reel-skills-cartoon-explainer/SKILL.md) — Cartoon explainer look for vertical (9:16) video. Thick black outlines, a face on the subject, bouncy sky, speech bubble
+- [reel-skills-case-file-moody](skills/reel-skills-case-file-moody/SKILL.md) — Moody case file look for vertical (9:16) video. Low-key light, one hard beam, fog, a desaturated grade and evidence-boar
+- [reel-skills-chalkboard](skills/reel-skills-chalkboard/SKILL.md) — Chalkboard look for vertical (9:16) video. White chalk with a dusty edge on a dark green board, smudges and handwriting.
+- [reel-skills-choose-style](skills/reel-skills-choose-style/SKILL.md) — Pick a video look from the reel-skills catalogue. Use when the user wants a vertical video but has not chosen a style, a
+- [reel-skills-city-night-glow](skills/reel-skills-city-night-glow/SKILL.md) — City night glow look for vertical (9:16) video. Dark towers with lit windows, a halo bloom, one bright trail climbing in
+- [reel-skills-claymation](skills/reel-skills-claymation/SKILL.md) — Claymation look for vertical (9:16) video. Lumpy matte plasticine, fingerprint bumps, warm soft light, slightly crooked 
+- [reel-skills-code-live-split](skills/reel-skills-code-live-split/SKILL.md) — Code live split look for vertical (9:16) video. The result renders on top while the code that makes it types out underne
+- [reel-skills-collage-annotated](skills/reel-skills-collage-annotated/SKILL.md) — Annotated collage look for vertical (9:16) video. Vintage paper cut-outs, each moving part boxed like an object detector
+- [reel-skills-crt-matrix](skills/reel-skills-crt-matrix/SKILL.md) — CRT matrix green look for vertical (9:16) video. Digital rain behind, the subject built of bright characters, phosphor g
+- [reel-skills-cut-paper](skills/reel-skills-cut-paper/SKILL.md) — Cut paper look for vertical (9:16) video. Every shape is a sheet of paper with a hard drop shadow, torn edges and visibl
+- [reel-skills-cutaway-xray](skills/reel-skills-cutaway-xray/SKILL.md) — Cutaway / X-ray look for vertical (9:16) video. The hull is sliced open to show tanks and the engine, with glowing inner
+- [reel-skills-cyber-hud](skills/reel-skills-cyber-hud/SKILL.md) — Cyber HUD look for vertical (9:16) video. Neon wireframe subject, target-lock brackets, radar sweep, one large readout, 
+- [reel-skills-data-3d](skills/reel-skills-data-3d/SKILL.md) — Data in 3D look for vertical (9:16) video. Extruded bars or stacks in perspective with a slow camera drift. Good for: Co
+- [reel-skills-dot-matrix-art](skills/reel-skills-dot-matrix-art/SKILL.md) — Dot-matrix art look for vertical (9:16) video. A painting drawn into a grid of round LED dots on black, brightness mappe
+- [reel-skills-failure-log](skills/reel-skills-failure-log/SKILL.md) — Known failures when building and rendering code-driven vertical video, each with symptom, cause and fix. Read when a ren
+- [reel-skills-flat-vector](skills/reel-skills-flat-vector/SKILL.md) — Flat vector look for vertical (9:16) video. Solid colour blocks, no outlines, geometric shapes only. Good for: The safe 
+- [reel-skills-game-story-shorts](skills/reel-skills-game-story-shorts/SKILL.md) — Voxel game shorts look for vertical (9:16) video. Voxel world of cubes with per-block colour noise and chunky outlined H
+- [reel-skills-glitch-cut](skills/reel-skills-glitch-cut/SKILL.md) — Glitch cut look for vertical (9:16) video. RGB channel split, horizontal slice displacement and block corruption on a ha
+- [reel-skills-glossy-space](skills/reel-skills-glossy-space/SKILL.md) — Glossy space look for vertical (9:16) video. Chrome and pearl planets, a glass ring and a glossy toy-like subject on a d
+- [reel-skills-glow-particles](skills/reel-skills-glow-particles/SKILL.md) — Glow particles look for vertical (9:16) video. Thousands of additive points that form the subject, with a spiral tail an
+- [reel-skills-hero-object-doc](skills/reel-skills-hero-object-doc/SKILL.md) — Hero object (documentary) look for vertical (9:16) video. One calm object on a pale seamless background with hairline ca
+- [reel-skills-host-corner](skills/reel-skills-host-corner/SKILL.md) — A small mascot or host character in the corner of the frame that idles, reacts and talks, layered over any style pack. U
+- [reel-skills-house-rules](skills/reel-skills-house-rules/SKILL.md) — Baseline rules for any vertical short video (Reels, Shorts, TikTok): format, safe area, captions, audio level, determini
+- [reel-skills-ink-zine](skills/reel-skills-ink-zine/SKILL.md) — Ink zine (riso) look for vertical (9:16) video. Three inks printed one after another on cream paper, slightly off regist
+- [reel-skills-isometric-2-5d](skills/reel-skills-isometric-2-5d/SKILL.md) — Isometric 2.5D look for vertical (9:16) video. A tiny world on a floating slab, 30-degree projection, no vanishing point
+- [reel-skills-kinetic-black](skills/reel-skills-kinetic-black/SKILL.md) — Kinetic type on black look for vertical (9:16) video. Black canvas, huge type that lands word by word with the voice, on
+- [reel-skills-kinetic-quote](skills/reel-skills-kinetic-quote/SKILL.md) — Kinetic quote look for vertical (9:16) video. A short quote set huge, one word in colour, a lower third with name and ro
+- [reel-skills-landing-replay](skills/reel-skills-landing-replay/SKILL.md) — Event replay look for vertical (9:16) video. A low-detail 3D reconstruction: the path as a dotted line, ghost positions 
+- [reel-skills-lego-brick](skills/reel-skills-lego-brick/SKILL.md) — Brick toy look for vertical (9:16) video. Everything built from studded bricks and plates, glossy plastic, on a baseplat
+- [reel-skills-liminal-horror](skills/reel-skills-liminal-horror/SKILL.md) — Liminal space look for vertical (9:16) video. An empty, over-lit corridor with a vanishing point and wrong-coloured carp
+- [reel-skills-line-graph](skills/reel-skills-line-graph/SKILL.md) — Line graph look for vertical (9:16) video. One line draws itself across a chart, event dots get callouts, the headline n
+- [reel-skills-liquid-motion](skills/reel-skills-liquid-motion/SKILL.md) — Liquid motion look for vertical (9:16) video. Iridescent blobs and a ribbon with glossy reflections and slow gradients. 
+- [reel-skills-logo-reveal](skills/reel-skills-logo-reveal/SKILL.md) — Logo reveal look for vertical (9:16) video. Mark and wordmark come out of darkness with a light sweep, ring burst and ha
+- [reel-skills-low-poly-city](skills/reel-skills-low-poly-city/SKILL.md) — Low-poly city look for vertical (9:16) video. Faceted towers in a few flat colours, thick fog, sunset, the subject above
+- [reel-skills-map-route](skills/reel-skills-map-route/SKILL.md) — Map route look for vertical (9:16) video. A glowing route draws across a dark map; pins pop on arrival and an ETA chip u
+- [reel-skills-math-manim](skills/reel-skills-math-manim/SKILL.md) — Math lecture look for vertical (9:16) video. Equation, curve and construction lines drawn like a short proof. Good for: 
+- [reel-skills-miniature-room](skills/reel-skills-miniature-room/SKILL.md) — Miniature diorama look for vertical (9:16) video. Tilt-shift blur on a tiny model world, saturated colour, warm light, t
+- [reel-skills-paper-relief-map](skills/reel-skills-paper-relief-map/SKILL.md) — Paper relief map look for vertical (9:16) video. Contours as stacked sheets of paper with real shadows, a dotted route, 
+- [reel-skills-pixel-16bit](skills/reel-skills-pixel-16bit/SKILL.md) — 16-bit pixel art look for vertical (9:16) video. Drawn small, snapped to a 16-colour palette with ordered dither, scaled
+- [reel-skills-pixel-diorama](skills/reel-skills-pixel-diorama/SKILL.md) — Pixel diorama look for vertical (9:16) video. A floating isometric island built from blocks, drawn at 160 × 284 and snap
+- [reel-skills-pixel-science-3d](skills/reel-skills-pixel-science-3d/SKILL.md) — Pixel science 3D look for vertical (9:16) video. A small 3D render snapped to a 16-colour palette, with one pixel gauge 
+- [reel-skills-probability-physics](skills/reel-skills-probability-physics/SKILL.md) — Probability & physics sim look for vertical (9:16) video. Thousands of simulated paths fan out and the pile becomes the 
+- [reel-skills-process-3d-host](skills/reel-skills-process-3d-host/SKILL.md) — Glowing process + host look for vertical (9:16) video. A translucent sphere with a tiny model inside, a backlit stage; a
+- [reel-skills-product-spin](skills/reel-skills-product-spin/SKILL.md) — Product spin look for vertical (9:16) video. Glossy metal hero on a seamless dark backdrop, big soft key light and a fai
+- [reel-skills-ps1-lowpoly](skills/reel-skills-ps1-lowpoly/SKILL.md) — PS1 low-poly look for vertical (9:16) video. Cheap geometry, careful paint: 10-sided hulls with tiny hand-painted textur
+- [reel-skills-ps2-y2k](skills/reel-skills-ps2-y2k/SKILL.md) — PS2 / Y2K chrome look for vertical (9:16) video. Liquid chrome, acid green, silver sparkles, a fake OS window and a bitm
+- [reel-skills-qa-gate](skills/reel-skills-qa-gate/SKILL.md) — Final check before a vertical video is called done. Runs an automatic probe (format, loudness, frozen picture, black fra
+- [reel-skills-retro-collage](skills/reel-skills-retro-collage/SKILL.md) — Retro collage look for vertical (9:16) video. Torn newsprint, a halftone photo cut-out, tape, a stamped red circle and a
+- [reel-skills-roblox-blocky](skills/reel-skills-roblox-blocky/SKILL.md) — Roblox-style 3D look for vertical (9:16) video. Soft rounded blocky avatars with dot faces on smooth plastic parts, neon
+- [reel-skills-shape-morph](skills/reel-skills-shape-morph/SKILL.md) — Shape morph look for vertical (9:16) video. One shape turns into the next; the trail shows the in-between states. Good f
+- [reel-skills-single-line-art](skills/reel-skills-single-line-art/SKILL.md) — Single line art look for vertical (9:16) video. The whole picture is one hairline that never lifts; the dot at its end i
+- [reel-skills-stat-reveal](skills/reel-skills-stat-reveal/SKILL.md) — Stat reveal look for vertical (9:16) video. One giant number with a unit, backed by a crowd of icons that makes the scal
+- [reel-skills-sticker-explainer](skills/reel-skills-sticker-explainer/SKILL.md) — Sticker explainer look for vertical (9:16) video. Cut-out objects with a thick white border scattered on one big canvas 
+- [reel-skills-stickman](skills/reel-skills-stickman/SKILL.md) — Stickman look for vertical (9:16) video. 2.5D stickman: a real perspective ground and painted backdrops that parallax, i
+- [reel-skills-synthwave-vhs](skills/reel-skills-synthwave-vhs/SKILL.md) — Synthwave + VHS look for vertical (9:16) video. Striped sun, neon grid floor, silhouettes, scanlines, colour fringing an
+- [reel-skills-terrain-flyover](skills/reel-skills-terrain-flyover/SKILL.md) — Terrain flyover look for vertical (9:16) video. A big gradient sky with a sun disc, layered fog ridges in atmospheric pe
+- [reel-skills-timeline-rail](skills/reel-skills-timeline-rail/SKILL.md) — Timeline rail look for vertical (9:16) video. A vertical rail where the current event glows and the others dim. Good for
+- [reel-skills-tool-reel-host](skills/reel-skills-tool-reel-host/SKILL.md) — Tool reel with a host look for vertical (9:16) video. A creator's tool roundup: numbered cards with hard shadows, a prog
+- [reel-skills-ui-launch](skills/reel-skills-ui-launch/SKILL.md) — UI launch look for vertical (9:16) video. A floating dashboard card with a rising chart, KPI chips and a primary button,
+- [reel-skills-variety-captions](skills/reel-skills-variety-captions/SKILL.md) — Variety-show captions look for vertical (9:16) video. Huge rounded text with layered outlines, stickers, bursts and a so
+- [reel-skills-versus](skills/reel-skills-versus/SKILL.md) — Versus look for vertical (9:16) video. Two sides, two colours, one metric at a time. Good for: A against B comparisons w
+- [reel-skills-vox-editorial](skills/reel-skills-vox-editorial/SKILL.md) — Vox editorial collage look for vertical (9:16) video. Separate hand-cut paper pieces on a bold flat colour, assembled pi
+- [reel-skills-word-highlight-caption](skills/reel-skills-word-highlight-caption/SKILL.md) — Karaoke-style captions that highlight the spoken word, built from word timestamps. Use for any vertical video with a voi
+- [refactor-module](skills/refactor-module/SKILL.md) — Transform monolithic Terraform configurations into reusable, maintainable modules following HashiCorp's module design pr
+- [refactoring](skills/refactoring/SKILL.md) — Apply Martin Fowler-inspired refactoring rules when improving existing code structure while preserving observable behavi
+- [refactoring-guru](skills/refactoring-guru/SKILL.md) — Apply Refactoring.Guru-inspired rules when diagnosing code smells, choosing refactoring techniques, and stopping cleanup
+- [reference-list-builder](skills/reference-list-builder/SKILL.md) — Format professional references properly and prepare reference materials. Use when the user mentions references, referenc
+- [refero-design](skills/refero-design/SKILL.md) — Primary/default skill for UI design, product design, web design, landing pages, dashboards, product screens, redesigns, 
+- [referral-program](skills/referral-program/SKILL.md) — When the user wants to create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy. Al
+- [referrals](skills/referrals/SKILL.md) — When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which 
+- [reflect](skills/reflect/SKILL.md) — Mid-conversation reflection skill that pauses execution and zooms out
+- [regenerative-project-design-orchestrator](skills/regenerative-project-design-orchestrator/SKILL.md) — Present project-design pathway options and orchestrate regenerative projects using backwards design, PBL, SEEDS, compass
+- [regex-pro](skills/regex-pro/SKILL.md) — Write, test, and debug regular expressions with pattern recipes, engine quirks, and performance safety.
+- [regulatory-affairs-head](skills/regulatory-affairs-head/SKILL.md) — Senior Regulatory Affairs Manager expertise for HealthTech and MedTech companies. Provides strategic regulatory guidance
+- [regulatory-threat-model](skills/regulatory-threat-model/SKILL.md) — Threat-model regulatory and compliance risk — mapping legal obligations to security controls and residual exposure.
+- [reimagine-it](skills/reimagine-it/SKILL.md) — >-
+- [reinforcement-learning](skills/reinforcement-learning/SKILL.md) — Understand and apply reinforcement learning — MDPs, value and policy methods, exploration, reward design, and RLHF basic
+- [release-health](skills/release-health/SKILL.md) — Monitoring release health — crash-free rates, adoption, and catching bad deploys early — platform-agnostic patterns.
+- [release-it](skills/release-it/SKILL.md) — Apply Michael T. Nygard-inspired production reliability rules when designing failure handling, timeouts, retries, circui
+- [release-notes](skills/release-notes/SKILL.md) — Generate user-facing release notes from tickets, PRDs, or changelogs. Creates clear, engaging summaries organized by cat
+- [release-pro](skills/release-pro/SKILL.md) — Run reliable releases: versioning, branching, checklists, staged rollouts, and rollback plans. Use when cutting releases
+- [reliability-validity-testing](skills/reliability-validity-testing/SKILL.md) — Evaluating measurement quality — test-retest, inter-rater agreement, and construct validity evidence.
+- [rem-reflect](skills/rem-reflect/SKILL.md) — Self Learning from this machine's Claude Code, Codex, Hermes, OpenClaw, Cursor and Gemini sessions. Decide skill changes
+- [reminder-system](skills/reminder-system/SKILL.md) — Build a reliable reminder setup with Muse: capture-everything habit, due dates vs ticklers, recurring reminders, follow-
+- [remix-pro](skills/remix-pro/SKILL.md) — Idiomatic Remix: loaders/actions, progressive enhancement, nested routing, and web-standard patterns. Use when writing, 
+- [remote-sensing](skills/remote-sensing/SKILL.md) — Satellite and airborne remote sensing — multispectral indices, SAR basics, classification, and change detection.
+- [remote-work-guide](skills/remote-work-guide/SKILL.md) — Thrive in remote roles with async communication habits, home-office setup, and visibility strategies.
+- [remotion](skills/remotion/SKILL.md) — Best practices and comprehensive guide for Remotion - programmatic video creation in React with animations, compositions
+- [remotion-3d-ticker](skills/remotion-3d-ticker/SKILL.md) — Creates infinite 3D vertical scrolling ticker animations in Remotion. Use when you need to build a parallax gallery, inf
+- [remotion-best-practices](skills/remotion-best-practices/SKILL.md) — Router for all Remotion skills
+- [remotion-candlestick](skills/remotion-candlestick/SKILL.md) — >
+- [remotion-captions](skills/remotion-captions/SKILL.md) — Transcribing, displaying and animating captions
+- [remotion-create](skills/remotion-create/SKILL.md) — Create a new Remotion video
+- [remotion-docs](skills/remotion-docs/SKILL.md) — Search Remotion documentation
+- [remotion-elements](skills/remotion-elements/SKILL.md) — Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion pro
+- [remotion-interactivity](skills/remotion-interactivity/SKILL.md) — Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composit
+- [remotion-license](skills/remotion-license/SKILL.md) — Answer Remotion licensing questions, open checkout for a configured license, and manage project members and invitations.
+- [remotion-maps](skills/remotion-maps/SKILL.md) — Remotion Map animation knowledge
+- [remotion-markup](skills/remotion-markup/SKILL.md) — Content, animation and effects best practices
+- [remotion-multimedia](skills/remotion-multimedia/SKILL.md) — Interacting with Mediabunny
+- [remotion-render](skills/remotion-render/SKILL.md) — Export a Remotion video, still image, or editable OpenTimelineIO timeline
+- [remotion-saas](skills/remotion-saas/SKILL.md) — Build an app with Remotion
+- [remotion-studio](skills/remotion-studio/SKILL.md) — Preview a Remotion video
+- [remotion-upgrade](skills/remotion-upgrade/SKILL.md) — Upgrade Remotion, and related packages
+- [remotion-video-creation](skills/remotion-video-creation/SKILL.md) — Best practices for Remotion - Video creation in React. 29 domain-specific rules covering 3D, animations, audio, captions
+- [remotion-vinyl-player](skills/remotion-vinyl-player/SKILL.md) — Creates an elegant, realistic Vinyl Record Player animation component for Remotion. Use when needing a music player UI, 
+- [remove-ai-watermarks](skills/remove-ai-watermarks/SKILL.md) — Removes and identifies AI watermarks and provenance marks in images, video, audio, and text the user generated or edited
+- [render-deploy](skills/render-deploy/SKILL.md) — Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplin
+- [renewable-resource-assessment](skills/renewable-resource-assessment/SKILL.md) — Assessing wind, solar, and hydro resources — measurement, modeling, uncertainty, and bankable energy-yield estimates.
+- [renewal-radar](skills/renewal-radar/SKILL.md) — Upcoming renewals with timing, risk, and uplift potential - and the renewal opportunity records to keep them honest. Use
+- [rep-context](skills/rep-context/SKILL.md) — Leader's prep on a single rep before a 1:1 - their pipeline, recent activity, what they've been working on per chat and 
+- [replicate-guide](skills/replicate-guide/SKILL.md) — Ship ML models as APIs with Replicate — run open models, deploy custom models, and pay per use.
+- [repomix-explorer](skills/repomix-explorer/SKILL.md) — |
+- [report-builder](skills/report-builder/SKILL.md) — >
+- [report-pack](skills/report-pack/SKILL.md) — Delivers the owner's custom recurring report pack on a set cadence — runs the saved report definition from report-builde
+- [reqnroll-skill](skills/reqnroll-skill/SKILL.md) — >
+- [requesting-code-review](skills/requesting-code-review/SKILL.md) — Use when completing tasks, implementing major features, or before merging to verify work meets requirements
+- [requirements-clarity](skills/requirements-clarity/SKILL.md) — Clarify ambiguous requirements through focused dialogue before implementation. Use when requirements are unclear, featur
+- [reranking](skills/reranking/SKILL.md) — Rerank retrieval candidates with cross-encoder models — two-stage pipelines, model selection, latency trade-offs, and ev
+- [research](skills/research/SKILL.md) — Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use w
+- [research-agent-skills](skills/research-agent-skills/SKILL.md) — Navigate the Research Agent Skills collection by Kalaris Labs for academia across AI, machine learning, biology, chemist
+- [research-engineer](skills/research-engineer/SKILL.md) — Do applied AI research engineering — reproduce papers, run ablations, manage experiments, and turn prototypes into relia
+- [research-grants](skills/research-grants/SKILL.md) — Write competitive research proposals for NSF, NIH, DOE, and DARPA. Agency-specific formatting, review criteria, budget p
+- [research-lookup](skills/research-lookup/SKILL.md) — Look up current research information using Perplexity's Sonar Pro Search or Sonar Reasoning Pro models through OpenRoute
+- [research-paper-assistant](skills/research-paper-assistant/SKILL.md) — Work with academic papers — find them, read efficiently, extract claims and methods, compare across papers, and track wh
+- [research-paper-writer](skills/research-paper-writer/SKILL.md) — Write academic papers with AI assistance — outlining, drafting sections, tightening arguments, managing citations, and r
+- [research-repository](skills/research-repository/SKILL.md) — Build a repository that makes findings findable, reusable, and cumulative across teams. Use when the same research keeps
+- [research-synthesis](skills/research-synthesis/SKILL.md) — Synthesize user research into themes, insights, and recommendations. Use when you have interview transcripts, survey res
+- [resolving-merge-conflicts](skills/resolving-merge-conflicts/SKILL.md) — Use when you need to resolve an in-progress git merge/rebase conflict.
+- [responsive-design](skills/responsive-design/SKILL.md) — Design layouts and interactions that adapt across screen sizes and input methods. Use when one design must serve many vi
+- [rest-api](skills/rest-api/SKILL.md) — Reference skill for Zoom REST API. Use after choosing an API-based workflow when you need endpoint selection, resource-m
+- [resting-state-fmri](skills/resting-state-fmri/SKILL.md) — Resting-state fMRI analysis — denoising, seed-based and ICA networks, and reliability-aware interpretation.
+- [restock](skills/restock/SKILL.md) — Turns what is actually selling into a reorder decision and gets it all the way into the books — computes sales velocity 
+- [resubmission-strategy](skills/resubmission-strategy/SKILL.md) — Turning a rejected grant into a funded one — triaging reviews, the introduction to resubmission, and strategic revision.
+- [resume-ats-optimizer](skills/resume-ats-optimizer/SKILL.md) — Optimize resumes for Applicant Tracking Systems, check ATS compatibility, and analyze keyword match. Use when the user m
+- [resume-bullet-writer](skills/resume-bullet-writer/SKILL.md) — Transform weak resume bullets into achievement-focused statements with metrics and impact. Use when the user wants to re
+- [resume-formatter](skills/resume-formatter/SKILL.md) — Ensure ATS-friendly formatting and create clean, scannable layouts. Use when the user mentions resume format, layout, te
+- [resume-parser](skills/resume-parser/SKILL.md) — Extracting structured data from resumes — fields, skills, and normalization — use when building hiring pipelines.
+- [resume-quantifier](skills/resume-quantifier/SKILL.md) — Find opportunities to add metrics and estimate numbers when exact data is unavailable. Use when the user wants to quanti
+- [resume-section-builder](skills/resume-section-builder/SKILL.md) — Create targeted resume sections optimized for different experience levels and roles. Use when the user wants to build or
+- [resume-tailor](skills/resume-tailor/SKILL.md) — Customize resume for specific job postings while maintaining truthfulness. Use when the user wants to tailor, customize,
+- [resume-version-manager](skills/resume-version-manager/SKILL.md) — Track different resume versions, maintain a master resume, and manage tailored variants. Use when the user mentions mana
+- [resume-writer](skills/resume-writer/SKILL.md) — Draft, tailor, and polish resumes for specific roles using achievement-based bullets and recruiter conventions.
+- [retail-marketer](skills/retail-marketer/SKILL.md) — Market for retail — in-store experience, promotions, merchandising, omnichannel, and foot traffic growth.
+- [retro](skills/retro/SKILL.md) — Conduct a retrospective on a coding session.
+- [reveal-hover-effect](skills/reveal-hover-effect/SKILL.md) — Build cursor-following spotlight reveals that expose a second aligned image through a soft radial mask. Use for hover-to
+- [reverse-engineer](skills/reverse-engineer/SKILL.md) — Reverse-engineer binaries and protocols for defensive purposes — vulnerability research, malware understanding, and inte
+- [reverse-engineer-anything](skills/reverse-engineer-anything/SKILL.md) — Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent
+- [review-animations](skills/review-animations/SKILL.md) — Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. D
+- [review-contract](skills/review-contract/SKILL.md) — Review a contract against your organization's negotiation playbook — flag deviations, generate redlines, provide busines
+- [review-manager](skills/review-manager/SKILL.md) — Manage online reviews — generation strategies, response playbooks, reputation monitoring, and turning reviews into growt
+- [review-reputation](skills/review-reputation/SKILL.md) — >
+- [review-resume](skills/review-resume/SKILL.md) — Comprehensive PM resume review and tailoring against 10 best practices including XYZ+S formula, keyword optimization, jo
+- [reviewing-code-for-science](skills/reviewing-code-for-science/SKILL.md) — Reviewing scientific code — correctness, reproducibility, numerical soundness, and constructive feedback.
+- [revops](skills/revops/SKILL.md) — When the user wants to design revenue operations, or asks when a lead is ready for sales or why sales and marketing disa
+- [risk-assessment](skills/risk-assessment/SKILL.md) — Identify, assess, and mitigate operational risks. Trigger with "what are the risks", "risk assessment", "risk register",
+- [risk-management-specialist](skills/risk-management-specialist/SKILL.md) — Senior Risk Management specialist for medical device companies implementing ISO 14971 risk management throughout product
+- [rivet-sdk](skills/rivet-sdk/SKILL.md) — Reference skill for Zoom Rivet SDK. Use after routing to a Rivet-based server workflow when implementing auth handling, 
+- [rlhf-pipeline](skills/rlhf-pipeline/SKILL.md) — Build the full reinforcement-learning-from-human-feedback stack — preference data, reward model, and policy optimization
+- [roadmap-planning](skills/roadmap-planning/SKILL.md) — Plan a strategic roadmap across prioritization, epic definition, stakeholder alignment, and sequencing. Use when turning
+- [roadmap-update](skills/roadmap-update/SKILL.md) — Update, create, or reprioritize your product roadmap. Use when adding a new initiative and deciding what moves to make r
+- [roast](skills/roast/SKILL.md) — Use when someone asks to roast an idea, pressure-test or stress-test
+- [roblox-avatar-creator](skills/roblox-avatar-creator/SKILL.md) — Roblox UGC and avatar pipeline specialist - Masters Roblox's avatar system, UGC item creation, accessory rigging, textur
+- [roblox-experience-designer](skills/roblox-experience-designer/SKILL.md) — Roblox platform UX and monetization specialist - Masters engagement loop design, DataStore-driven progression, Roblox mo
+- [roblox-systems-scripter](skills/roblox-systems-scripter/SKILL.md) — Roblox platform engineering specialist - Masters Luau, the client-server security model, RemoteEvents/RemoteFunctions, D
+- [robot-framework-skill](skills/robot-framework-skill/SKILL.md) — >
+- [roier-seo](skills/roier-seo/SKILL.md) — Technical SEO auditor and fixer. Runs Lighthouse/PageSpeed audits on websites or local dev servers, analyzes SEO/perform
+- [rollup-pro](skills/rollup-pro/SKILL.md) — Bundle libraries and apps with Rollup: plugins, tree-shaking, multi-format output, code splitting, and watch mode. Use w
+- [root-cause-pareto](skills/root-cause-pareto/SKILL.md) — Build a decision-grade Pareto for downtime, defects, complaints or delays - with unit-of-measure discipline, category hy
+- [rote](skills/rote/SKILL.md) — Eliminate rote work: identify repetitive tasks, measure their cost, and automate or remove them systematically. Use when
+- [route-lead](skills/route-lead/SKILL.md) — Decide who owns an unrouted lead or opportunity and manage the handoff - deterministic routing by the org's own rules, a
+- [rspec-skill](skills/rspec-skill/SKILL.md) — >
+- [rss-pro](skills/rss-pro/SKILL.md) — Master RSS — feed management, readers, content aggregation, monitoring, and automation with feeds.
+- [rss-reader-pro](skills/rss-reader-pro/SKILL.md) — Master RSS readers: feed curation, triage workflows, filtering, and turning feeds into signal. Use when you want news an
+- [rtms](skills/rtms/SKILL.md) — Reference skill for Zoom RTMS. Use after routing to a live-media workflow when processing real-time audio, video, chat, 
+- [ru-text](skills/ru-text/SKILL.md) — >
+- [ruby-pro](skills/ruby-pro/SKILL.md) — Idiomatic Ruby: OOP design, blocks/enumerables, Rails conventions, RSpec testing, and performance awareness. Use when wr
+- [ruler-progress-render](skills/ruler-progress-render/SKILL.md) — Clone or update https://github.com/sxhzju/ruler-progress-animator and render a ruler progress video with default paramet
+- [runbook](skills/runbook/SKILL.md) — Create or update an operational runbook for a recurring task or procedure. Use when documenting a task that on-call or o
+- [runbook-writer](skills/runbook-writer/SKILL.md) — Writing runbooks that work at 3am — structure, diagnostics, and safe procedures — use when documenting operational respo
+- [rust-best-practices](skills/rust-best-practices/SKILL.md) — >
+- [rust-cli-builder](skills/rust-cli-builder/SKILL.md) — Plan and build production-ready Rust CLI tools using clap for argument parsing, with subcommands, config file support, c
+- [rust-pro](skills/rust-pro/SKILL.md) — Idiomatic Rust: ownership, lifetimes, error handling, async, project structure, and safe unsafe. Use when writing, revie
+- [rxjs-pro](skills/rxjs-pro/SKILL.md) — Program reactively with RxJS: observables, operators, subjects, higher-order mapping, and subscription management. Use f
+- [saas-economics-efficiency-metrics](skills/saas-economics-efficiency-metrics/SKILL.md) — Evaluate SaaS unit economics and capital efficiency. Use when deciding whether the business can scale efficiently or nee
+- [saas-multi-tenant](skills/saas-multi-tenant/SKILL.md) — Design and implement multi-tenant SaaS architectures with row-level security, tenant-scoped queries, shared-schema isola
+- [saas-revenue-growth-metrics](skills/saas-revenue-growth-metrics/SKILL.md) — Calculate SaaS revenue, retention, and growth metrics. Use when diagnosing momentum, churn, expansion, or product-market
+- [saas-security-essentials](skills/saas-security-essentials/SKILL.md) — Cover SaaS security fundamentals — auth, data protection, access control, compliance basics, and incident readiness.
+- [safety-alignment-constitutional-ai](skills/safety-alignment-constitutional-ai/SKILL.md) — Anthropic's method for training harmless AI through self-improvement. Two-phase approach - supervised learning with self
+- [safety-alignment-llamaguard](skills/safety-alignment-llamaguard/SKILL.md) — Meta's 7-8B specialized moderation model for LLM input/output filtering. 6 safety categories - violence/hate, sexual con
+- [safety-alignment-nemo-guardrails](skills/safety-alignment-nemo-guardrails/SKILL.md) — NVIDIA's runtime safety framework for LLM applications. Features jailbreak detection, input/output validation, fact-chec
+- [safety-stock-review](skills/safety-stock-review/SKILL.md) — Size or audit safety stock with assumption checks - the z*sigma*sqrt(LT) formula plus an empirical stress test of what i
+- [salary-negotiation-prep](skills/salary-negotiation-prep/SKILL.md) — Research market rates, build negotiation strategy, and create counter-offer scripts. Use when the user mentions salary n
+- [salary-negotiator](skills/salary-negotiator/SKILL.md) — Prepare and execute compensation negotiations with market data, scripts, and counter-offer strategy.
+- [sales-account-research](skills/sales-account-research/SKILL.md) — Research a target company and optionally a specific contact - company overview, recent news, likely priorities, and fit 
+- [sales-call-prep](skills/sales-call-prep/SKILL.md) — Pre-call brief for an upcoming meeting - attendees, account history, prior call context from transcripts, open opportuni
+- [sales-coach](skills/sales-coach/SKILL.md) — Coach sales performance — discovery, objection handling, negotiation, pipeline management, and winning habits.
+- [sales-daily-briefing](skills/sales-daily-briefing/SKILL.md) — Morning rundown - today's meetings with account context, opps closing soon with stale flags, waiting customer emails, an
+- [sales-enablement](skills/sales-enablement/SKILL.md) — When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the 
+- [sales-lead-triage](skills/sales-lead-triage/SKILL.md) — Score and route an inbound lead, or rank a backlog of leads, against your ICP and qualification framework, then recommen
+- [salesforce-development](skills/salesforce-development/SKILL.md) — Expert patterns for Salesforce platform development including Lightning Web Components (LWC), Apex triggers and classes,
+- [sambanova-guide](skills/sambanova-guide/SKILL.md) — Run open models on SambaNova's reconfigurable hardware — fast inference with enterprise deployment options.
+- [saml-pro](skills/saml-pro/SKILL.md) — Deploy SAML SSO securely — assertion hardening, metadata management, and defense against signature and XML attacks.
+- [sample-biobanking](skills/sample-biobanking/SKILL.md) — Biobanking best practices — consent, SOPs, cold chain, sample tracking, and quality management.
+- [sanger-sequencing](skills/sanger-sequencing/SKILL.md) — Sanger sequencing workflows — primer design, reaction setup, chromatogram QC, and variant interpretation.
+- [sass-pro](skills/sass-pro/SKILL.md) — Write maintainable Sass/SCSS: modules (@use), mixins, functions, architecture (7-1), and build integration. Use when sty
+- [sast-configuration](skills/sast-configuration/SKILL.md) — Static Application Security Testing (SAST) tool setup, configuration, and custom rule creation for comprehensive securit
+- [sast-dast-pro](skills/sast-dast-pro/SKILL.md) — Run static and dynamic application security testing — tool selection, tuning, triage, and developer integration.
+- [satori](skills/satori/SKILL.md) — Psychologically grounded wisdom companion for inner life. Use for reflective dialogue, grief, dark-night, burnout, anxie
+- [scaffold-exercises](skills/scaffold-exercises/SKILL.md) — Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user
+- [scala-pro](skills/scala-pro/SKILL.md) — Idiomatic Scala: functional-OO blend, case classes, pattern matching, effect systems, and build tooling. Use when writin
+- [scanning-tools](skills/scanning-tools/SKILL.md) — This skill should be used when the user asks to "perform vulnerability scanning", "scan networks for open ports", "asses
+- [scanpy](skills/scanpy/SKILL.md) — Single-cell RNA-seq analysis. Load .h5ad/10X data, QC, normalization, PCA/UMAP/t-SNE, Leiden clustering, marker genes, c
+- [scene-detection](skills/scene-detection/SKILL.md) — Scene detection craft: PySceneDetect detector selection, threshold tuning, hard cuts vs fades.
+- [schedule-meeting](skills/schedule-meeting/SKILL.md) — Find a time, draft the invite, and book the meeting on Google Calendar or Outlook - then log it to the CRM as an event o
+- [scheduling-assistant](skills/scheduling-assistant/SKILL.md) — Streamline scheduling — booking flows, availability management, reminders, and reducing no-shows.
+- [schema](skills/schema/SKILL.md) — When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some mar
+- [schema-markup](skills/schema-markup/SKILL.md) — When the user wants to add, fix, or optimize schema markup and structured data on their site. Also use when the user men
+- [scholar-evaluation](skills/scholar-evaluation/SKILL.md) — Apply the ScholarEval framework to systematically evaluate scholarly and research work. This skill provides structured e
+- [schwartz-awareness-mapper](skills/schwartz-awareness-mapper/SKILL.md) — Use when you need to determine audience awareness level and the correct messaging approach. Trigger on "awareness stage"
+- [scientific-argumentation](skills/scientific-argumentation/SKILL.md) — Building rigorous scientific arguments — claim hierarchies, evidence standards, handling objections, and logical fallaci
+- [scientific-brainstorming](skills/scientific-brainstorming/SKILL.md) — Research ideation partner. Generate hypotheses, explore interdisciplinary connections, challenge assumptions, develop me
+- [scientific-critical-thinking](skills/scientific-critical-thinking/SKILL.md) — Evaluate research rigor. Assess methodology, experimental design, statistical validity, biases, confounding, evidence qu
+- [scientific-problem-selection](skills/scientific-problem-selection/SKILL.md) — This skill should be used when scientists need help with research problem selection, project ideation, troubleshooting s
+- [scientific-schematics](skills/scientific-schematics/SKILL.md) — Create publication-quality scientific diagrams using Nano Banana Pro AI with smart iterative refinement. Uses Gemini 3 P
+- [scientific-slides](skills/scientific-slides/SKILL.md) — Build slide decks and presentations for research talks. Use this for making PowerPoint slides, conference presentations,
+- [scientific-visualization](skills/scientific-visualization/SKILL.md) — Create publication figures with matplotlib/seaborn/plotly. Multi-panel layouts, error bars, significance markers, colorb
+- [scientific-writing](skills/scientific-writing/SKILL.md) — Core skill for the deep research and writing tool. Write scientific manuscripts in full paragraphs (never bullet points)
+- [scikit-bio](skills/scikit-bio/SKILL.md) — Biological data toolkit. Sequence analysis, alignments, phylogenetic trees, diversity metrics (alpha/beta, UniFrac), ord
+- [scikit-learn](skills/scikit-learn/SKILL.md) — Machine learning in Python with scikit-learn. Use when working with supervised learning (classification, regression), un
+- [scikit-survival](skills/scikit-survival/SKILL.md) — Comprehensive toolkit for survival analysis and time-to-event modeling in Python using scikit-survival. Use this skill w
+- [scrape](skills/scrape/SKILL.md) — Scrape any webpage as clean markdown via Bright Data Web Unlocker API. Bypasses bot detection and CAPTCHA. Requires BRIG
+- [scrapling-official](skills/scrapling-official/SKILL.md) — Scrape web pages using Scrapling with HTTP requests, stealth browsers, JavaScript rendering, browser actions, API respon
+- [screen-recorder](skills/screen-recorder/SKILL.md) — Capture professional screen recordings with setup, narration, editing, and delivery best practices.
+- [screen-recording](skills/screen-recording/SKILL.md) — Screen recording craft for tutorials: resolution strategy, cursor treatment, zoom transitions, speed ramps, dead-air rem
+- [screenshot](skills/screenshot/SKILL.md) — Use when the user explicitly asks for a desktop or system screenshot (full screen, specific app or window, or a pixel re
+- [screenshot-feature-extractor](skills/screenshot-feature-extractor/SKILL.md) — Analyze product screenshots to extract feature lists and generate development task checklists. Use when: (1) Analyzing c
+- [scribe](skills/scribe/SKILL.md) — Reference skill for Zoom AI Services Scribe. Use after routing to a transcription workflow when handling uploaded or sto
+- [scroll-experience](skills/scroll-experience/SKILL.md) — Expert in building immersive scroll-driven experiences - parallax storytelling, scroll animations, interactive narrative
+- [scroll-progress-timeline](skills/scroll-progress-timeline/SKILL.md) — Turn any ordered process into a data-driven vertical or horizontal scroll story with a base line, progress fill, active 
+- [scroll-scrubbed-visual-sequence](skills/scroll-scrubbed-visual-sequence/SKILL.md) — Build reversible scroll-controlled visual transformations with a pinned or sticky stage, normalized progress, and video,
+- [scroll-scrubbed-word-reveal](skills/scroll-scrubbed-word-reveal/SKILL.md) — Reveal marked-up text word by word as scroll progress advances, while preserving semantic inline links, emphasis, respon
+- [scroll-stopping-creative](skills/scroll-stopping-creative/SKILL.md) — Create ad concepts that stop attention in the first 3 seconds. Trigger on "ad creative", "thumbstopper", "video ideas".
+- [scroll-world-storytelling](skills/scroll-world-storytelling/SKILL.md) — Turn an article, case study, brand narrative, product journey, or long-form story into a cinematic scroll-driven landing
+- [scvi-tools](skills/scvi-tools/SKILL.md) — This skill should be used when working with single-cell omics data analysis using scvi-tools, including scRNA-seq, scATA
+- [se](skills/se/SKILL.md) — Orchestrator (not a knowledge pack): routes a free-text systems-engineering question to the right catalogue pack(s), rea
+- [sea-level-science](skills/sea-level-science/SKILL.md) — Sea-level rise science — components, observations, projections, and local relative sea-level assessment.
+- [seaborn](skills/seaborn/SKILL.md) — Statistical visualization. Scatter, box, violin, heatmaps, pair plots, regression, correlation matrices, KDE, faceted pl
+- [search](skills/search/SKILL.md) — Search Google via Bright Data SERP API. Returns structured JSON results with title, link, and description. Requires BRIG
+- [search-strategy](skills/search-strategy/SKILL.md) — Query decomposition and multi-source search orchestration. Breaks natural language questions into targeted searches per 
+- [search-ux](skills/search-ux/SKILL.md) — Design search — query input, zero results, refinement, and result presentation. Use when users retrieve rather than brow
+- [second-brain](skills/second-brain/SKILL.md) — Build a second brain: a trusted external system for capturing, organizing, and retrieving everything you learn and need.
+- [secrets-management](skills/secrets-management/SKILL.md) — Secure secrets management practices for CI/CD pipelines using Vault, AWS Secrets Manager, and other tools.
+- [secrets-manager](skills/secrets-manager/SKILL.md) — Design secrets management — vaulting, rotation, least-privilege access, and eliminating hardcoded credentials.
+- [security-and-hardening](skills/security-and-hardening/SKILL.md) — Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, 
+- [security-audit](skills/security-audit/SKILL.md) — Comprehensive security auditing workflow covering web application testing, API security, penetration testing, vulnerabil
+- [security-audit-skill-security-audit](skills/security-audit-skill-security-audit/SKILL.md) — Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for sec
+- [security-auditor](skills/security-auditor/SKILL.md) — Plan and execute security audits against controls frameworks (ISO 27001, SOC 2, NIST CSF) with evidence-based findings.
+- [security-best-practices](skills/security-best-practices/SKILL.md) — Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the u
+- [security-bluebook-builder](skills/security-bluebook-builder/SKILL.md) — Create or refine a concise, normative security policy ("Blue Book") for sensitive applications. Use when users need a th
+- [security-compliance](skills/security-compliance/SKILL.md) — Guides security professionals in implementing defense-in-depth security architectures, achieving compliance with industr
+- [security-ownership-map](skills/security-ownership-map/SKILL.md) — Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensitive-code 
+- [security-pen-testing](skills/security-pen-testing/SKILL.md) — Use when the user asks to perform security audits, penetration testing,
+- [security-pro-dev](skills/security-pro-dev/SKILL.md) — Secure development lifecycle: threat modeling, secure coding, dependency management, and security testing for builders. 
+- [security-review](skills/security-review/SKILL.md) — Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or impleme
+- [security-scan](skills/security-scan/SKILL.md) — Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection 
+- [security-threat-model](skills/security-threat-model/SKILL.md) — Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mi
+- [seedance-video-prompting](skills/seedance-video-prompting/SKILL.md) — Seedance video prompting guide: multi-shot generation, camera direction, lip-sync from dialogue.
+- [segment-cdp](skills/segment-cdp/SKILL.md) — Expert patterns for Segment Customer Data Platform including Analytics.js, server-side tracking, tracking plans with Pro
+- [seismic-data-analysis](skills/seismic-data-analysis/SKILL.md) — Earthquake seismology workflows — phase picking, location, magnitude, focal mechanisms, and seismic hazard basics.
+- [selenide-skill](skills/selenide-skill/SKILL.md) — >
+- [selenium-skill](skills/selenium-skill/SKILL.md) — >
+- [self-eval](skills/self-eval/SKILL.md) — Honestly evaluate AI work quality using a two-axis scoring system. Use
+- [self-reflection](skills/self-reflection/SKILL.md) — Build agents that critique and improve their own outputs — reflection loops, Reflexion-style memory, and verbal reinforc
+- [semantic-gap-analysis](skills/semantic-gap-analysis/SKILL.md) — Use when a page ranks for a keyword but isn't in the top 3 and you want to know exactly what's missing. The agent compar
+- [semantic-kernel](skills/semantic-kernel/SKILL.md) — Build enterprise AI apps with Semantic Kernel — kernel, plugins, planners, and memory abstractions across languages.
+- [semantic-versioning-pro](skills/semantic-versioning-pro/SKILL.md) — Apply semantic versioning correctly: MAJOR.MINOR.PATCH discipline, breaking-change detection, and version policies. Use 
+- [semgrep-rule-creator](skills/semgrep-rule-creator/SKILL.md) — Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns. Use when writing S
+- [semgrep-rule-variant-creator](skills/semgrep-rule-variant-creator/SKILL.md) — Creates language variants of existing Semgrep rules. Use when porting a Semgrep rule to specified target languages. Take
+- [senior-architect](skills/senior-architect/SKILL.md) — Software architect perspective: system decomposition, integration patterns, ADRs, and long-horizon trade-offs. Use when 
+- [senior-backend](skills/senior-backend/SKILL.md) — Senior backend engineer perspective: API design, data modeling, concurrency, reliability, and scalability trade-offs. Us
+- [senior-computer-vision](skills/senior-computer-vision/SKILL.md) — World-class computer vision skill for image/video processing, object detection, segmentation, and visual AI systems. Exp
+- [senior-data-engineer](skills/senior-data-engineer/SKILL.md) — World-class data engineering skill for building scalable data pipelines, ETL/ELT systems, and data infrastructure. Exper
+- [senior-data-scientist](skills/senior-data-scientist/SKILL.md) — World-class data science skill for statistical modeling, experimentation, causal inference, and advanced analytics. Expe
+- [senior-devops](skills/senior-devops/SKILL.md) — DevOps/SRE perspective: CI/CD design, infrastructure as code, observability, incident response, and reliability trade-of
+- [senior-frontend](skills/senior-frontend/SKILL.md) — Senior frontend engineer perspective: component architecture, state management, rendering performance, and UX trade-offs
+- [senior-fullstack](skills/senior-fullstack/SKILL.md) — Senior fullstack perspective: end-to-end feature ownership, API/UI contracts, data flow across the stack, and pragmatic 
+- [senior-ml-engineer](skills/senior-ml-engineer/SKILL.md) — World-class ML engineering skill for productionizing ML models, MLOps, and building scalable ML systems. Expertise in Py
+- [senior-prompt-engineer](skills/senior-prompt-engineer/SKILL.md) — Expert prompt design for LLM systems: instruction structure, few-shot examples, output control, and systematic evaluatio
+- [senior-qa](skills/senior-qa/SKILL.md) — QA engineering perspective: risk-based test strategy, exploratory testing, defect advocacy, and quality gates. Use when 
+- [senior-secops](skills/senior-secops/SKILL.md) — Comprehensive SecOps skill for application security, vulnerability management, compliance, and secure development practi
+- [senior-security](skills/senior-security/SKILL.md) — Security engineering perspective: threat modeling, secure design review, vulnerability triage, and defense in depth. Use
+- [sentiment-analysis](skills/sentiment-analysis/SKILL.md) — Analyze user feedback data to identify segments with sentiment scores, JTBD, and product satisfaction insights. Use when
+- [sentry](skills/sentry/SKILL.md) — Use when the user asks to inspect Sentry issues or events, summarize recent production errors, or pull basic Sentry heal
+- [sentry-pro-dev](skills/sentry-pro-dev/SKILL.md) — Sentry guidance — error tracking setup, release health, performance monitoring, alert rules, and quota management.
+- [seo](skills/seo/SKILL.md) — Optimize for search engine visibility and ranking. Use when asked to "improve SEO", "optimize for search", "fix meta tag
+- [seo-ai-visibility](skills/seo-ai-visibility/SKILL.md) — >
+- [seo-audit](skills/seo-audit/SKILL.md) — When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit,"
+- [seo-content-writer](skills/seo-content-writer/SKILL.md) — Write search-optimized content that ranks — briefs, outlines, drafts, and on-page optimization for articles and landing 
+- [seo-fundamentals](skills/seo-fundamentals/SKILL.md) — SEO fundamentals, E-E-A-T, Core Web Vitals, and Google algorithm principles.
+- [seo-optimizer](skills/seo-optimizer/SKILL.md) — Search Engine Optimization specialist for content strategy, technical SEO, keyword research, and ranking improvements. U
+- [seo-site-auditor](skills/seo-site-auditor/SKILL.md) — Audit websites for SEO: crawling, technical checks, metadata, Core Web Vitals, structured data, and prioritized fixes. U
+- [seo-specialist](skills/seo-specialist/SKILL.md) — Execute technical and strategic SEO — audits, keyword strategy, link building, and sustainable organic growth.
+- [seo-suite](skills/seo-suite/SKILL.md) — 统一的 SEO / GEO 工作台(在网站仓库里改页面 title、meta 描述、robots.txt、canonical、重定向、sitemap 这类搜索引擎看得到的东西时也要先读它:改动要上分支、开草稿 PR):关键词研究、搜索意图与
+- [seoagent](skills/seoagent/SKILL.md) — Persistent SEO workflow for Claude Code — run a technical SEO audit, build a hub-and-spoke keyword strategy, write page-
+- [sepia](skills/sepia/SKILL.md) — Make AI-generated writing read as human-written, in fiction and in professional prose. Repairs the narrative architectur
+- [sequelize-pro](skills/sequelize-pro/SKILL.md) — Sequelize ORM guidance — models, associations, migrations, transactions, and production-safe configuration.
+- [sequence-load](skills/sequence-load/SKILL.md) — Find leads matching criteria and bulk-add them to an Apollo outreach sequence. Handles enrichment, contact creation, ded
+- [serenity-bdd-skill](skills/serenity-bdd-skill/SKILL.md) — >
+- [serial-position-effect](skills/serial-position-effect/SKILL.md) — Apply the Serial Position Effect — first and last items in a sequence are recalled best. Use when ordering menus, lists,
+- [seroprevalence-surveys](skills/seroprevalence-surveys/SKILL.md) — Designing and analyzing seroprevalence studies — sampling, assay validation, and adjusting for test performance.
+- [serp-api-pro](skills/serp-api-pro/SKILL.md) — Using search-engine results APIs — query design, parsing results, and cost control — vendor-neutral patterns.
+- [server-management](skills/server-management/SKILL.md) — Server management principles and decision-making. Process management, monitoring strategy, and scaling decisions. Teache
+- [service](skills/service/SKILL.md) — Check service status, rename services, change service icons, link services, or create services with Docker images. For c
+- [service-blueprint](skills/service-blueprint/SKILL.md) — Map service delivery across frontstage actions, backstage processes, and supporting systems. Use when staff and operatio
+- [service-worker-pro](skills/service-worker-pro/SKILL.md) — Control the network layer with Service Workers: caching strategies, offline support, background sync, and update flows. 
+- [session-handoff](skills/session-handoff/SKILL.md) — Creates comprehensive handoff documents for seamless AI agent session transfers. Triggered when: (1) user requests hando
+- [setup](skills/setup/SKILL.md) — First-run setup - checks which tools are connected, shows what's connected and what each one unlocks, learns how you wri
+- [setup-matt-pocock-skills](skills/setup-matt-pocock-skills/SKILL.md) — Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout
+- [setup-pre-commit](skills/setup-pre-commit/SKILL.md) — Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user w
+- [setup-ts-deep-modules](skills/setup-ts-deep-modules/SKILL.md) — Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolder
+- [setup-zoom-mcp](skills/setup-zoom-mcp/SKILL.md) — Decide when Zoom connector is the right fit and produce a safe setup plan for Muse AI. Use when planning AI workflows ov
+- [setup-zoom-oauth](skills/setup-zoom-oauth/SKILL.md) — Implement Zoom authentication correctly. Use when setting up app credentials, choosing an OAuth grant, requesting scopes
+- [sglang-guide](skills/sglang-guide/SKILL.md) — Serve LLMs fast with SGLang — structured generation, radix attention caching, and high-throughput inference runtimes.
+- [shadcn](skills/shadcn/SKILL.md) — Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat
+- [shadcn-ui](skills/shadcn-ui/SKILL.md) — Build with shadcn/ui: component copying, theming, customization, and composition patterns. Use when using shadcn-style a
+- [shader-dev](skills/shader-dev/SKILL.md) — Comprehensive GLSL shader techniques for creating stunning visual effects — ray marching, SDF modeling, fluid simulation
+- [shaders-cursor-ripples](skills/shaders-cursor-ripples/SKILL.md) — Add cursor-following fluid WebGPU distortion over an existing image with the Shaders library's ImageTexture and CursorRi
+- [shap](skills/shap/SKILL.md) — Model interpretability and explainability using SHAP (SHapley Additive exPlanations). Use this skill when explaining mac
+- [sharp-edges](skills/sharp-edges/SKILL.md) — Identifies error-prone APIs, dangerous configurations, and footgun designs that enable security mistakes. Use when revie
+- [shell-pro](skills/shell-pro/SKILL.md) — Professional shell scripting: safe Bash patterns, quoting, error handling, and maintainable CLI tools. Use when writing 
+- [ship-learn-next](skills/ship-learn-next/SKILL.md) — Transform learning content (like YouTube transcripts, articles, tutorials) into actionable implementation plans using th
+- [shipping-and-launch](skills/shipping-and-launch/SKILL.md) — Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place befor
+- [shodan-reconnaissance](skills/shodan-reconnaissance/SKILL.md) — This skill should be used when the user asks to "search for exposed devices on the internet," "perform Shodan reconnaiss
+- [shopify-apps](skills/shopify-apps/SKILL.md) — Expert patterns for Shopify app development including Remix/React Router apps, embedded apps with App Bridge, webhook ha
+- [shopify-development](skills/shopify-development/SKILL.md) — |
+- [short-form-video](skills/short-form-video/SKILL.md) — Short-form video production spec (TikTok/Reels/Shorts): safe zones per platform, upload specs, duration strategy, hooks,
+- [siem-engineer](skills/siem-engineer/SKILL.md) — Engineer SIEM platforms — log onboarding, parsing, detection content, correlation, and performance tuning.
+- [signature-request](skills/signature-request/SKILL.md) — Prepare and route a document for e-signature — run a pre-signature checklist, configure signing order, and send for exec
+- [signup](skills/signup/SKILL.md) — When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut or whether 
+- [signup-flow-cro](skills/signup-flow-cro/SKILL.md) — When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the use
+- [simple-man](skills/simple-man/SKILL.md) — High-compression professional communication mode. Use when the user wants fewer tokens, less reading, no filler, compact
+- [simpy](skills/simpy/SKILL.md) — Process-based discrete-event simulation framework in Python. Use this skill when building simulations of systems with pr
+- [single-cell-rna-qc](skills/single-cell-rna-qc/SKILL.md) — Performs quality control on single-cell RNA-seq data (.h5ad or .h5 files) using scverse best practices with MAD-based fi
+- [single-cell-rnaseq](skills/single-cell-rnaseq/SKILL.md) — Single-cell RNA-seq analysis — QC, normalization, clustering, annotation, and trajectory inference.
+- [site-architecture](skills/site-architecture/SKILL.md) — When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarch
+- [sketsa-kartun](skills/sketsa-kartun/SKILL.md) — Bikin video sketsa komedi kartun 2D 9:16 gaya TikTok Indonesia (obrolan dua atau tiga tokoh berkepala besar, potong kera
+- [skeuomorphic-ui](skills/skeuomorphic-ui/SKILL.md) — Create skeuomorphic web UI surfaces with layered gradients, stacked inner and outer shadows, reflective gradient borders
+- [skill-authoring-workflow](skills/skill-authoring-workflow/SKILL.md) — Turn raw PM content into a compliant, publish-ready skill. Use when creating or updating a repo skill without breaking s
+- [skill-builder](skills/skill-builder/SKILL.md) — Automatically detect source types and build AI skills using Skill Seekers. Use when the user wants to create skills from
+- [skill-comply](skills/skill-comply/SKILL.md) — Visualize whether skills, rules, and agent definitions are actually followed — auto-generates scenarios at 3 prompt stri
+- [skill-creation-guide](skills/skill-creation-guide/SKILL.md) — Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an exist
+- [skill-creator](skills/skill-creator/SKILL.md) — Design and author high-quality agent skills: scoping, frontmatter, structure, safety review, and validation. Use when cr
+- [skill-creator-pipeline](skills/skill-creator-pipeline/SKILL.md) — Authoring agent skills with discipline: skill-type selection, teach-thinking-not-doing, self-evaluation rubrics, pitfall
+- [skill-curator](skills/skill-curator/SKILL.md) — Safely vet and import third-party agent skills: read-only shallow clone, validate frontmatter, safety-scan every file, a
+- [skill-developer](skills/skill-developer/SKILL.md) — Create and manage Claude Code skills following Anthropic best practices. Use when creating new skills, modifying skill-r
+- [skill-development](skills/skill-development/SKILL.md) — Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a sk
+- [skill-installer](skills/skill-installer/SKILL.md) — Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list ins
+- [skill-judge](skills/skill-judge/SKILL.md) — Evaluate Agent Skill design quality against official specifications and best practices. Use when reviewing, auditing, or
+- [skill-router](skills/skill-router/SKILL.md) — Use when a [skill-router] route card or a "Consider installing" line appears in the turn, when no card appeared on a non
+- [skill-scout](skills/skill-scout/SKILL.md) — Search existing local, marketplace, GitHub, and web skill sources before creating a new skill. Use when the user wants t
+- [skill-security-auditor](skills/skill-security-auditor/SKILL.md) — Security audit and vulnerability scanner for AI agent skills before
+- [skill-share](skills/skill-share/SKILL.md) — A skill that creates new Claude skills and automatically shares them on Slack using Rube for seamless team collaboration
+- [skill-stocktake](skills/skill-stocktake/SKILL.md) — Use when auditing Claude skills and commands for quality. Supports Quick Scan (changed skills only) and Full Stocktake m
+- [skills-library](skills/skills-library/SKILL.md) — Get guided AI skill recommendations for your repo or team.
+- [skywork-guide](skills/skywork-guide/SKILL.md) — Build with Skywork's open models — efficient bilingual models with practical deployment sizing.
+- [slack-api-automation](skills/slack-api-automation/SKILL.md) — Automate Slack via its native Web API: bots, messages, workflows, and integrations without middleware. Use when building
+- [slack-bot-builder](skills/slack-bot-builder/SKILL.md) — Build Slack apps using the Bolt framework across Python, JavaScript, and Java. Covers Block Kit for rich UIs, interactiv
+- [slack-channel-digest](skills/slack-channel-digest/SKILL.md) — Get a digest of recent activity across multiple Slack channels
+- [slack-draft-announcement](skills/slack-draft-announcement/SKILL.md) — Draft a well-formatted Slack announcement and save it as a draft
+- [slack-find-discussions](skills/slack-find-discussions/SKILL.md) — Find discussions about a specific topic across Slack channels
+- [slack-gif-creator](skills/slack-gif-creator/SKILL.md) — Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and anim
+- [slack-messaging](skills/slack-messaging/SKILL.md) — Guidance for composing well-formatted, effective Slack messages using mrkdwn syntax
+- [slack-pro](skills/slack-pro/SKILL.md) — Master Slack for teams — channel architecture, etiquette, workflows, integrations, and taming notification overload.
+- [slack-productivity](skills/slack-productivity/SKILL.md) — Use Slack productively: channel design, notification control, threads, workflows, and search. Use when Slack is noisy, c
+- [slack-search](skills/slack-search/SKILL.md) — Guidance for effectively searching Slack to find messages, files, channels, and people
+- [slack-standup](skills/slack-standup/SKILL.md) — Generate a standup update based on your recent Slack activity
+- [slack-summarize-channel](skills/slack-summarize-channel/SKILL.md) — Summarize recent activity in a Slack channel
+- [slide-wright](skills/slide-wright/SKILL.md) — Create beautiful web presentations from a topic, rough notes, or an outline, and edit decks afterward — adding, removing
+- [slidemuse](skills/slidemuse/SKILL.md) — 将书籍、PDF、论文、报告或文字制作成视觉统一的图片版 PPT，适用于挑战杯、创新大赛、计算机设计、软件杯、服创、信息安全、集成电路、嵌入式、机械创新、化工设计、结构设计、智能车外赛项、研创赛等学科竞赛答辩，MPA/MPAcc 等案例陈述，
+- [slides](skills/slides/SKILL.md) — Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextu
+- [slop-grading](skills/slop-grading/SKILL.md) — >
+- [small-business-content-strategy](skills/small-business-content-strategy/SKILL.md) — >
+- [small-business-lead-triage](skills/small-business-lead-triage/SKILL.md) — >
+- [smartui-skill](skills/smartui-skill/SKILL.md) — >
+- [smb-onboard](skills/smb-onboard/SKILL.md) — >
+- [smb-router](skills/smb-router/SKILL.md) — >
+- [sms-marketer](skills/sms-marketer/SKILL.md) — Run SMS marketing — compliant list building, campaign strategy, automation, and high-converting text programs.
+- [sms-pro](skills/sms-pro/SKILL.md) — Use SMS professionally — business texting etiquette, alerts, 2FA-adjacent flows, and compliant organizational messaging.
+- [smtp-penetration-testing](skills/smtp-penetration-testing/SKILL.md) — This skill should be used when the user asks to "perform SMTP penetration testing", "enumerate email users", "test for o
+- [soar-pro](skills/soar-pro/SKILL.md) — Build security orchestration and automation — playbooks that enrich, contain, and close the loop on repetitive response 
+- [soc-analyst](skills/soc-analyst/SKILL.md) — Run security operations center workflows — alert triage, investigation, escalation, and shift handover for detection and
+- [social](skills/social/SKILL.md) — When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which 
+- [social-auto-upload](skills/social-auto-upload/SKILL.md) — 为 social-auto-upload 提供总入口，按平台和内容类型选择对应发布流程。Use when 用户要在本仓库支持的平台发布视频、文章或图文，或需要把内容分发到多个指定平台。
+- [social-content](skills/social-content/SKILL.md) — When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, Ti
+- [social-content-engine](skills/social-content-engine/SKILL.md) — >
+- [social-engineering-defense](skills/social-engineering-defense/SKILL.md) — Defend against social engineering — recognize manipulation tactics, build verification culture, and run awareness progra
+- [social-media-designer](skills/social-media-designer/SKILL.md) — Design scroll-stopping social content with platform specs, hooks, carousels, and brand consistency.
+- [social-media-manager](skills/social-media-manager/SKILL.md) — Plan, create, and manage social media presence — content calendars, platform strategy, engagement, and performance repor
+- [social-publisher](skills/social-publisher/SKILL.md) — Agent-driven scheduling and publishing of social media posts across 13 platforms via SocialClaw. Use when the user wants
+- [social-scraper](skills/social-scraper/SKILL.md) — Scrape public social content ethically — robots.txt, rate limits, terms of service, and API-first data collection patter
+- [software-architecture](skills/software-architecture/SKILL.md) — Guide for quality focused software architecture. This skill should be used when users want to write code, design archite
+- [solana-pro](skills/solana-pro/SKILL.md) — Build Solana programs with Anchor: accounts model, PDAs, CPIs, SPL tokens, testing on local validator, and devnet/mainne
+- [solar-duotone-bold](skills/solar-duotone-bold/SKILL.md) — Use Iconify Solar Duotone Bold icon style.
+- [solid-pro](skills/solid-pro/SKILL.md) — Idiomatic SolidJS: fine-grained reactivity, signals/memos/effects, component design, and SolidStart patterns. Use when w
+- [solidity-pro](skills/solidity-pro/SKILL.md) — Write secure, gas-efficient Solidity smart contracts for EVM chains: tokens, vaults, access control, upgrade patterns, t
+- [sora](skills/sora/SKILL.md) — Use when the user asks to generate, remix, poll, list, download, or delete Sora videos via OpenAI\u2019s video API using
+- [sora-video-prompting](skills/sora-video-prompting/SKILL.md) — Sora 2 prompting craft: prose+cinematography+action-beats template, advanced fields (lenses, filtration, grade), color p
+- [source-driven-development](skills/source-driven-development/SKILL.md) — Grounds every implementation decision in official documentation. Use when you want to verify an approach against the off
+- [source-management](skills/source-management/SKILL.md) — Manages connected connector sources for enterprise search. Detects available sources, guides users to connect new ones, 
+- [sox-testing](skills/sox-testing/SKILL.md) — Generate SOX sample selections, testing workpapers, and control assessments. Use when planning quarterly or annual SOX 4
+- [spacing-system](skills/spacing-system/SKILL.md) — Create a spacing scale from a base unit with rules for when each step applies. Use when standardising padding and margin
+- [spatial-epidemiology](skills/spatial-epidemiology/SKILL.md) — Geographic disease analysis — cluster detection, disease mapping, spatial regression, and hotspot surveillance.
+- [spec-driven-development](skills/spec-driven-development/SKILL.md) — Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists
+- [spec-to-code-compliance](skills/spec-to-code-compliance/SKILL.md) — Check code against the documentation that specifies it - which requirements hold, which the code contradicts, which are 
+- [spec-writer](skills/spec-writer/SKILL.md) — Takes a vague feature request and generates a structured spec, technical plan, and task breakdown ready for any coding a
+- [specflow-skill](skills/specflow-skill/SKILL.md) — >
+- [specific-aims-page](skills/specific-aims-page/SKILL.md) — Writing the one-page Specific Aims — the grant's elevator pitch, structure, and the mistakes that lose reviewers in 30 s
+- [speckit-updater](skills/speckit-updater/SKILL.md) — SpecKit Safe Update
+- [spectroscopy-basics](skills/spectroscopy-basics/SKILL.md) — Astronomical spectroscopy — line identification, redshift measurement, equivalent widths, and abundance basics.
+- [speech](skills/speech/SKILL.md) — Use when the user asks for text-to-speech narration or voiceover, accessibility reads, audio prompts, or batch speech ge
+- [speed](skills/speed/SKILL.md) — Launch RSVP speed reader for text
+- [speed-reader](skills/speed-reader/SKILL.md) — Read faster with comprehension: techniques for skimming, scanning, and deep reading at the right speed for the purpose. 
+- [speed-to-lead](skills/speed-to-lead/SKILL.md) — >
+- [spellcheck](skills/spellcheck/SKILL.md) — USE FOR spell correction. Returns corrected query if misspelled. Most search endpoints have spellcheck built-in; use thi
+- [spike-sorting](skills/spike-sorting/SKILL.md) — Spike sorting for extracellular electrophysiology — detection, clustering, and quality metrics for single units.
+- [split-layout-technical](skills/split-layout-technical/SKILL.md) — Create a technical split-screen design system with dual panels, fine frame lines, mono metadata, quiet editorial typogra
+- [spreadsheet](skills/spreadsheet/SKILL.md) — Use when tasks involve creating, editing, analyzing, or formatting spreadsheets (`.xlsx`, `.csv`, `.tsv`) using Python (
+- [spring-pro](skills/spring-pro/SKILL.md) — Spring Boot guidance — DI, data access, security, testing, and production-ready Java services.
+- [sprint-plan](skills/sprint-plan/SKILL.md) — Plan a sprint with capacity estimation, story selection, dependency mapping, and risk identification. Use when preparing
+- [sprint-planning](skills/sprint-planning/SKILL.md) — Plan a sprint — scope work, estimate capacity, set goals, and draft a sprint plan. Use when kicking off a new sprint, si
+- [sql-injection-testing](skills/sql-injection-testing/SKILL.md) — This skill should be used when the user asks to "test for SQL injection vulnerabilities", "perform SQLi attacks", "bypas
+- [sql-pro](skills/sql-pro/SKILL.md) — Expert SQL patterns for complex queries, optimization, and cross-database portability — use when writing, tuning, or deb
+- [sql-queries](skills/sql-queries/SKILL.md) — Write correct, performant SQL across all major data warehouse dialects (Snowflake, BigQuery, Databricks, PostgreSQL, etc
+- [sqlmap-database-pentesting](skills/sqlmap-database-pentesting/SKILL.md) — This skill should be used when the user asks to "automate SQL injection testing," "enumerate database structure," "extra
+- [squirrelscan](skills/squirrelscan/SKILL.md) — squirrelscan audits websites for SEO, performance, security, accessibility, content, and structured data issues (350+ ru
+- [sre-pro](skills/sre-pro/SKILL.md) — Site reliability engineering — SLIs/SLOs, error budgets, and reliability practices — use when making systems reliable at
+- [ssh-expert](skills/ssh-expert/SKILL.md) — SSH mastery — key management, config patterns, multiplexing, tunneling, jump hosts, and hardening.
+- [ssh-penetration-testing](skills/ssh-penetration-testing/SKILL.md) — This skill should be used when the user asks to "pentest SSH services", "enumerate SSH configurations", "brute force SSH
+- [stable-baselines3](skills/stable-baselines3/SKILL.md) — Use this skill for reinforcement learning tasks including training RL agents (PPO, SAC, DQN, TD3, DDPG, A2C, etc.), crea
+- [staggered-word-reveal](skills/staggered-word-reveal/SKILL.md) — Create subtle editorial word-by-word text reveal animations where each word fades and rises into place once it enters th
+- [stakeholder-alignment](skills/stakeholder-alignment/SKILL.md) — Build alignment artifacts — responsibility matrices, decision rights, and communication plans. Use when unclear ownershi
+- [stakeholder-map](skills/stakeholder-map/SKILL.md) — Map the people in a deal or account - roles, influence, sentiment, who's missing, and your best access path to the peopl
+- [stakeholder-update](skills/stakeholder-update/SKILL.md) — Generate a stakeholder update tailored to audience and cadence. Use when writing a weekly or monthly status for leadersh
+- [standup](skills/standup/SKILL.md) — Generate a standup update from recent activity. Use when preparing for daily standup, summarizing yesterday's commits an
+- [star-history-chart](skills/star-history-chart/SKILL.md) — Add a self-hosted "Stargazers over time" chart to any GitHub repo's README. GitHub now restricts the stargazers endpoint
+- [starcoder-guide](skills/starcoder-guide/SKILL.md) — Build with StarCoder code models — open code LLMs trained on The Stack with fill-in-the-middle support.
+- [startup-advisor](skills/startup-advisor/SKILL.md) — Advise early-stage startups — idea validation, founder decisions, fundraising strategy, and avoiding common failure mode
+- [startup-canvas](skills/startup-canvas/SKILL.md) — Generate a Startup Canvas combining Product Strategy (9 sections) and Business Model (costs + revenue) for a new product
+- [state-machine](skills/state-machine/SKILL.md) — Model component behaviour as explicit states, events, and transitions. Use when a component has many interacting states 
+- [statistical-analysis](skills/statistical-analysis/SKILL.md) — Statistical analysis toolkit. Hypothesis tests (t-test, ANOVA, chi-square), regression, correlation, Bayesian stats, pow
+- [statistical-analyst](skills/statistical-analyst/SKILL.md) — Run hypothesis tests, analyze A/B experiment results, calculate sample
+- [statistical-modeling](skills/statistical-modeling/SKILL.md) — Build statistical models properly — choosing models, checking assumptions, quantifying uncertainty, and avoiding common 
+- [statistical-review-checklist](skills/statistical-review-checklist/SKILL.md) — Reviewing the statistics in a manuscript — design, assumptions, multiplicity, effect sizes, and reproducibility.
+- [statsmodels](skills/statsmodels/SKILL.md) — Statistical modeling toolkit. OLS, GLM, logistic, ARIMA, time series, hypothesis tests, diagnostics, AIC/BIC, for rigoro
+- [status](skills/status/SKILL.md) — Check current Railway project status for this directory. Use when user asks "railway status", "is it running", "what's d
+- [status-page](skills/status-page/SKILL.md) — Build and maintain status pages — incident communication, uptime transparency, and subscriber notifications.
+- [status-report](skills/status-report/SKILL.md) — Generate a status report with KPIs, risks, and action items. Use when writing a weekly or monthly update for leadership,
+- [stellar-classification](skills/stellar-classification/SKILL.md) — Classifying stars — spectral types, luminosity classes, color–magnitude diagrams, and deriving stellar parameters.
+- [stitch-loop](skills/stitch-loop/SKILL.md) — Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern
+- [stitch-react-components](skills/stitch-react-components/SKILL.md) — >-
+- [stitch-skills-remotion](skills/stitch-skills-remotion/SKILL.md) — Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays
+- [stitch-skills-shadcn-ui](skills/stitch-skills-shadcn-ui/SKILL.md) — Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, inst
+- [stochastic-processes](skills/stochastic-processes/SKILL.md) — Modeling randomness over time — Markov chains, Poisson processes, Brownian motion, SDEs, and simulation.
+- [stock-analysis](skills/stock-analysis/SKILL.md) — Produce a rigorous, sector-relative, multi-factor fundamental analysis
+- [stock-sourcing](skills/stock-sourcing/SKILL.md) — Stock media sourcing: Pexels vs Pixabay provider guide, query construction, license awareness, rate limits.
+- [storefront-ordering](skills/storefront-ordering/SKILL.md) — Build direct online ordering for merchants — branded storefronts, menus, checkout, and owned customer relationships.
+- [storyboard](skills/storyboard/SKILL.md) — Create a six-frame storyboard that shows a user's journey from problem to solution. Use when you need a fast narrative f
+- [storyboard-artist](skills/storyboard-artist/SKILL.md) — Visualize scripts and concepts with storyboards covering shot composition, pacing, and camera language.
+- [storybook-pro](skills/storybook-pro/SKILL.md) — Develop UI in isolation with Storybook: stories, args, controls, decorators, and interaction/visual testing. Use for com
+- [strategy-consulting-visualization](skills/strategy-consulting-visualization/SKILL.md) — Use when turning content into clear strategy-consulting visualizations, including board slides, reports, diagrams, quiet
+- [stress-test](skills/stress-test/SKILL.md) — /em:stress-test — Business assumption stress testing. Use before betting
+- [strict-api](skills/strict-api/SKILL.md) — Use when the user says 'no hallucinations', 'verify APIs', 'reality check',
+- [string-database](skills/string-database/SKILL.md) — Query STRING API for protein-protein interactions (59M proteins, 20B interactions). Network analysis, GO/KEGG enrichment
+- [stripe-integration](skills/stripe-integration/SKILL.md) — Get paid from day one. Payments, subscriptions, billing portal, webhooks, metered billing, Stripe Connect. The complete 
+- [stripe-integration-expert](skills/stripe-integration-expert/SKILL.md) — Production-grade Stripe integrations: subscriptions with trials and
+- [styled-components-pro](skills/styled-components-pro/SKILL.md) — Style React with styled-components: theming, transient props, attrs, SSR, and performance patterns. Use when building co
+- [subagent-driven-development](skills/subagent-driven-development/SKILL.md) — Use when executing implementation plans with independent tasks in the current session
+- [subtitle-pro](skills/subtitle-pro/SKILL.md) — Create accurate subtitles and captions with timing, formatting standards, SRT/VTT workflows, and QC.
+- [suggest](skills/suggest/SKILL.md) — USE FOR query autocomplete/suggestions. Fast (<100ms). Returns suggested queries as user types. Supports rich suggestion
+- [summarize-interview](skills/summarize-interview/SKILL.md) — Turn one interview transcript into themes, supporting quotes, and action items. Use immediately after a session. For syn
+- [summarize-meeting](skills/summarize-meeting/SKILL.md) — Summarize a meeting transcript into structured notes with date, participants, topic, key decisions, summary points, and 
+- [supabase-postgres-best-practices](skills/supabase-postgres-best-practices/SKILL.md) — Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizin
+- [supabase-pro](skills/supabase-pro/SKILL.md) — Supabase backend development — Postgres, Auth, Storage, and Row Level Security — use when building on Supabase.
+- [supercov](skills/supercov/SKILL.md) — Measures test coverage, mutation testing and code quality in a repository with the supercov CLI, and turns what it finds
+- [superdesign](skills/superdesign/SKILL.md) — Design or redesign frontend UI, presentations, and graphics on the Superdesign canvas with a choice of leading AI models
+- [superpowers-brainstorming](skills/superpowers-brainstorming/SKILL.md) — You MUST use this before any creative work - creating features, building components, adding functionality, modifying beh
+- [superpowers-dispatching-parallel-agents](skills/superpowers-dispatching-parallel-agents/SKILL.md) — Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies
+- [superpowers-executing-plans](skills/superpowers-executing-plans/SKILL.md) — Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose 
+- [superpowers-finishing-a-development-branch](skills/superpowers-finishing-a-development-branch/SKILL.md) — Use when implementation is complete, all tests pass, and you need to decide how to integrate the work
+- [superpowers-receiving-code-review](skills/superpowers-receiving-code-review/SKILL.md) — Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or techni
+- [superpowers-requesting-code-review](skills/superpowers-requesting-code-review/SKILL.md) — Use when completing tasks, implementing major features, or before merging to verify work meets requirements
+- [superpowers-subagent-driven-development](skills/superpowers-subagent-driven-development/SKILL.md) — Use when executing implementation plans with independent tasks in the current session
+- [superpowers-systematic-debugging](skills/superpowers-systematic-debugging/SKILL.md) — Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
+- [superpowers-test-driven-development](skills/superpowers-test-driven-development/SKILL.md) — Use when implementing any feature or bugfix, before writing implementation code
+- [superpowers-using-git-worktrees](skills/superpowers-using-git-worktrees/SKILL.md) — Use when starting feature work that needs isolation from current workspace or before executing implementation plans - en
+- [superpowers-using-superpowers](skills/superpowers-using-superpowers/SKILL.md) — Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY respo
+- [superpowers-verification-before-completion](skills/superpowers-verification-before-completion/SKILL.md) — Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verifi
+- [superpowers-writing-plans](skills/superpowers-writing-plans/SKILL.md) — Use when you have a spec or requirements for a multi-step task, before touching code
+- [superpowers-writing-skills](skills/superpowers-writing-skills/SKILL.md) — Use when creating new skills, editing existing skills, or verifying skills work before deployment
+- [supervise_background_jobs](skills/supervise_background_jobs/SKILL.md) — Supervise Long Running Background Jobs
+- [supply-chain-guard](skills/supply-chain-guard/SKILL.md) — Detect and remediate software supply chain attacks in npm, PyPI, crates.io, GitHub Actions, and CI/CD pipelines by scann
+- [support-agent-writer](skills/support-agent-writer/SKILL.md) — Write customer support content — help center articles, macros, chatbot scripts, and troubleshooting guides.
+- [survey-design](skills/survey-design/SKILL.md) — Design unbiased survey instruments — question wording, scales, and sampling — to measure attitudes at scale. Use when yo
+- [survey-designer](skills/survey-designer/SKILL.md) — Design effective surveys — question writing, response scales, sampling, bias reduction, and pilot testing. Use when coll
+- [svelte-pro](skills/svelte-pro/SKILL.md) — Idiomatic Svelte: runes reactivity, component design, SvelteKit routing/data loading, and performance. Use when writing,
+- [sveltekit](skills/sveltekit/SKILL.md) — Build full-stack web applications with SvelteKit — file-based routing, SSR, SSG, API routes, and form actions in one fra
+- [swarm-pattern](skills/swarm-pattern/SKILL.md) — Orchestrate lightweight multi-agent workflows where agents hand off to each other with routines and context variables.
+- [swarmvault](skills/swarmvault/SKILL.md) — Use SwarmVault when the user needs a local-first knowledge vault that writes durable markdown, graph, search, dashboard,
+- [swc-pro](skills/swc-pro/SKILL.md) — Use SWC for fast transpilation: config, plugins, integration with Next.js/Vite/Rollup, and migration from Babel. Use whe
+- [swift-concurrency-expert](skills/swift-concurrency-expert/SKILL.md) — Review and fix Swift concurrency issues such as actor isolation and Sendable violations.
+- [swift-patterns](skills/swift-patterns/SKILL.md) — Review, refactor, or build SwiftUI features with correct state management, modern API usage, optimal view composition, n
+- [swift-pro](skills/swift-pro/SKILL.md) — Idiomatic Swift: value types, optionals, protocols, structured concurrency, and SwiftUI/UIKit patterns. Use when writing
+- [swiftui-expert-skill](skills/swiftui-expert-skill/SKILL.md) — Use when writing, reviewing, or refactoring SwiftUI code for iOS or macOS, including state and `@Observable` data flow, 
+- [swiftui-pro](skills/swiftui-pro/SKILL.md) — Professional SwiftUI: declarative UI, state management, data flow, navigation, and performance. Use when writing, review
+- [swiftui-wcag-accessibility-auditor](skills/swiftui-wcag-accessibility-auditor/SKILL.md) — Audit SwiftUI iOS feature code for accessibility against WCAG 2.2 Level A/AA and return patch-ready fixes. Use when revi
+- [swot-analysis](skills/swot-analysis/SKILL.md) — Perform a detailed SWOT analysis — strengths, weaknesses, opportunities, and threats with actionable recommendations. Us
+- [symbolic-computation](skills/symbolic-computation/SKILL.md) — Computer algebra with SymPy — exact calculus, equation solving, series, and generating verified numerical code.
+- [sympy](skills/sympy/SKILL.md) — Use this skill when working with symbolic mathematics in Python. This skill should be used for symbolic computation task
+- [synthesize-research](skills/synthesize-research/SKILL.md) — Synthesize user research from interviews, surveys, and feedback into structured insights. Use when you have a pile of in
+- [synthetic-data](skills/synthetic-data/SKILL.md) — Generate high-quality training data with models — pipelines, filtering, and validation for synthetic datasets that actua
+- [system-design](skills/system-design/SKILL.md) — Design systems, services, and architectures. Trigger with "design a system for", "how should we architect", "system desi
+- [system-design-interview](skills/system-design-interview/SKILL.md) — Master system design interviews with a repeatable framework, component deep-dives, and trade-off discussions.
+- [systematic-debugging](skills/systematic-debugging/SKILL.md) — Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
+- [systemd-expert](skills/systemd-expert/SKILL.md) — systemd guidance — unit files, timers, journald, service hardening, targets, and troubleshooting.
+- [tailwind-design-system](skills/tailwind-design-system/SKILL.md) — Build production-ready design systems with Tailwind CSS, including design tokens, component variants, responsive pattern
+- [tailwind-patterns](skills/tailwind-patterns/SKILL.md) — Build UIs with Tailwind CSS: utility composition, component extraction, theming, dark mode, and responsive design. Use f
+- [tailwind-pro](skills/tailwind-pro/SKILL.md) — Professional Tailwind CSS: utility-first workflow, design tokens, component extraction, and maintainable styling. Use wh
+- [tailwindcss](skills/tailwindcss/SKILL.md) — Use when designing/implementing UI with Tailwind CSS (layout, typography, responsive, theming, component patterns). Incl
+- [taisly-social-media-posting](skills/taisly-social-media-posting/SKILL.md) — Connect AI agents to Taisly through MCP to publish and schedule videos, inspect history, and manage reposts.
+- [talking-head-generation](skills/talking-head-generation/SKILL.md) — AI talking-head generation (SadTalker/MuseTalk): expression scale, still mode, preprocess, audio-first workflow.
+- [talking-head-guide](skills/talking-head-guide/SKILL.md) — Guide for editing speech-led videos where spoken delivery or conversation drives the cut — single-speaker talking-head /
+- [tam-sam-som-calculator](skills/tam-sam-som-calculator/SKILL.md) — Calculate TAM, SAM, and SOM with explicit assumptions, methods, and caveats. Use when sizing a market for a product idea
+- [tanstack-query-expert](skills/tanstack-query-expert/SKILL.md) — Expert in TanStack Query (React Query) — asynchronous state management. Covers data fetching, stale time configuration, 
+- [task](skills/task/SKILL.md) — Turn a natural-language description into coder-eval task YAML — minimal prompts, weighted criteria that check output con
+- [task-execution-engine](skills/task-execution-engine/SKILL.md) — Execute implementation tasks from design documents using markdown checkboxes. Use when (1) implementing features from fe
+- [task-management](skills/task-management/SKILL.md) — Simple task management using a shared TASKS.md file. Reference this when the user asks about their tasks, wants to add/c
+- [task-manager](skills/task-manager/SKILL.md) — Design a personal task management system that actually works: capture, clarify, organize, review, and engage across any 
+- [task-observer](skills/task-observer/SKILL.md) — Turns corrections, repeated workflows and judgement calls from work sessions into small, evidenced skill updates: logs e
+- [taste](skills/taste/SKILL.md) — A creative-direction (taste) layer for music videos and short-form edits in the angelcore / cloud-trance / hyperpop visu
+- [taste-application](skills/taste-application/SKILL.md) — Generate new video against a distilled style pack and cut it into a finished piece - plan takes from the reference's cut
+- [taste-distillation](skills/taste-distillation/SKILL.md) — Measure a set of reference videos into a reusable style pack - colour grade as a 3D LUT, cut rhythm as a shot-length dis
+- [tasteforge-video](skills/tasteforge-video/SKILL.md) — Use for file-driven multimodal image, video, and 3D-asset discovery; taste interviews; distill or apply workflows; style
+- [tauri-mobile-pro](skills/tauri-mobile-pro/SKILL.md) — Build mobile apps with Tauri: Rust backend, web frontend, mobile plugins, permissions, and store deployment. Use when sh
+- [tauri-pro](skills/tauri-pro/SKILL.md) — Professional Tauri: Rust backend + web frontend architecture, commands, security capabilities, and distribution. Use whe
+- [tavily-web](skills/tavily-web/SKILL.md) — Web search, content extraction, crawling, and research capabilities using Tavily API
+- [tax-prep](skills/tax-prep/SKILL.md) — Prepares tax materials as a two-link chain — month-end-prep confirms the books are closed and reconciled first, then tax
+- [tax-season-organizer](skills/tax-season-organizer/SKILL.md) — >
+- [tdd](skills/tdd/SKILL.md) — Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor"
+- [tdd-guide](skills/tdd-guide/SKILL.md) — Test-driven development skill for writing unit tests, generating test
+- [tdd-orchestrator](skills/tdd-orchestrator/SKILL.md) — Master TDD orchestrator specializing in red-green-refactor discipline, multi-agent workflow coordination, and comprehens
+- [tdd-workflow](skills/tdd-workflow/SKILL.md) — Test-Driven Development workflow principles. RED-GREEN-REFACTOR cycle.
+- [teach](skills/teach/SKILL.md) — Teach the user a new skill or concept, within this workspace.
+- [team-chat](skills/team-chat/SKILL.md) — Reference skill for Zoom Team Chat. Use after routing to a chat workflow when building user-scoped messaging integration
+- [team-pipeline](skills/team-pipeline/SKILL.md) — Leader view - roll up a team's pipeline by rep and stage, flag at-risk deals, and surface coaching moments. Use when the
+- [team-workflow](skills/team-workflow/SKILL.md) — Design the team's operating rhythm — task management, collaboration rituals, and tooling. Use when the day-to-day cadenc
+- [teams-pro](skills/teams-pro/SKILL.md) — Use Microsoft Teams effectively — team/channel structure, meetings, collaboration, and governance for organizations.
+- [tech-debt](skills/tech-debt/SKILL.md) — Identify, categorize, and prioritize technical debt. Trigger with "tech debt", "technical debt audit", "what should we r
+- [tech-green-dark-mode-modern](skills/tech-green-dark-mode-modern/SKILL.md) — Create a modern dark-mode technical design system with matte-black surfaces, emerald signal accents, mono system labelin
+- [tech-resume-optimizer](skills/tech-resume-optimizer/SKILL.md) — Optimize resumes for software engineering, product management, and technical roles. Use when the user mentions software 
+- [technical-artist](skills/technical-artist/SKILL.md) — Art-to-engine pipeline specialist - Masters shaders, VFX systems, LOD pipelines, performance budgeting, and cross-engine
+- [technical-interview-prep](skills/technical-interview-prep/SKILL.md) — Prepare for coding interviews with DSA patterns, timed practice, and communication coaching.
+- [technical-wireframe-info-layout](skills/technical-wireframe-info-layout/SKILL.md) — Create a monochrome technical wireframe design system with exploded 3D structure, connector annotations, sparse informat
+- [telegram-bot-builder](skills/telegram-bot-builder/SKILL.md) — This skill should be used when the user asks to "create a Telegram bot", "build a Telegram chatbot", "set up a Telegram 
+- [telegram-bot-builder-aitmpl](skills/telegram-bot-builder-aitmpl/SKILL.md) — Expert in building Telegram bots that solve real problems - from simple automation to complex AI-powered bots. Covers bo
+- [telegram-bot-ui](skills/telegram-bot-ui/SKILL.md) — Designs, audits, builds and operates everything a Telegram bot shows, sends and reacts to, with offline catalogs of the 
+- [telegram-mini-app](skills/telegram-mini-app/SKILL.md) — Expert in building Telegram Mini Apps (TWA) - web apps that run inside Telegram with native-like experience. Covers the 
+- [telegram-pro](skills/telegram-pro/SKILL.md) — Use Telegram professionally — channels, groups, bots, broadcasts, and secure team communication.
+- [telemedicine-evaluation](skills/telemedicine-evaluation/SKILL.md) — Evaluating telehealth programs — study designs, quality metrics, equity, and implementation assessment.
+- [template-cloner](skills/template-cloner/SKILL.md) — >-
+- [template-library-design](skills/template-library-design/SKILL.md) — Design template libraries — reusable content templates, gallery UX, customization systems, and adoption metrics.
+- [template-skill](skills/template-skill/SKILL.md) — Replace with description of the skill and when Claude should use it.
+- [templates](skills/templates/SKILL.md) — Search and deploy services from Railway's template marketplace. Use when user wants to add a service from a template, fi
+- [tencent-upload](skills/tencent-upload/SKILL.md) — 使用 social-auto-upload 的 `sau tencent` 登录视频号并发布或定时发布视频、保存草稿。Use when 用户要向微信视频号发布视频或检查视频号账号状态。
+- [tensorflow-pro](skills/tensorflow-pro/SKILL.md) — TensorFlow/Keras guidance — model building, tf.data pipelines, training, SavedModel, TF Serving, and TFLite.
+- [terminal-integration-specialist](skills/terminal-integration-specialist/SKILL.md) — Terminal emulation, text rendering optimization, and SwiftTerm integration for modern Swift applications
+- [terraform-pro](skills/terraform-pro/SKILL.md) — Terraform guidance — HCL structure, modules, state management, workspaces, planning discipline, and safe applies.
+- [terraform-search-import](skills/terraform-search-import/SKILL.md) — Discover existing cloud resources using Terraform Search queries and bulk import them into Terraform management. Use whe
+- [terraform-skill](skills/terraform-skill/SKILL.md) — Use when writing, reviewing, or debugging Terraform/OpenTofu modules, tests, CI, scans, or state ops - diagnoses failure
+- [terraform-specialist](skills/terraform-specialist/SKILL.md) — Expert Terraform/OpenTofu specialist mastering advanced IaC automation, state management, and enterprise infrastructure 
+- [terraform-stacks](skills/terraform-stacks/SKILL.md) — Comprehensive guide for working with HashiCorp Terraform Stacks. Use when creating, modifying, or validating Terraform S
+- [terraform-style-guide](skills/terraform-style-guide/SKILL.md) — Generate Terraform HCL code following HashiCorp's official style conventions and best practices. Use when writing, revie
+- [terraform-test](skills/terraform-test/SKILL.md) — Comprehensive guide for writing and running Terraform tests. Use when creating test files (.tftest.hcl), writing test sc
+- [teslers-law](skills/teslers-law/SKILL.md) — Apply Tesler's Law — every process has irreducible complexity that someone must absorb. Use when deciding whether the pr
+- [test-detect](skills/test-detect/SKILL.md) — Auto-detect testing framework and run relevant tests. Identifies Jest, Vitest, Playwright, Cypress, pytest, Go test, and
+- [test-driven-development](skills/test-driven-development/SKILL.md) — Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or cha
+- [test-fixing](skills/test-fixing/SKILL.md) — Run tests and systematically fix all failing tests using smart error grouping. Use when user asks to fix failing tests, 
+- [test-framework-migration-skill](skills/test-framework-migration-skill/SKILL.md) — >
+- [test-scenario](skills/test-scenario/SKILL.md) — Write realistic usability task scenarios with success criteria and facilitation notes. Use when you have a study and nee
+- [testcafe-skill](skills/testcafe-skill/SKILL.md) — >
+- [testing-patterns](skills/testing-patterns/SKILL.md) — Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating te
+- [testing-pro](skills/testing-pro/SKILL.md) — Professional testing craft: test design, doubles, boundaries, maintainable suites, and testing strategy. Use when writin
+- [testing-strategy](skills/testing-strategy/SKILL.md) — Design test strategies and test plans. Trigger with "how should we test", "test strategy for", "write tests for", "test 
+- [testng-skill](skills/testng-skill/SKILL.md) — >
+- [testunit-skill](skills/testunit-skill/SKILL.md) — >
+- [text-expander](skills/text-expander/SKILL.md) — Build a text expansion system: snippets for repeated text, fill-ins, date math, and cross-app consistency. Use when you 
+- [the-pragmatic-programmer](skills/the-pragmatic-programmer/SKILL.md) — Apply Hunt and Thomas-inspired pragmatic programming rules when improving engineering judgment, feedback loops, DRY know
+- [theme-factory](skills/theme-factory/SKILL.md) — Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. Th
+- [theming-system](skills/theming-system/SKILL.md) — Design theming architecture — brand variants, dark mode, and high-contrast — mapped through token layers. Use when one s
+- [therapeutic-drug-monitoring](skills/therapeutic-drug-monitoring/SKILL.md) — Therapeutic drug monitoring — when to measure levels, sampling timing, and dose adjustment.
+- [think-tank](skills/think-tank/SKILL.md) — Run a Virtual Think Tank — a structured multi-persona debate — before planning or making architectural/design/strategic 
+- [thinking-orbs](skills/thinking-orbs/SKILL.md) — Add accessible animated AI loading and agent-status indicators with the React thinking-orbs library. Use when a chat, co
+- [threat-modeler](skills/threat-modeler/SKILL.md) — Run structured threat-modeling sessions (STRIDE, attack trees, DREAD) to find design-level flaws before code is written.
+- [threat-modeling-expert](skills/threat-modeling-expert/SKILL.md) — Expert in threat modeling methodologies, security architecture review, and risk assessment. Masters STRIDE, PASTA, attac
+- [threejs](skills/threejs/SKILL.md) — Use when building or debugging interactive 3D scenes on the web with Three.js (scene/camera/renderer, lights/materials, 
+- [threejs-earth-render](skills/threejs-earth-render/SKILL.md) — Clone or update https://github.com/vibe-motion/threejs-earth and render the Three.js Earth route animation with Puppetee
+- [threejs-landscape](skills/threejs-landscape/SKILL.md) — Build a live Three.js landscape that stays quiet behind a subject — a noise heightfield on a polar grid so resolution fo
+- [threejs-scenes](skills/threejs-scenes/SKILL.md) — Direct 3D website scenes with Three.js: hero scenes, scroll-driven cameras, product stages, and art direction for the we
+- [threejs-towers](skills/threejs-towers/SKILL.md) — Generate architecture procedurally in Three.js and film it assembling — a small geometry vocabulary that builds pagodas,
+- [threejs-weather](skills/threejs-weather/SKILL.md) — Put weather into a Three.js scene that reads as weather — rain anchored inside the frustum, a storm that is the rain lea
+- [thumbnail-maker](skills/thumbnail-maker/SKILL.md) — Design high-CTR video thumbnails with composition, text, emotion, and platform-specific optimization.
+- [ticket-deflector](skills/ticket-deflector/SKILL.md) — >
+- [ticket-triage](skills/ticket-triage/SKILL.md) — Triage and prioritize a support ticket or customer issue. Use when a new ticket comes in and needs categorization, assig
+- [tiktok-upload](skills/tiktok-upload/SKILL.md) — 使用仓库现有 Patchright/Playwright Chrome 上传器登录并发布 TikTok 视频。Use when 用户要发布 TikTok 视频，且当前环境可访问本仓库及其本地 Chrome 配置。
+- [time-series-analysis](skills/time-series-analysis/SKILL.md) — Analyze time-ordered data — decomposition, stationarity, forecasting models, changepoint detection, and proper temporal 
+- [time-series-forecasting](skills/time-series-forecasting/SKILL.md) — Forecasting time-ordered data — ARIMA/state-space models, stationarity handling, backtesting, and honest prediction inte
+- [time-tracker](skills/time-tracker/SKILL.md) — Track where your time actually goes: manual vs. automatic tracking, categorization, analysis, and turning data into bett
+- [tinybird](skills/tinybird/SKILL.md) — Tinybird file formats, SQL rules, optimization patterns, and best practices for datasources, pipes, endpoints, and mater
+- [tinybird-cli-guidelines](skills/tinybird-cli-guidelines/SKILL.md) — Tinybird CLI commands, workflows, and operations. Use when running tb commands, managing local development, deploying, o
+- [tinybird-python-sdk-guidelines](skills/tinybird-python-sdk-guidelines/SKILL.md) — Tinybird Python SDK for defining datasources, pipes, and queries in Python. Use when working with tinybird-sdk, Python T
+- [tinybird-typescript-sdk-guidelines](skills/tinybird-typescript-sdk-guidelines/SKILL.md) — Tinybird TypeScript SDK for defining datasources, pipes, and queries with full type inference. Use when working with @ti
+- [tls-pro](skills/tls-pro/SKILL.md) — Deploy and harden TLS — certificate lifecycle, modern cipher configuration, HSTS, and certificate-transparency monitorin
+- [tmux-pro](skills/tmux-pro/SKILL.md) — Tmux guidance — sessions, windows, panes, keybindings, scripting layouts, and remote pairing workflows.
+- [to-questionnaire](skills/to-questionnaire/SKILL.md) — Turn a decision you can't fully answer into a questionnaire for someone else to fill in.
+- [to-spec](skills/to-spec/SKILL.md) — Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of w
+- [to-tickets](skills/to-tickets/SKILL.md) — Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, 
+- [todoist-pro](skills/todoist-pro/SKILL.md) — Advanced Todoist: projects, labels, filters, priorities, Karma, templates, and integrations. Use when turning Todoist in
+- [together-ai-guide](skills/together-ai-guide/SKILL.md) — Run open models on Together AI — serverless inference, fine-tuning, and GPU clusters for builders.
+- [token-budget-advisor](skills/token-budget-advisor/SKILL.md) — >-
+- [token-build](skills/token-build/SKILL.md) — Set up or run the token build pipeline — transform the DTCG tokens/*.json (source of truth) into platform artifacts (CSS
+- [tokenization-huggingface-tokenizers](skills/tokenization-huggingface-tokenizers/SKILL.md) — Fast tokenizers optimized for research and production. Rust-based implementation tokenizes 1GB in <20 seconds. Supports 
+- [tokenization-sentencepiece](skills/tokenization-sentencepiece/SKILL.md) — Language-independent tokenizer treating text as raw Unicode. Supports BPE and Unigram algorithms. Fast (50k sentences/se
+- [tokenizers](skills/tokenizers/SKILL.md) — Understand and work with tokenizers — BPE, WordPiece, Unigram, special tokens, and the practical effects of tokenization
+- [tool-design](skills/tool-design/SKILL.md) — This skill should be used for the tool-interface layer of an agent system specifically: writing tool descriptions agents
+- [toolformer-pattern](skills/toolformer-pattern/SKILL.md) — Teach language models to decide when to call tools — API invocation learned from self-supervised execution feedback.
+- [tooluniverse](skills/tooluniverse/SKILL.md) — ToolUniverse plugin router. Compute every answer from the data yourself; never take it from a pre-run notebook, cached r
+- [toon-shorts-pack](skills/toon-shorts-pack/SKILL.md) — Build vertical (9:16) cartoon videos in code from a script + voiceover - 2D stick-figure characters in a stylised 3D too
+- [top-web-vulnerabilities](skills/top-web-vulnerabilities/SKILL.md) — This skill should be used when the user asks to "identify web application vulnerabilities", "explain common security fla
+- [topic-cluster-planning](skills/topic-cluster-planning/SKILL.md) — Use when planning a topic cluster (hub + spokes) for a new content area. The agent researches the space, identifies the 
+- [torch_geometric](skills/torch_geometric/SKILL.md) — Graph Neural Networks (PyG). Node/graph classification, link prediction, GCN, GAT, GraphSAGE, heterogeneous graphs, mole
+- [torchdrug](skills/torchdrug/SKILL.md) — Graph-based drug discovery toolkit. Molecular property prediction (ADMET), protein modeling, knowledge graph reasoning, 
+- [trackflow](skills/trackflow/SKILL.md) — Run local Apache-2.0 people and object tracking on video, image folders, or streams with Trackflow (ONNX detectors + Byt
+- [traefik-pro](skills/traefik-pro/SKILL.md) — Traefik guidance — dynamic routing, providers, middleware chains, Let's Encrypt, and production edge config.
+- [transcribe](skills/transcribe/SKILL.md) — Transcribe audio files to text with optional diarization and known-speaker hints. Use when a user asks to transcribe spe
+- [transcription-pro](skills/transcription-pro/SKILL.md) — Master transcription — speech-to-text workflows, accuracy optimization, speaker diarization, and transcript management.
+- [transformers](skills/transformers/SKILL.md) — This skill should be used when working with pre-trained transformer models for natural language processing, computer vis
+- [transformers-js](skills/transformers-js/SKILL.md) — Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScript. Supports NLP (tex
+- [transformers-library](skills/transformers-library/SKILL.md) — Work with the Transformers ecosystem — pipelines, tokenizers, model loading, training loops, and the hub. Use when using
+- [translate-book](skills/translate-book/SKILL.md) — Translate books (PDF/DOCX/EPUB) into any language using parallel sub-agents. Converts input -> Markdown chunks -> transl
+- [translate-book-arxiv-translate-book](skills/translate-book-arxiv-translate-book/SKILL.md) — Translate an arXiv paper, or any PDF/DOCX/EPUB book, into any language as a printable book. For arXiv papers it reads th
+- [translation-pro](skills/translation-pro/SKILL.md) — Handle professional translation — machine translation workflows, localization, quality assurance, and multilingual comms
+- [travel-day-planner](skills/travel-day-planner/SKILL.md) — Plan day trips and travel days with an AI assistant: build itineraries around real open hours and transit, make packing 
+- [treatment-guideline-appraisal](skills/treatment-guideline-appraisal/SKILL.md) — Critically appraising clinical practice guidelines — AGREE II, evidence grading, and detecting bias.
+- [treatment-plans](skills/treatment-plans/SKILL.md) — Generate concise (3-4 page), focused medical treatment plans in LaTeX/PDF format for all clinical specialties. Supports 
+- [tree](skills/tree/SKILL.md) — Universal radial-tree exploration engine — loads a preset, grounds a root, expands every node through 12 framing passes,
+- [tree-of-thoughts](skills/tree-of-thoughts/SKILL.md) — Search over multiple reasoning paths — branch, evaluate, backtrack — for problems where one linear chain isn't enough.
+- [triage](skills/triage/SKILL.md) — Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write age
+- [triage-nda](skills/triage-nda/SKILL.md) — Rapidly triage an incoming NDA and classify it as GREEN (standard approval), YELLOW (counsel review), or RED (full legal
+- [trigger-dev](skills/trigger-dev/SKILL.md) — Build reliable background jobs with Trigger.dev: task definition, scheduling, retries, and observability. Use when addin
+- [troubleshooting](skills/troubleshooting/SKILL.md) — Uses Chrome DevTools MCP and documentation to troubleshoot connection and target issues. Trigger this skill when list_pa
+- [trpc-pro](skills/trpc-pro/SKILL.md) — tRPC guidance — end-to-end typesafe APIs, routers, procedures, auth, and React Query integration.
+- [tubo2333-obsidian-knowledge-brain](skills/tubo2333-obsidian-knowledge-brain/SKILL.md) — Obsidian Knowledge Brain v4.0 / Obsidian 知识大脑 v4.0
+- [tui-design](skills/tui-design/SKILL.md) — Design, build, refactor, or review terminal interfaces—full-screen TUIs, interactive prompts, and command-line tools. Us
+- [turborepo-pro](skills/turborepo-pro/SKILL.md) — Manage JS monorepos with Turborepo: task pipelines, caching, affected builds, and workspace conventions. Use when orches
+- [tutor](skills/tutor/SKILL.md) — >
+- [tweetclaw](skills/tweetclaw/SKILL.md) — Twitter bot guide for OpenClaw. Post, reply, search tweets, export followers & monitor accounts through Xquik. Not affil
+- [twilio-communications](skills/twilio-communications/SKILL.md) — Build communication features with Twilio: SMS messaging, voice calls, WhatsApp Business API, and user verification (2FA)
+- [two-factor-authentication-best-practices](skills/two-factor-authentication-best-practices/SKILL.md) — Configure TOTP authenticator apps, send OTP codes via email/SMS, manage backup codes, handle trusted devices, and implem
+- [typefully](skills/typefully/SKILL.md) — >
+- [typeorm-pro](skills/typeorm-pro/SKILL.md) — TypeORM guidance — decorators, repositories, migrations, query builder, and avoiding its classic pitfalls.
+- [typesafe-ai](skills/typesafe-ai/SKILL.md) — >
+- [typescript-expert](skills/typescript-expert/SKILL.md) — >-
+- [typescript-pro](skills/typescript-pro/SKILL.md) — Idiomatic TypeScript: strict typing, generics, discriminated unions, project setup, and type-driven design. Use when wri
+- [typography-expert](skills/typography-expert/SKILL.md) — Master typographic craft with type selection, pairing, scale, spacing, and readability best practices.
+- [typography-scale](skills/typography-scale/SKILL.md) — Create a modular type scale with size, weight, and line-height relationships. Use when establishing typographic structur
+- [ui-design-system](skills/ui-design-system/SKILL.md) — UI design system toolkit for Senior UI Designer including design token generation, component documentation, responsive d
+- [ui-toolkit](skills/ui-toolkit/SKILL.md) — Reference skill for Zoom Video SDK UI Toolkit. Use after routing to a web video workflow when you want prebuilt React UI
+- [ui-ux-designer](skills/ui-ux-designer/SKILL.md) — Design user interfaces and experiences from research and flows to wireframes, mockups, and usability testing.
+- [ui-ux-pro-max](skills/ui-ux-pro-max/SKILL.md) — UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, o
+- [ui-ux-pro-max-skill-ui-ux-pro-max](skills/ui-ux-pro-max-skill-ui-ux-pro-max/SKILL.md) — UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, o
+- [umap-learn](skills/umap-learn/SKILL.md) — UMAP dimensionality reduction. Fast nonlinear manifold learning for 2D/3D visualization, clustering preprocessing (HDBSC
+- [understand](skills/understand/SKILL.md) — Analyze a codebase to produce an interactive knowledge graph for understanding architecture, components, and relationshi
+- [unifly](skills/unifly/SKILL.md) — >-
+- [uniprot-database](skills/uniprot-database/SKILL.md) — Direct REST API access to UniProt. Protein searches, FASTA retrieval, ID mapping, Swiss-Prot/TrEMBL. For Python workflow
+- [unit-converter](skills/unit-converter/SKILL.md) — Convert units accurately across measurement systems with precision handling and reference tables.
+- [unittest-skill](skills/unittest-skill/SKILL.md) — >
+- [unity](skills/unity/SKILL.md) — |
+- [unity-architect](skills/unity-architect/SKILL.md) — Data-driven modularity specialist - Masters ScriptableObjects, decoupled systems, and single-responsibility component de
+- [unity-editor-tool-developer](skills/unity-editor-tool-developer/SKILL.md) — Unity editor automation specialist - Masters custom EditorWindows, PropertyDrawers, AssetPostprocessors, ScriptedImporte
+- [unity-multiplayer-engineer](skills/unity-multiplayer-engineer/SKILL.md) — Networked gameplay specialist - Masters Netcode for GameObjects, Unity Gaming Services (Relay/Lobby), client-server auth
+- [unity-shader-graph-artist](skills/unity-shader-graph-artist/SKILL.md) — Visual effects and material specialist - Masters Unity Shader Graph, HLSL, URP/HDRP rendering pipelines, and custom pass
+- [universal-checkout](skills/universal-checkout/SKILL.md) — Discover, buy, track, and return real products from Amazon, Walmart, Target and almost any other US online retailer thro
+- [unreal](skills/unreal/SKILL.md) — |
+- [unreal-multiplayer-architect](skills/unreal-multiplayer-architect/SKILL.md) — Unreal Engine networking specialist - Masters Actor replication, GameMode/GameState architecture, server-authoritative g
+- [unreal-systems-engineer](skills/unreal-systems-engineer/SKILL.md) — Performance and hybrid architecture specialist - Masters C++/Blueprint continuum, Nanite geometry, Lumen GI, and Gamepla
+- [unreal-technical-artist](skills/unreal-technical-artist/SKILL.md) — Unreal Engine visual pipeline specialist - Masters the Material Editor, Niagara VFX, Procedural Content Generation, and 
+- [unreal-world-builder](skills/unreal-world-builder/SKILL.md) — Open-world and environment specialist - Masters UE5 World Partition, Landscape, procedural foliage, HLOD, and large-scal
+- [unslop](skills/unslop/SKILL.md) — >
+- [update](skills/update/SKILL.md) — Sync tasks and refresh memory from your current activity. Use when pulling new assignments from your project tracker int
+- [update-opportunity](skills/update-opportunity/SKILL.md) — Guided updates to an opportunity - push the stage, move the close date, set next steps, fix amount or forecast category.
+- [upgrading-react-native](skills/upgrading-react-native/SKILL.md) — Upgrades React Native apps to newer versions by applying rn-diff-purge template diffs, updating package.json dependencie
+- [upload-post](skills/upload-post/SKILL.md) — Upload content to social media platforms via Upload-Post API. Use when posting videos, photos, text, or documents to Tik
+- [upstash-qstash](skills/upstash-qstash/SKILL.md) — Upstash QStash expert for serverless message queues, scheduled jobs, and reliable HTTP-based task delivery without manag
+- [url-shortener](skills/url-shortener/SKILL.md) — Shorten URLs effectively with slug strategy, link management, QR pairing, and analytics considerations.
+- [usability-test-plan](skills/usability-test-plan/SKILL.md) — Design a usability study — research questions, methodology, participant criteria, metrics, and facilitation guide. Use w
+- [user-flow-diagram](skills/user-flow-diagram/SKILL.md) — Diagram screen-level paths, decision points, and branch logic. Use when specifying how a feature is traversed. For the e
+- [user-persona](skills/user-persona/SKILL.md) — Build research-grounded personas with goals, frustrations, and behavioural patterns. Use when decisions need a consisten
+- [user-research](skills/user-research/SKILL.md) — Plan, conduct, and synthesize user research. Trigger with "user research plan", "interview guide", "usability test", "su
+- [user-segmentation](skills/user-segmentation/SKILL.md) — Segment users from feedback data based on behavior, JTBD, and needs. Identifies at least 3 distinct user segments. Use w
+- [user-stories](skills/user-stories/SKILL.md) — Create user stories following the 3 C's (Card, Conversation, Confirmation) and INVEST criteria with descriptions, design
+- [user-story](skills/user-story/SKILL.md) — Create user stories with Mike Cohn format and Gherkin acceptance criteria. Use when turning user needs into development-
+- [user-story-mapping](skills/user-story-mapping/SKILL.md) — Create a user story map that lays out activities, steps, tasks, and release slices. Use when planning a workflow, backlo
+- [user-story-mapping-workshop](skills/user-story-mapping-workshop/SKILL.md) — Run a user story mapping workshop with adaptive questions and a structured map output. Use when you need backbone activi
+- [user-story-splitting](skills/user-story-splitting/SKILL.md) — Break a large story or epic into smaller deliverable stories using proven split patterns. Use when backlog items are too
+- [using-agent-skills](skills/using-agent-skills/SKILL.md) — Discovers and invokes agent skills. Use when starting a session, or when you need to decide which skill or workflow appl
+- [using-git-worktrees](skills/using-git-worktrees/SKILL.md) — Use when starting feature work that needs isolation from current workspace or before executing implementation plans - cr
+- [using-superpowers](skills/using-superpowers/SKILL.md) — Use when starting any conversation - establishes how to find and use skills, requiring Skill tool invocation before ANY 
+- [uspto-database](skills/uspto-database/SKILL.md) — Access USPTO APIs for patent/trademark searches, examination history (PEDS), assignments, citations, office actions, TSD
+- [uuid-generator](skills/uuid-generator/SKILL.md) — Generate and work with UUIDs across versions with format handling, database, and URL best practices.
+- [ux-copy](skills/ux-copy/SKILL.md) — Write or review UX copy — microcopy, error messages, empty states, CTAs. Trigger with "write copy for", "what should thi
+- [ux-researcher-designer](skills/ux-researcher-designer/SKILL.md) — UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona generation, journey mappi
+- [ux-writing](skills/ux-writing/SKILL.md) — Create user-centered, accessible interface copy (microcopy) for digital products including buttons, labels, error messag
+- [ux-writing-design](skills/ux-writing-design/SKILL.md) — Write interface copy — microcopy, error messages, empty states, and CTAs. Use when the words are the deliverable. For co
+- [vaccine-effectiveness](skills/vaccine-effectiveness/SKILL.md) — Estimating vaccine effectiveness from observational data — test-negative designs, cohorts, and bias control.
+- [vaex](skills/vaex/SKILL.md) — Use this skill for processing and analyzing large tabular datasets (billions of rows) that exceed available RAM. Vaex ex
+- [validate-data](skills/validate-data/SKILL.md) — QA an analysis before sharing -- methodology, accuracy, and bias checks. Use when reviewing an analysis before a stakeho
+- [value-prop-statements](skills/value-prop-statements/SKILL.md) — Generate value proposition statements for marketing, sales, and onboarding from existing value propositions. Use when wr
+- [value-proposition](skills/value-proposition/SKILL.md) — Design a detailed value proposition using a 6-part JTBD template — Who, Why, What before, How, What after, Alternatives.
+- [vantajs](skills/vantajs/SKILL.md) — Use when adding animated WebGL background effects with Vanta.js (setup, parameters, resizing, performance, integration i
+- [variance-analysis](skills/variance-analysis/SKILL.md) — Decompose financial variances into drivers with narrative explanations and waterfall analysis. Use when analyzing budget
+- [variant-analysis](skills/variant-analysis/SKILL.md) — Hunts for the other instances of a bug already found — the variants of one root cause across a codebase. Use immediately
+- [variant-annotation](skills/variant-annotation/SKILL.md) — Annotating genetic variants — consequence prediction, population frequency, and clinical interpretation.
+- [vector-databases](skills/vector-databases/SKILL.md) — Choose and operate vector databases — indexing algorithms, filtering, scaling, and production concerns. Use when storing
+- [vector-db-pro](skills/vector-db-pro/SKILL.md) — Vector database guidance — embeddings, indexing (HNSW/IVF), hybrid search, metadata filtering, and production ops.
+- [vendor-check](skills/vendor-check/SKILL.md) — Check the status of existing agreements with a vendor across all connected systems — CLM, CRM, email, and document stora
+- [vendor-review](skills/vendor-review/SKILL.md) — Evaluate a vendor — cost analysis, risk assessment, and recommendation. Use when reviewing a new vendor proposal, decidi
+- [venice-augment](skills/venice-augment/SKILL.md) — Venice augmentation endpoints for agent pipelines. Covers POST /augment/text-parser (extract text from PDF/EPUB/DOCX/PPT
+- [venice-chat](skills/venice-chat/SKILL.md) — Call POST /chat/completions on Venice. Covers the OpenAI-compatible request shape, Venice-only venice_parameters (web se
+- [venice-errors](skills/venice-errors/SKILL.md) — Handle Venice API errors correctly. Covers the error body shapes (StandardError, DetailedError with validation details/i
+- [venice-image-edit](skills/venice-image-edit/SKILL.md) — Transform existing images with Venice. Covers POST /image/edit (prompt-driven single-image edit), /image/multi-edit (com
+- [venice-models](skills/venice-models/SKILL.md) — Discover Venice models, their capabilities, constraints, and pricing. Covers GET /models (with the ?type filter - text, 
+- [venice-responses](skills/venice-responses/SKILL.md) — Use Venice's Alpha POST /responses endpoint - an OpenAI-compatible, stateless Responses API with typed output blocks (re
+- [venice-video](skills/venice-video/SKILL.md) — Generate videos via Venice. Covers the async /video/quote + /video/queue + /video/retrieve + /video/complete loop, text-
+- [venue-templates](skills/venue-templates/SKILL.md) — Access comprehensive LaTeX templates, formatting requirements, and submission guidelines for major scientific publicatio
+- [veo-video-prompting](skills/veo-video-prompting/SKILL.md) — Veo video prompting guide: 14-component prompt structure, vocabulary reference.
+- [vercel-cli-with-tokens](skills/vercel-cli-with-tokens/SKILL.md) — Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using access tok
+- [vercel-composition-patterns](skills/vercel-composition-patterns/SKILL.md) — React composition patterns that scale. Use when refactoring components with
+- [vercel-deploy](skills/vercel-deploy/SKILL.md) — Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app", "deploy 
+- [vercel-deployment](skills/vercel-deployment/SKILL.md) — Expert knowledge for deploying to Vercel with Next.js Use when: vercel, deploy, deployment, hosting, production.
+- [vercel-optimize](skills/vercel-optimize/SKILL.md) — Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited 
+- [vercel-pro](skills/vercel-pro/SKILL.md) — Vercel guidance — deployments, edge/serverless functions, ISR, preview environments, analytics, and cost control.
+- [vercel-react-best-practices](skills/vercel-react-best-practices/SKILL.md) — React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, r
+- [vercel-react-native-skills](skills/vercel-react-native-skills/SKILL.md) — React Native and Expo best practices for building performant mobile apps. Use
+- [vercel-react-view-transitions](skills/vercel-react-view-transitions/SKILL.md) — Guide for implementing smooth, native-feeling animations using React's View Transition API (`<ViewTransition>` component
+- [verification-before-completion](skills/verification-before-completion/SKILL.md) — Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verifi
+- [verification-loop](skills/verification-loop/SKILL.md) — A comprehensive verification system for Claude Code sessions. Use when verifying a Claude Code session's work before cla
+- [version-control-strategy](skills/version-control-strategy/SKILL.md) — Define version control for design files, components, and libraries — branching, naming, and release. Use when file histo
+- [vertex-ai-guide](skills/vertex-ai-guide/SKILL.md) — Build AI on Google Cloud with Vertex AI — Gemini models, Model Garden, Vector Search, and managed agents.
+- [vexor-cli](skills/vexor-cli/SKILL.md) — Semantic file discovery via `vexor`. Use whenever locating where something is implemented/loaded/defined in a medium or 
+- [vibe](skills/vibe/SKILL.md) — Vibe Code Orchestrator (VCO) is a governed runtime entry that freezes requirements, bounds execution, and enforces verif
+- [vibe-creating-prompt](skills/vibe-creating-prompt/SKILL.md) — Judges whether a user's input suits the Vibe Creating style of video-prompt writing, and when it does, distills single-s
+- [vibe-prospecting](skills/vibe-prospecting/SKILL.md) — Find company & contact data. Turn your agent into a prospecting platform. Get contact information, roles, tech stack, bu
+- [vibesec](skills/vibesec/SKILL.md) — Bug-hunter secure coding rules and audit workflow for web applications. Use when writing, modifying, or reviewing web co
+- [vicem](skills/vicem/SKILL.md) — Zero-dependency AI Agent Context Baton & Diet Suite. Use this skill when handing off coding tasks between AI agents (Cla
+- [video-color-grading](skills/video-color-grading/SKILL.md) — Color grading craft for video: profiles, LUT workflow, FFmpeg filter reference (eq, curves, lut3d), skin-tone line, colo
+- [video-conferencing](skills/video-conferencing/SKILL.md) — Run excellent video conferences — platform-agnostic best practices for facilitation, engagement, and hybrid setups.
+- [video-content-strategist](skills/video-content-strategist/SKILL.md) — Use when planning video content strategy, writing video scripts, optimizing
+- [video-data-visualization](skills/video-data-visualization/SKILL.md) — Data visualization for video: chart-type decision tree, animation sequencing, label placement, data density.
+- [video-downloader](skills/video-downloader/SKILL.md) — Downloads videos from YouTube and other platforms for offline viewing, editing, or archival. Handles various formats and
+- [video-editing](skills/video-editing/SKILL.md) — Editorial decisions for talking-head video: what to cut, pacing, filler removal, structure of the final edit.
+- [video-editor](skills/video-editor/SKILL.md) — Edit compelling videos with narrative structure, pacing, cuts, sound design, and color workflow.
+- [video-gen-prompting](skills/video-gen-prompting/SKILL.md) — Universal prompting vocabulary for AI video generation models, with model-specific guide routing.
+- [video-marketer](skills/video-marketer/SKILL.md) — Do video marketing — YouTube strategy, short-form video, video ads, and repurposing video into pipeline.
+- [video-music](skills/video-music/SKILL.md) — Background music for video: BPM selection by video type, instrumental requirements, ducking levels, prompt fragments.
+- [video-pro](skills/video-pro/SKILL.md) — Handle professional video tasks with codecs, compression, aspect ratios, and delivery specifications.
+- [video-router](skills/video-router/SKILL.md) — Compatibility entry for earlier skill installations. Start new work with video-studio.
+- [video-sdk](skills/video-sdk/SKILL.md) — Reference skill for Zoom Video SDK. Use after routing to a custom-session workflow when the user needs full control over
+- [video-sdk-android](skills/video-sdk-android/SKILL.md) — |
+- [video-sdk-flutter](skills/video-sdk-flutter/SKILL.md) — |
+- [video-sdk-ios](skills/video-sdk-ios/SKILL.md) — |
+- [video-sdk-linux](skills/video-sdk-linux/SKILL.md) — Zoom Video SDK for Linux - C++ headless bots, raw audio/video capture/injection, Qt/GTK integration, Docker support
+- [video-sdk-macos](skills/video-sdk-macos/SKILL.md) — |
+- [video-sdk-react-native](skills/video-sdk-react-native/SKILL.md) — |
+- [video-sdk-unity](skills/video-sdk-unity/SKILL.md) — |
+- [video-sdk-web](skills/video-sdk-web/SKILL.md) — Zoom Video SDK for Web - JavaScript/TypeScript integration for browser-based video sessions, real-time communication, sc
+- [video-sdk-windows](skills/video-sdk-windows/SKILL.md) — Zoom Video SDK for Windows - C++ integration for video sessions, raw audio/video capture, screen sharing, recording, and
+- [video-sound-design](skills/video-sound-design/SKILL.md) — Video sound design: dialogue/music/SFX level targets, ducking, voice EQ and compression, LUFS loudness standards.
+- [video-stitching](skills/video-stitching/SKILL.md) — Assembling clips into unified video: stitching decision tree, continuity at boundaries, audio crossfades.
+- [video-storytelling](skills/video-storytelling/SKILL.md) — Explainer-video narrative craft: the explainer arc template with timestamps, hooks, tension gaps, aha moments.
+- [video-subtitle-sync](skills/video-subtitle-sync/SKILL.md) — Subtitle timing strategy for video: SRT/VTT formats, cue-length rules for vertical short-form, readability.
+- [video-taste-direction](skills/video-taste-direction/SKILL.md) — Video taste direction: design reads, taste dials (visual variance/motion intensity/information density), anti-patterns, 
+- [video-typography](skills/video-typography/SKILL.md) — Typography for video: title/body/subtitle sizing, reading speed, safe areas, contrast, font discipline.
+- [video-upscaling](skills/video-upscaling/SKILL.md) — Upscaling craft: Real-ESRGAN model selection, when to upscale, denoise settings, face enhancement.
+- [videodb](skills/videodb/SKILL.md) — See, Understand, Act on video and audio. See- ingest from local files, URLs, RTSP/live feeds, or live record desktop; re
+- [videos-search](skills/videos-search/SKILL.md) — USE FOR video search. Returns videos with title, URL, thumbnail, duration, view count, creator. Supports freshness filte
+- [view-pdf](skills/view-pdf/SKILL.md) — Interactive PDF viewer. Use when the user wants to open, show, or view a PDF and collaborate on it visually — annotate, 
+- [vim-motions](skills/vim-motions/SKILL.md) — Vim motions mastery — operators, text objects, macros, marks, registers, and efficient editing patterns.
+- [viral-animation-prompting](skills/viral-animation-prompting/SKILL.md) — Write prompts that make AI coding agents produce viral-quality animations as code (HTML, Canvas, SVG, Three.js). Covers 
+- [viral-generator-builder](skills/viral-generator-builder/SKILL.md) — Expert in building shareable generator tools that go viral - name generators, quiz makers, avatar creators, personality 
+- [virtual-agent](skills/virtual-agent/SKILL.md) — Reference skill for Zoom Virtual Agent. Use after routing to a virtual-agent workflow when implementing web embeds, Andr
+- [virtual-agent-android](skills/virtual-agent-android/SKILL.md) — Zoom Virtual Agent Android integration via WebView. Use for Java/Kotlin bridge callbacks, native URL handling, support_h
+- [virtual-agent-ios](skills/virtual-agent-ios/SKILL.md) — Zoom Virtual Agent iOS integration via WKWebView. Use for Swift/Objective-C script injection, message handlers, support_
+- [virtual-agent-web](skills/virtual-agent-web/SKILL.md) — Zoom Virtual Agent SDK for web embeds. Use for campaign or entry ID chat launch, event-driven controls, user context upd
+- [visionos-spatial-engineer](skills/visionos-spatial-engineer/SKILL.md) — Native visionOS spatial computing, SwiftUI volumetric interfaces, and Liquid Glass design implementation
+- [visual-hierarchy](skills/visual-hierarchy/SKILL.md) — Establish hierarchy through size, weight, colour, spacing, and position so the eye lands in the intended order. Use when
+- [vite-pro](skills/vite-pro/SKILL.md) — Build and optimize with Vite: dev server, plugins, library mode, env handling, code splitting, and production tuning. Us
+- [vite-vibe-coding](skills/vite-vibe-coding/SKILL.md) — Prototype at speed with Vite + AI coding assistants: scaffolding, rapid iteration loops, and knowing when to slow down f
+- [vitest-skill](skills/vitest-skill/SKILL.md) — >
+- [vllm-serving](skills/vllm-serving/SKILL.md) — Serve LLMs at scale with high-throughput inference servers — continuous batching, paged attention, tensor parallelism, a
+- [vn-law-check](skills/vn-law-check/SKILL.md) — Rà soát/audit một website hoặc mobile app theo pháp luật Việt Nam về bảo vệ dữ liệu cá nhân, thương mại điện tử, an ninh
+- [voice-agents](skills/voice-agents/SKILL.md) — Voice agents represent the frontier of AI interaction - humans speaking naturally with AI systems. The challenge isn't j
+- [voice-ai-development](skills/voice-ai-development/SKILL.md) — Expert in building voice AI applications - from real-time voice agents to voice-enabled apps. Covers OpenAI Realtime API
+- [voice-ai-pro](skills/voice-ai-pro/SKILL.md) — Build voice features: speech-to-text, text-to-speech, streaming transcription, voice agents, and telephony pipelines. Us
+- [voice-calls-pro](skills/voice-calls-pro/SKILL.md) — Excel at business voice calls — preparation, phone presence, difficult conversations, and call follow-through.
+- [voice-clone-tts](skills/voice-clone-tts/SKILL.md) — Clone a voice from a short reference clip and speak any text with it, using VoxCPM2 through the free public OpenBMB demo
+- [voice-performance-direction](skills/voice-performance-direction/SKILL.md) — Directing AI narration: voice performance plans (intent, pacing profile, energy curve, pause policy), per-provider notes
+- [voltagent-best-practices](skills/voltagent-best-practices/SKILL.md) — VoltAgent architectural patterns and conventions. Covers agents vs workflows, project layout, memory, servers, and obser
+- [voltagent-core-reference](skills/voltagent-core-reference/SKILL.md) — Reference for the VoltAgent class: constructor options, lifecycle methods, and runtime behavior.
+- [voltagent-docs-bundle](skills/voltagent-docs-bundle/SKILL.md) — Look up VoltAgent documentation embedded in node_modules/@voltagent/core/docs for version-matched docs. Use for API sign
+- [von-restorff-effect](skills/von-restorff-effect/SKILL.md) — Apply the Von Restorff Effect — the element that differs from its neighbours is the one remembered. Use when a single ac
+- [vp-cpo-readiness-advisor](skills/vp-cpo-readiness-advisor/SKILL.md) — Guide the transition to VP or CPO across preparing, interviewing, landing, and recalibrating. Use when executive product
+- [vpn-architect](skills/vpn-architect/SKILL.md) — Design secure remote-access VPN architecture — protocol choice, authentication, segmentation, and migration to zero-trus
+- [vpn-pro](skills/vpn-pro/SKILL.md) — Use VPNs correctly: when they help, when they don't, protocol and provider choice, and safe configuration. Use when sett
+- [vps](skills/vps/SKILL.md) — Hostinger VPS API for virtual machine management, Docker projects, firewalls, SSH keys, backups, snapshots, OS templates
+- [vue-pro](skills/vue-pro/SKILL.md) — Idiomatic Vue 3: Composition API, reactivity, component design, Pinia state, and performance. Use when writing, reviewin
+- [vulnerability-management](skills/vulnerability-management/SKILL.md) — Run a full vulnerability management lifecycle — discovery, prioritization, remediation SLAs, and continuous measurement.
+- [vulnerability-scanner](skills/vulnerability-scanner/SKILL.md) — Advanced vulnerability analysis principles. OWASP 2025, Supply Chain Security, attack surface mapping, risk prioritizati
+- [waf-pro](skills/waf-pro/SKILL.md) — Deploy and operate web application firewalls — policy tuning, bot management, and virtual patching done right.
+- [wait-what](skills/wait-what/SKILL.md) — Stop. That last message did not land: re-pitch it.
+- [wasm-pro](skills/wasm-pro/SKILL.md) — Ship WebAssembly modules: compile from Rust/C/C++, JS interop, memory management, threading, and performance patterns. U
+- [wayfinder](skills/wayfinder/SKILL.md) — Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue track
+- [web](skills/web/SKILL.md) — Zoom Contact Center SDK for Web. Use for web chat/video/campaign embeds, engagement event handling, app-context integrat
+- [web-accessibility](skills/web-accessibility/SKILL.md) — Build accessible websites: semantic HTML, ARIA, keyboard support, focus management, and WCAG testing. Use for inclusive,
+- [web-artifacts-builder](skills/web-artifacts-builder/SKILL.md) — Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (
+- [web-components-pro](skills/web-components-pro/SKILL.md) — Build framework-agnostic Web Components: custom elements, shadow DOM, templates, and design-system distribution. Use for
+- [web-design-guidelines](skills/web-design-guidelines/SKILL.md) — Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit 
+- [web-designer](skills/web-designer/SKILL.md) — Design modern, responsive websites with UX fundamentals, visual systems, and developer-ready specs.
+- [web-perf](skills/web-perf/SKILL.md) — Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance sc
+- [web-performance](skills/web-performance/SKILL.md) — Make websites fast: Core Web Vitals, loading optimization, rendering performance, and measurement workflows. Use when pa
+- [web-performance-optimization](skills/web-performance-optimization/SKILL.md) — Optimize website and web application performance including loading speed, Core Web Vitals, bundle size, caching strategi
+- [web-quality-audit](skills/web-quality-audit/SKILL.md) — Comprehensive web quality audit covering performance, accessibility, SEO, and best practices. Use when asked to "audit m
+- [web-scraper](skills/web-scraper/SKILL.md) — Ethical web scraping — selectors, pagination, robots.txt, and rate limits — use when extracting data from websites respo
+- [web-search](skills/web-search/SKILL.md) — USE FOR web search. Returns ranked results with snippets, URLs, thumbnails. Supports freshness filters, SafeSearch, Gogg
+- [web-security-testing](skills/web-security-testing/SKILL.md) — Web application security testing workflow for OWASP Top 10 vulnerabilities including injection, XSS, authentication flaw
+- [web-to-markdown](skills/web-to-markdown/SKILL.md) — Use ONLY when the user explicitly says: 'use the skill web-to-markdown ...' (or 'use a skill web-to-markdown ...'). Conv
+- [web-typography](skills/web-typography/SKILL.md) — Select, pair, and implement typefaces for web projects. Use when the user mentions "font pairing", "which typeface", "li
+- [web-workers-pro](skills/web-workers-pro/SKILL.md) — Offload work with Web Workers: dedicated/shared workers, messaging, transferables, and worker-based architectures. Use t
+- [web3-pro](skills/web3-pro/SKILL.md) — Build dApps on EVM chains: wallet connection, providers and signers, contract reads/writes, gas estimation, events, and 
+- [webapp-testing](skills/webapp-testing/SKILL.md) — Strategy and practice for testing web applications: test pyramid, critical user journeys, flaky-test control, and CI int
+- [webgl-3d-object](skills/webgl-3d-object/SKILL.md) — Create a real 3D WebGL object with geometric mesh depth, physically based material, directional and ambient lighting, pe
+- [webgl-landing-steering](skills/webgl-landing-steering/SKILL.md) — Use when creating or refining WebGL-heavy landing pages and you need to steer toward a specific visual outcome (premium,
+- [webgl-laser](skills/webgl-laser/SKILL.md) — Create a fixed full-screen WebGL laser background effect with a thin white-hot vertical core, restrained brand-colored h
+- [webgl-pro](skills/webgl-pro/SKILL.md) — Work directly with WebGL: contexts, shaders (GLSL), buffers, textures, and debugging. Use when you need GPU control belo
+- [webgpu-pro](skills/webgpu-pro/SKILL.md) — Build WebGPU applications: device setup, pipelines, shaders (WGSL), buffers, compute passes, and fallbacks. Use when tar
+- [webhook-notifier](skills/webhook-notifier/SKILL.md) — Build webhook-driven notifications — event-to-alert pipelines, formatting, routing, and multi-channel fan-out.
+- [webhook-patterns](skills/webhook-patterns/SKILL.md) — Design robust webhook systems — delivery guarantees, retries, idempotency, security, and event versioning.
+- [webhooks](skills/webhooks/SKILL.md) — Reference skill for Zoom webhooks. Use after routing to an event-driven workflow when implementing subscriptions, signat
+- [webinar](skills/webinar/SKILL.md) — webinar — Webinar & virtual-event marketing workflow. Plan a webinar
+- [webinar-producer](skills/webinar-producer/SKILL.md) — Produce high-converting webinars — topic selection, promotion, live execution, and repurposing into pipeline.
+- [webpack-pro](skills/webpack-pro/SKILL.md) — Configure webpack for complex builds: loaders, plugins, code splitting, caching, Module Federation, and build performanc
+- [webrtc-pro](skills/webrtc-pro/SKILL.md) — Build real-time audio/video with WebRTC: signaling, peer connections, media devices, and TURN infrastructure. Use for vi
+- [websocket-patterns](skills/websocket-patterns/SKILL.md) — WebSocket patterns for web apps: robust clients, reconnection, resync, multiplexing, and scaling realtime features. Use 
+- [websocket-pro](skills/websocket-pro/SKILL.md) — WebSocket guidance — connection lifecycle, scaling with pub/sub, auth, heartbeats, and fallbacks.
+- [websockets](skills/websockets/SKILL.md) — Reference skill for Zoom WebSockets. Use after routing to a low-latency event workflow when persistent connections, fast
+- [webxr-experiences](skills/webxr-experiences/SKILL.md) — Build WebXR AR/VR experiences in the browser: sessions, controllers, hit-testing, anchors, and performance for immersive
+- [wechat-2d-render](skills/wechat-2d-render/SKILL.md) — Clone or update https://github.com/sxhzju/wechat-2d and render the default WeChat-style 2D chat motion video with Remoti
+- [weekly-ops-report](skills/weekly-ops-report/SKILL.md) — Turn raw operational data into a weekly management report that answers exactly three questions - what changed, where is 
+- [weekly-prep-brief](skills/weekly-prep-brief/SKILL.md) — Generate a comprehensive weekly briefing for all external calls in the next 7 days. Triggers on 'weekly prep brief', 'pr
+- [weekly-review](skills/weekly-review/SKILL.md) — Run a weekly review that keeps your whole system trusted: capture, clarify, calendar, and project check-ins. Use when ta
+- [weekly-review-ritual](skills/weekly-review-ritual/SKILL.md) — Run a GTD-style weekly review with the assistant: clear your inboxes, review last week and next week's calendar, check g
+- [weekly-wrap](skills/weekly-wrap/SKILL.md) — End-of-week summary for a rep or leader - what closed, what moved, what slipped, and what's on deck Monday. Optionally d
+- [weibo-upload](skills/weibo-upload/SKILL.md) — 使用 social-auto-upload 的 `sau weibo` 登录微博并发布视频，可指定封面。Use when 用户要向微博发布视频或检查微博账号状态。
+- [wendy](skills/wendy/SKILL.md) — Expert guidance on building and deploying apps to WendyOS edge devices. Use when developers mention: (1) Wendy or WendyO
+- [western-blot-troubleshooting](skills/western-blot-troubleshooting/SKILL.md) — Western blot optimization and troubleshooting — antibodies, transfer, detection, and quantification done right.
+- [whatsapp-pro](skills/whatsapp-pro/SKILL.md) — Use WhatsApp for business — Business app vs. API, broadcast lists, customer support, and compliant messaging.
+- [whiteboard](skills/whiteboard/SKILL.md) — |
+- [win-loss-review](skills/win-loss-review/SKILL.md) — Analyze recently closed opportunities to find patterns in what wins and what loses - stage of loss, common objections fr
+- [window-manager](skills/window-manager/SKILL.md) — Master window management: tiling, layouts, virtual desktops, and hotkey-driven window control. Use when window juggling 
+- [windows](skills/windows/SKILL.md) — |
+- [windows-privilege-escalation](skills/windows-privilege-escalation/SKILL.md) — This skill should be used when the user asks to "escalate privileges on Windows," "find Windows privesc vectors," "enume
+- [winui-app](skills/winui-app/SKILL.md) — Bootstrap, develop, and design modern WinUI 3 desktop applications with C# and the Windows App SDK using official Micros
+- [wireframe-spec](skills/wireframe-spec/SKILL.md) — Specify wireframe layout — content priority, component placement, and annotation. Use when defining structure before vis
+- [wireshark-analysis](skills/wireshark-analysis/SKILL.md) — This skill should be used when the user asks to "analyze network traffic with Wireshark", "capture packets for troublesh
+- [wizard](skills/wizard/SKILL.md) — Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infras
+- [wordpress-penetration-testing](skills/wordpress-penetration-testing/SKILL.md) — This skill should be used when the user asks to "pentest WordPress sites", "scan WordPress for vulnerabilities", "enumer
+- [wordpress-router](skills/wordpress-router/SKILL.md) — Use when the user asks about WordPress codebases (plugins, themes, block themes, Gutenberg blocks, WP core checkouts) an
+- [workflow-automation](skills/workflow-automation/SKILL.md) — Design reliable workflow automations: triggers, idempotency, error handling, observability, and choosing the right tool.
+- [working-effectively-with-legacy-code](skills/working-effectively-with-legacy-code/SKILL.md) — Apply Michael Feathers-inspired legacy-code rules when changing hard-to-test code safely with characterization tests, se
+- [workshop-facilitation](skills/workshop-facilitation/SKILL.md) — Facilitate workshop sessions in a one-step, multi-turn flow. Use when an interactive skill needs consistent pacing, opti
+- [workspace-orchestration](skills/workspace-orchestration/SKILL.md) — Use when working in a persistent-slot workspace that uses docko. Covers slot claims, delegated teammate inheritance, and
+- [worktree-guide](skills/worktree-guide/SKILL.md) — Interactive guide for parallel development with Ghostty, git worktrees, and Lazygit. Use when setting up multi-task work
+- [wp-abilities-api](skills/wp-abilities-api/SKILL.md) — Use when working with the WordPress Abilities API (wp_register_ability, wp_register_ability_category, /wp-json/wp-abilit
+- [wp-abilities-audit](skills/wp-abilities-audit/SKILL.md) — Audit a WordPress plugin's REST surface and produce a standardized audit document proposing Abilities API registrations.
+- [wp-abilities-verify](skills/wp-abilities-verify/SKILL.md) — Verify a WordPress plugin's Abilities API registrations: enumerate abilities, check that callback behavior matches each 
+- [wp-block-development](skills/wp-block-development/SKILL.md) — Use when developing WordPress (Gutenberg) blocks: block.json metadata, register_block_type(_from_metadata), attributes/s
+- [wp-block-themes](skills/wp-block-themes/SKILL.md) — Use when developing WordPress block themes: theme.json (global settings/styles), templates and template parts, patterns,
+- [wp-env](skills/wp-env/SKILL.md) — Use when setting up, configuring, or troubleshooting local WordPress development environments with @wordpress/env (wp-en
+- [wp-interactivity-api](skills/wp-interactivity-api/SKILL.md) — Use when building or debugging WordPress Interactivity API features (data-wp-* directives, @wordpress/interactivity stor
+- [wp-patterns](skills/wp-patterns/SKILL.md) — Pattern: create or update WordPress block patterns (starter pages, templates, template parts, Query Loop layouts), revie
+- [wp-performance](skills/wp-performance/SKILL.md) — Use when investigating or improving WordPress performance (backend-only agent): profiling and measurement (WP-CLI profil
+- [wp-phpstan](skills/wp-phpstan/SKILL.md) — Use when configuring, running, or fixing PHPStan static analysis in WordPress projects (plugins/themes/sites): phpstan.n
+- [wp-playground](skills/wp-playground/SKILL.md) — Use as the WordPress Playground routing wrapper for ambiguous Playground work, local CLI runs with @wp-playground/cli, p
+- [wp-plugin-development](skills/wp-plugin-development/SKILL.md) — Use when developing WordPress plugins: architecture and hooks, activation/deactivation/uninstall, admin UI and Settings 
+- [wp-plugin-directory-guidelines](skills/wp-plugin-directory-guidelines/SKILL.md) — Use when reviewing WordPress plugins for GPL compliance, checking license headers or compatibility, evaluating upsell/fr
+- [wp-project-triage](skills/wp-project-triage/SKILL.md) — Use when you need a deterministic inspection of a WordPress repository (plugin/theme/block theme/WP core/Gutenberg/full 
+- [wp-rest-api](skills/wp-rest-api/SKILL.md) — Use when building, extending, or debugging WordPress REST API endpoints/routes: register_rest_route, WP_REST_Controller/
+- [wp-wpcli-and-ops](skills/wp-wpcli-and-ops/SKILL.md) — Use when working with WP-CLI (wp) for WordPress operations: safe search-replace, db export/import, plugin/theme/user/con
+- [wpds](skills/wpds/SKILL.md) — Use when building UIs leveraging the WordPress Design System (WPDS) and its components, tokens, patterns, etc.
+- [wrangler](skills/wrangler/SKILL.md) — Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, 
+- [write-a-skill](skills/write-a-skill/SKILL.md) — Create new agent skills with proper structure, progressive disclosure,
+- [write-concisely](skills/write-concisely/SKILL.md) — Apply writing rules to any documentation that humans will read. Makes your writing clearer, stronger, and more professio
+- [write-content](skills/write-content/SKILL.md) — Use when writing a complete SEO article. Includes the full anti-AI-slop ruleset (banned vocabulary, banned phrases, bann
+- [write-discoverable-code](skills/write-discoverable-code/SKILL.md) — |
+- [write-query](skills/write-query/SKILL.md) — Write optimized SQL for your dialect with best practices. Use when translating a natural-language data need into SQL, bu
+- [write-spec](skills/write-spec/SKILL.md) — Write a feature spec or PRD from a problem statement or feature idea. Use when turning a vague idea or user request into
+- [write-swift](skills/write-swift/SKILL.md) — How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@conc
+- [writing-assistant](skills/writing-assistant/SKILL.md) — Use AI writing assistants effectively: prompting, drafting, editing, and keeping your voice. Use when writing faster wit
+- [writing-beats](skills/writing-beats/SKILL.md) — Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.
+- [writing-clearly-and-concisely](skills/writing-clearly-and-concisely/SKILL.md) — Use when writing prose humans will read—documentation, commit messages, error messages, explanations, reports, or UI tex
+- [writing-for-agents](skills/writing-for-agents/SKILL.md) — Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.
+- [writing-fragments](skills/writing-fragments/SKILL.md) — Writing, explore: mine raw fragments, no structure yet.
+- [writing-guidelines](skills/writing-guidelines/SKILL.md) — Review docs/prose for Writing Guidelines compliance. Use when asked to "review my docs", "check writing style", "audit p
+- [writing-plans](skills/writing-plans/SKILL.md) — Use when you have a spec or requirements for a multi-step task, before touching code
+- [writing-rules](skills/writing-rules/SKILL.md) — This skill should be used when the user asks to "create a hookify rule", "write a hook rule", "configure hookify", "add 
+- [writing-shape](skills/writing-shape/SKILL.md) — Writing, exploit: shape raw material into an article, paragraph by paragraph.
+- [writing-skills](skills/writing-skills/SKILL.md) — Use when creating new skills, editing existing skills, or verifying skills work before deployment
+- [writing-texts](skills/writing-texts/SKILL.md) — Write, rewrite, or review Russian and English prose so it reads as written by a person, not a model. Use for requests to
+- [wwas](skills/wwas/SKILL.md) — Create product backlog items in Why-What-Acceptance format — independent, valuable, testable items with strategic contex
+- [x-twitter-scraper](skills/x-twitter-scraper/SKILL.md) — Use Xquik to fetch X (Twitter) data or act through a connected account. It covers search, profiles, followers, replies, 
+- [xberg](skills/xberg/SKILL.md) — Extract text, tables, metadata, and images from 107 document formats (PDF, Office, images, HTML, email, archives, academ
+- [xcuitest-skill](skills/xcuitest-skill/SKILL.md) — >
+- [xdr-pro](skills/xdr-pro/SKILL.md) — Operate extended detection and response — correlating endpoint, identity, network, and cloud telemetry into unified inci
+- [xiaohongshu-upload](skills/xiaohongshu-upload/SKILL.md) — 当 agent 需要通过已安装的 `sau` CLI 完成小红书登录、cookie 校验、视频上传或图文发布时使用这个 skill。该 skill 适用于已经安装 `social-auto-upload` 且可调用 `sau` 命令的环境。
+- [xlsx](skills/xlsx/SKILL.md) — Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: 
+- [xlsx-official](skills/xlsx-official/SKILL.md) — Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: 
+- [xml-pro](skills/xml-pro/SKILL.md) — XML processing — parsing, XPath/XSLT, schemas, and safe handling — use when integrating with XML-based systems.
+- [xr-cockpit-interaction-specialist](skills/xr-cockpit-interaction-specialist/SKILL.md) — Specialist in designing and developing immersive cockpit-based control systems for XR environments
+- [xr-immersive-developer](skills/xr-immersive-developer/SKILL.md) — Expert WebXR and immersive technology developer with specialization in browser-based AR/VR/XR applications
+- [xr-interface-architect](skills/xr-interface-architect/SKILL.md) — Spatial interaction designer and interface strategist for immersive AR/VR/XR environments
+- [xrd-pattern-analysis](skills/xrd-pattern-analysis/SKILL.md) — Powder X-ray diffraction from measurement to meaning — phase ID, lattice parameters, crystallite size, and Rietveld refi
+- [xss-html-injection](skills/xss-html-injection/SKILL.md) — This skill should be used when the user asks to "test for XSS vulnerabilities", "perform cross-site scripting attacks", 
+- [xstate-pro](skills/xstate-pro/SKILL.md) — Model state with XState state machines: actors, guards, actions, hierarchical and parallel states. Use for complex UI fl
+- [xueqiu-upload](skills/xueqiu-upload/SKILL.md) — 通过 social-auto-upload 的 sau CLI 登录和核验雪球账号，发布 HTML、Markdown 或 TXT 长文，保留原稿段间配图、原生文字结构与独立封面，并查询原作品确认结果。适用于雪球创作者平台，不支持定时或视频。
+- [xunit-skill](skills/xunit-skill/SKILL.md) — >
+- [yaml-pro](skills/yaml-pro/SKILL.md) — YAML authoring and processing — gotchas, validation, and safe loading — use when writing configs or parsing YAML.
+- [yarn-pro](skills/yarn-pro/SKILL.md) — Use Yarn effectively: Berry vs Classic, Plug'n'Play, workspaces, constraints, and release workflows. Use when managing J
+- [yeet](skills/yeet/SKILL.md) — Ship fast with throwaway automation: quick scripts and one-off automations built in minutes, used, then discarded. Use w
+- [yi-guide](skills/yi-guide/SKILL.md) — Build with 01.AI's Yi models — capable bilingual open models with strong Chinese-English performance.
+- [youtube-clipper](skills/youtube-clipper/SKILL.md) — >
+- [youtube-fetcher](skills/youtube-fetcher/SKILL.md) — >-
+- [youtube-upload](skills/youtube-upload/SKILL.md) — 使用 social-auto-upload 的 `sau youtube` 登录 YouTube 并上传、安排定时或设置视频可见范围。Use when 用户要向 YouTube 发布或定时发布视频，或检查 Google/YouTube 登录
+- [yuwen-publish-precheck](skills/yuwen-publish-precheck/SKILL.md) — 国内自媒体发布前风险自审与保意修复：审口播稿、文章、图文笔记、字幕、封面文字能不能发抖音/小红书/微信视频号，给出具体位置、依据和可直接替换的改稿；被限流/删除/处罚后帮你复盘归因；你的行业敏感词、误报白名单和踩坑案例会沉淀成个人规则库，越
+- [zapier-make-patterns](skills/zapier-make-patterns/SKILL.md) — Design reliable automations on Zapier and Make: trigger/action patterns, error handling, filters, and scaling. Use when 
+- [zarr-python](skills/zarr-python/SKILL.md) — Chunked N-D arrays for cloud storage. Compressed arrays, parallel I/O, S3/GCS integration, NumPy/Dask/Xarray compatible,
+- [zeigarnik-effect](skills/zeigarnik-effect/SKILL.md) — Apply the Zeigarnik Effect — incomplete tasks stay mentally active. Use when designing progress indicators, saved drafts
+- [zero-hallucination-coder](skills/zero-hallucination-coder/SKILL.md) — Runs a disciplined Discuss -> Map -> Decompose -> Execute -> Verify loop
+- [zero-slop](skills/zero-slop/SKILL.md) — Edit drafts into natural prose, inspect AI-sounding patterns, or review how a specified audience might respond passage b
+- [zero-trust-architect](skills/zero-trust-architect/SKILL.md) — Design zero-trust architecture — identity-centric access, micro-segmentation, continuous verification, and phased migrat
+- [zettelkasten](skills/zettelkasten/SKILL.md) — Practice the Zettelkasten method: atomic notes, unique IDs, linking, and building a thinking partner from your notes. Us
+- [zh-code-reviewer](skills/zh-code-reviewer/SKILL.md) — 面向中文开发者的工程级代码审查专家，默认只读审查 git diff、PR 变更或指定代码片段并输出分级中文报告。用于用户要求 code review、合入前自查、排查改动缺陷或评估变更风险时；专注逻辑 Bug、边界条件、安全与测试缺口，不直
+- [zhihu-upload](skills/zhihu-upload/SKILL.md) — 使用 social-auto-upload 的 sau CLI 登录知乎、发布文章或视频，并按作品链接核对结果；支持原稿位置配图与视频领域、声明选项。
+- [zig-pro](skills/zig-pro/SKILL.md) — Idiomatic Zig: explicit allocators, comptime, error unions, and no-hidden-control-flow philosophy. Use when writing, rev
+- [zinc-database](skills/zinc-database/SKILL.md) — Access ZINC (230M+ purchasable compounds). Search by ZINC ID/SMILES, similarity searches, 3D-ready structures for dockin
+- [zod-pro](skills/zod-pro/SKILL.md) — Validate with Zod: schemas, coercion, transforms, discriminated unions, and shared client/server contracts. Use when run
+- [zod-validation-expert](skills/zod-validation-expert/SKILL.md) — Expert in Zod — TypeScript-first schema validation. Covers parsing, custom errors, refinements, type inference, and inte
+- [zoom-apps-sdk](skills/zoom-apps-sdk/SKILL.md) — Reference skill for Zoom Apps SDK. Use after routing to an in-client app workflow when building web apps that run inside
+- [zoom-mcp](skills/zoom-mcp/SKILL.md) — Guidance for the bundled Zoom connector connectors. Use after routing to an connector workflow when planning or troubles
+- [zoom-mcp-whiteboard](skills/zoom-mcp-whiteboard/SKILL.md) — |
+- [zoom-plugin-start](skills/zoom-plugin-start/SKILL.md) — Start here for any Zoom integration or app idea. Use when you need to choose the right Zoom surface, shape the architect
+- [zoom-pro](skills/zoom-pro/SKILL.md) — Run professional Zoom meetings — hosting, facilitation, webinars, recordings, and hybrid meeting excellence.
+- [zoom-productivity](skills/zoom-productivity/SKILL.md) — Run Zoom like a pro: settings, hosting controls, breakout rooms, recordings, and meeting facilitation. Use when hosting 
+- [zsh-pro](skills/zsh-pro/SKILL.md) — Zsh guidance — interactive shell mastery, completion, prompt themes, plugins, and scripting differences from bash.
+- [zustand-pro](skills/zustand-pro/SKILL.md) — Manage client state with Zustand: stores, slices, selectors, middleware, and async actions. Use for lightweight React st
+- [zustand-store-ts](skills/zustand-store-ts/SKILL.md) — Create Zustand stores following established patterns with proper TypeScript types and middleware.
